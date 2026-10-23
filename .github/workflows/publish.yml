@@ -1,0 +1,34 @@
+name: Publish due reel
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Publish
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_BUSINESS_ID: ${{ secrets.IG_BUSINESS_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          QUEUE_COMMIT: "1"
+        run: |
+          git config user.name "reel-queue bot"
+          git config user.email "actions@users.noreply.github.com"
+          python publish_due.py
