@@ -9,8 +9,8 @@ Arthur approves a batch. Nothing in this repo drafts or decides content.
 
 | mode  | Instagram                               | Facebook Page        |
 |-------|-----------------------------------------|----------------------|
-| trial | trial reel, auto-graduates (SS_PERFORMANCE) | never            |
-| page  | normal reel                             | same card, audio mixed in |
+| trial | trial reel, auto-graduates (SS_PERFORMANCE) | normal reel, audio mixed in |
+| page  | normal reel                             | normal reel, audio mixed in |
 
 Both Instagram paths attach the sound in `config.json` (`ig_audio_id`).
 

@@ -7,11 +7,13 @@
 
 Each item goes one of two ways (set by queue.py when it was queued):
 
-- mode "trial": Instagram trial reel, auto-graduating (SS_PERFORMANCE). Never
-  Facebook: a Page post would show it to followers, which defeats the trial.
-- mode "page":  normal Instagram reel, then the same card cross-posted to the
-  Facebook Page from its own copy (fb_video_url) with the audio mixed in,
-  because Facebook cannot attach an Instagram sound.
+- mode "trial": Instagram trial reel, auto-graduating (SS_PERFORMANCE).
+- mode "page":  normal Instagram reel.
+
+Either way, an item with fb_video_url is then posted to the Facebook Page as a
+normal reel from that copy, which has the audio mixed in, because Facebook
+cannot attach an Instagram sound and has no trial reels. Arthur's call
+(2026-10-23): trial cards go to Facebook normally too.
 
 Both Instagram paths attach the sound in config.json (ig_audio_id).
 
@@ -189,7 +191,7 @@ def main() -> int:
     pick.update(ig_media_id=media_id, published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     print(f"  instagram published: {media_id} {pick.get('ig_permalink', '')}")
 
-    if pick["mode"] == "page":
+    if pick.get("fb_video_url"):
         try:
             pick["fb_video_id"] = post_facebook(pick)
             print(f"  facebook published: {pick['fb_video_id']}")
