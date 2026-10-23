@@ -5,7 +5,7 @@
                                            # queued item (due or not), never publish
     python publish_due.py --dry-run --id <id>
 
-Each item goes one of two ways (set by queue.py when it was queued):
+Each item goes one of two ways (set by queue_reels.py when it was queued):
 
 - mode "trial": Instagram trial reel, auto-graduating (SS_PERFORMANCE).
 - mode "page":  normal Instagram reel.
@@ -82,7 +82,7 @@ def save(items: list[dict], message: str) -> None:
     for attempt in range(4):
         if subprocess.run(["git", "-C", str(ROOT), "push", "-q"]).returncode == 0:
             return
-        # queue.py may have pushed new items meanwhile; they touch other lines.
+        # queue_reels.py may have pushed new items meanwhile; they touch other lines.
         subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase"], check=True)
         time.sleep(2 * (attempt + 1))
     raise RuntimeError("could not push queue.json")

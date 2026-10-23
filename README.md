@@ -4,7 +4,7 @@ Posts approved Wingman X-style reels on a schedule. GitHub Actions runs
 `publish_due.py` every 30 minutes; it posts at most one item whose `due_at` has
 passed, then commits the result back to `queue.json`.
 
-Items are added from the Mac by `Wingman X-style reels/daily/queue.py` after
+Items are added from the Mac by `Wingman X-style reels/daily/queue_reels.py` after
 Arthur approves a batch. Nothing in this repo drafts or decides content.
 
 | mode  | Instagram                               | Facebook Page        |
