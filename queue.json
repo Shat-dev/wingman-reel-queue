@@ -406,5 +406,18 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792929804/reel-queue/186-ask-number-dim.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792929805/reel-queue/186-ask-number-dim.fb.mp4"
+  },
+  {
+    "id": "2026-10-25-motion-001-alarm",
+    "card": "motion-001-alarm",
+    "slug": "motion-alarm",
+    "kind": "new",
+    "mode": "trial",
+    "caption": "Dating apps make money when you stay single.\n\n63% of men under 30 are single (Pew, 2022). The fix isn't another swipe. Look up, walk over, say hi.\n\nFollow @app.wingman to learn how to walk over and start the conversation.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating apps, dating crisis, how to approach women, how to talk to women, dating confidence, dating skills for men, modern dating advice, social confidence for men, meet women in real life, how to be better at dating]",
+    "due_at": "2026-10-25T08:55-04:00",
+    "status": "publishing",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792932927/reel-queue/motion-001-alarm.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792932927/reel-queue/motion-001-alarm.mp4",
+    "ig_audio_id": null
   }
 ]
