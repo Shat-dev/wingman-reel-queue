@@ -15,7 +15,8 @@ normal reel from that copy, which has the audio mixed in, because Facebook
 cannot attach an Instagram sound and has no trial reels. Arthur's call
 (2026-10-23): trial cards go to Facebook normally too.
 
-Both Instagram paths attach the sound in config.json (ig_audio_id).
+Both Instagram paths attach the sound in config.json (ig_audio_id), unless
+the item sets its own ig_audio_id (null: no sound, keep the video's audio).
 
 **Instagram publishes cannot be undone through the API.** So the item is
 marked "publishing" and that is committed *before* media_publish is called. If
@@ -98,8 +99,12 @@ def create_container(item: dict) -> str:
         "video_url": item["ig_video_url"],
         "caption": item["caption"],
         "share_to_feed": "true",
-        "audio_configuration": json.dumps({"audio_id": CONFIG["ig_audio_id"]}),
     }
+    # An item can opt out of the attached sound (ig_audio_id: null), e.g. a reel
+    # with its own voice-over, which the sound would play over.
+    audio = item.get("ig_audio_id", CONFIG["ig_audio_id"])
+    if audio:
+        params["audio_configuration"] = json.dumps({"audio_id": audio})
     if item["mode"] == "trial":
         params["trial_params"] = json.dumps({"graduation_strategy": CONFIG["trial_graduation"]})
     cid = graph("POST", f"{IG_ID}/media", **params)["id"]
