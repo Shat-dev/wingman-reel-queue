@@ -302,5 +302,29 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792902535/reel-queue/185-no-spark.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792902536/reel-queue/185-no-spark.fb.mp4"
+  },
+  {
+    "id": "2026-10-25-reposts-190-flirt-2-dim",
+    "card": "190-flirt-2-dim",
+    "slug": "flirt-2-dim",
+    "kind": "rehook",
+    "mode": "trial",
+    "caption": "Part one was what to say. This is everything that happens without either of you saying it.\n\nFollow @app.wingman to learn the part of flirting that isn't the words.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-10-29T09:00-04:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792929566/reel-queue/190-flirt-2-dim.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792929567/reel-queue/190-flirt-2-dim.fb.mp4"
+  },
+  {
+    "id": "2026-10-25-reposts-192-not-trying-dim",
+    "card": "192-not-trying-dim",
+    "slug": "not-trying-dim",
+    "kind": "rehook",
+    "mode": "trial",
+    "caption": "Trying hard feels like effort to you. To her, it feels like pressure.\n\nFollow @app.wingman to learn why the man who isn't trying is the one she wants to talk to.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-10-29T12:00-04:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792929570/reel-queue/192-not-trying-dim.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1792929571/reel-queue/192-not-trying-dim.fb.mp4"
   }
 ]
