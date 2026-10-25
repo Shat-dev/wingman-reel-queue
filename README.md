@@ -12,7 +12,10 @@ Arthur approves a batch. Nothing in this repo drafts or decides content.
 | trial | trial reel, auto-graduates (SS_PERFORMANCE) | normal reel, audio mixed in |
 | page  | normal reel                             | normal reel, audio mixed in |
 
-Both Instagram paths attach the sound in `config.json` (`ig_audio_id`).
+Both Instagram paths attach the sound in `config.json` (`ig_audio_id`). An item
+with its own `"ig_audio_id": null` posts with no attached sound and keeps the
+video's audio (the motion reels, which carry a voice-over); its `fb_video_url`
+is then the same file, with nothing mixed in.
 
 ## Statuses
 
