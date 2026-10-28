@@ -479,5 +479,18 @@
     "ig_media_id": "17878373544633320",
     "published_at": "2026-10-25T12:56:21+00:00",
     "fb_video_id": "1404894788423776"
+  },
+  {
+    "id": "2026-10-28-cartoon-001-alarm",
+    "card": "cartoon-001-alarm",
+    "slug": "cartoon-alarm",
+    "kind": "new",
+    "mode": "page",
+    "caption": "You freeze when you see her because your brain thinks you're in danger. That's an old alarm, and you can switch it off.\n\nFollow @app.wingman to learn how to walk over even when your heart is racing.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[approach anxiety, how to approach women, how to talk to women, dating confidence, dating skills for men, social confidence for men, meet women in real life, modern dating advice, how to be better at dating]",
+    "due_at": "2026-10-28T19:04-04:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1793228661/reel-queue/cartoon-001-alarm.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1793228661/reel-queue/cartoon-001-alarm.mp4",
+    "ig_audio_id": null
   }
 ]
