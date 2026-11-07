@@ -613,5 +613,57 @@
     "ig_media_id": "18113184563463710",
     "published_at": "2026-11-06T23:47:54+00:00",
     "fb_video_id": "4609523009330371"
+  },
+  {
+    "id": "2026-11-07-b2-remember",
+    "card": "b2-remember",
+    "slug": "remember",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "Being memorable isn't charisma. It's one small thing she said, brought back later.\n\nFollow @app.wingman to learn the one habit that makes a conversation stick.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-07T09:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037527/reel-queue/b2-remember.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037527/reel-queue/b2-remember.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-07-b2-nice-men",
+    "card": "b2-nice-men",
+    "slug": "nice-men",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "She didn't reject you. She filed you as friendly, and nothing you did said otherwise.\n\nFollow @app.wingman to learn why being nice reads as friendship until you say something else.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-07T15:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037531/reel-queue/b2-nice-men.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037531/reel-queue/b2-nice-men.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-07-b2-notice",
+    "card": "b2-notice",
+    "slug": "notice",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "She's made up half her mind before you say anything. Here's what she used.\n\nFollow @app.wingman to learn what she's reading in the ten seconds before you open your mouth.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-07T21:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037534/reel-queue/b2-notice.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037534/reel-queue/b2-notice.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-07-b2-how-women-want",
+    "card": "b2-how-women-want",
+    "slug": "how-women-want",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "None of this is about being impressive. It's about being easy to say yes to.\n\nFollow @app.wingman to learn what she's actually reading when a stranger walks up.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-08T03:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037537/reel-queue/b2-how-women-want.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794037537/reel-queue/b2-how-women-want.mp4",
+    "ig_audio_id": null
   }
 ]
