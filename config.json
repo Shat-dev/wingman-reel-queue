@@ -3,5 +3,14 @@
   "slots": ["09:00", "12:00", "17:00", "20:00"],
   "ig_audio_id": "1107660630498769",
   "trial_graduation": "SS_PERFORMANCE",
-  "graph_version": "v21.0"
+  "graph_version": "v21.0",
+  "accounts": {
+    "de": {
+      "label": "@wingman.app.de",
+      "ig_business_id": "17841471867028707",
+      "fb_page_id": "1399762853225517",
+      "timezone": "Europe/Berlin",
+      "slots": ["08:00", "12:30", "18:00", "21:00"]
+    }
+  }
 }

@@ -24,8 +24,14 @@ the run dies after that, the item stays "publishing" and is never retried
 automatically: a duplicate post is worse than a missed one. Check the account
 and set the status by hand.
 
-One item per run. The workflow runs every 30 minutes and slots are hours apart,
-so a backlog drains one post per run rather than in a burst.
+Accounts: an item's "account" picks where it goes. Missing or "en" is
+@app.wingman, with its IDs from the IG_BUSINESS_ID / FB_PAGE_ID secrets. Any
+other key (e.g. "de") is read from config.json "accounts", which holds that
+account's Instagram and Facebook Page IDs; all accounts share META_TOKEN (the
+wingman-poster system user). An account may set its own "ig_audio_id".
+
+One item per run, across all accounts. The workflow runs every 30 minutes and
+slots are hours apart, so a backlog drains one post per run rather than in a burst.
 
 Exit code 1 on any failure, so GitHub emails the repo owner.
 """
@@ -93,7 +99,20 @@ def due(item: dict, now: datetime) -> bool:
     return datetime.fromisoformat(item["due_at"]) <= now
 
 
-def create_container(item: dict) -> str:
+def account(item: dict) -> dict:
+    """Where this item posts: {"key", "label", "ig_id", "page_id", "ig_audio_id"}."""
+    key = item.get("account") or "en"
+    if key == "en":
+        return {"key": "en", "label": "@app.wingman", "ig_id": IG_ID, "page_id": PAGE_ID,
+                "ig_audio_id": CONFIG["ig_audio_id"]}
+    acct = CONFIG.get("accounts", {}).get(key)
+    if not acct:
+        raise GraphError(f"unknown account {key!r}: add it to config.json \"accounts\"")
+    return {"key": key, "label": acct.get("label", key), "ig_id": acct["ig_business_id"],
+            "page_id": acct.get("fb_page_id", ""), "ig_audio_id": acct.get("ig_audio_id", CONFIG["ig_audio_id"])}
+
+
+def create_container(item: dict, acct: dict) -> str:
     params = {
         "media_type": "REELS",
         "video_url": item["ig_video_url"],
@@ -102,12 +121,12 @@ def create_container(item: dict) -> str:
     }
     # An item can opt out of the attached sound (ig_audio_id: null), e.g. a reel
     # with its own voice-over, which the sound would play over.
-    audio = item.get("ig_audio_id", CONFIG["ig_audio_id"])
+    audio = item.get("ig_audio_id", acct["ig_audio_id"])
     if audio:
         params["audio_configuration"] = json.dumps({"audio_id": audio})
     if item["mode"] == "trial":
         params["trial_params"] = json.dumps({"graduation_strategy": CONFIG["trial_graduation"]})
-    cid = graph("POST", f"{IG_ID}/media", **params)["id"]
+    cid = graph("POST", f"{acct['ig_id']}/media", **params)["id"]
     print(f"  instagram container {cid}, waiting for processing...")
     for _ in range(100):
         s = graph("GET", cid, fields="status_code,status")
@@ -119,21 +138,21 @@ def create_container(item: dict) -> str:
     raise GraphError(f"container {cid} not ready after ~8 minutes")
 
 
-def page_token() -> str:
+def page_token(page_id: str) -> str:
     for p in graph("GET", "me/accounts").get("data", []):
-        if p.get("id") == PAGE_ID:
+        if p.get("id") == page_id:
             return p["access_token"]
-    raise GraphError(f"token cannot see Facebook Page {PAGE_ID}")
+    raise GraphError(f"token cannot see Facebook Page {page_id}")
 
 
-def post_facebook(item: dict) -> str:
-    tok = page_token()
-    start = graph("POST", f"{PAGE_ID}/video_reels", token=tok, upload_phase="start")
+def post_facebook(item: dict, page_id: str) -> str:
+    tok = page_token(page_id)
+    start = graph("POST", f"{page_id}/video_reels", token=tok, upload_phase="start")
     r = requests.post(start["upload_url"], timeout=300, headers={
         "Authorization": f"OAuth {tok}", "file_url": item["fb_video_url"]})
     if not r.ok:
         raise GraphError(f"facebook upload: {r.status_code} {r.text[:500]}")
-    graph("POST", f"{PAGE_ID}/video_reels", token=tok, upload_phase="finish",
+    graph("POST", f"{page_id}/video_reels", token=tok, upload_phase="finish",
           video_id=start["video_id"], video_state="PUBLISHED", description=item["caption"])
     return start["video_id"]
 
@@ -144,9 +163,8 @@ def main() -> int:
     ap.add_argument("--id")
     args = ap.parse_args()
 
-    missing = [k for k, v in (("META_TOKEN", TOKEN), ("IG_BUSINESS_ID", IG_ID), ("FB_PAGE_ID", PAGE_ID)) if not v]
-    if missing:
-        print(f"missing env: {', '.join(missing)}")
+    if not TOKEN:
+        print("missing env: META_TOKEN")
         return 1
 
     items = load()
@@ -155,7 +173,9 @@ def main() -> int:
         print(f"warning: left in 'publishing' by a run that died, check Instagram by hand: {', '.join(stuck)}")
 
     now = datetime.now(timezone.utc)
-    queued = sorted((i for i in items if i["status"] == "queued"), key=lambda i: i["due_at"])
+    # Compare real times, not strings: accounts queue in different UTC offsets.
+    queued = sorted((i for i in items if i["status"] == "queued"),
+                    key=lambda i: datetime.fromisoformat(i["due_at"]))
     if args.id:
         queued = [i for i in queued if i["id"] == args.id]
     pick = queued[0] if args.dry_run and queued else next((i for i in queued if due(i, now)), None)
@@ -163,9 +183,26 @@ def main() -> int:
         print("nothing due")
         return 0
 
-    print(f"{pick['id']}  mode={pick['mode']}  due {pick['due_at']}")
     try:
-        cid = create_container(pick)
+        acct = account(pick)
+    except GraphError as e:
+        # Mark it failed so one bad item does not block the rest of the queue.
+        if not args.dry_run:
+            pick.update(status="failed", error=str(e))
+            save(items, f"failed: {pick['id']}")
+        print(e)
+        return 1
+    missing = [k for k, v in (("IG_BUSINESS_ID", acct["ig_id"]), ("FB_PAGE_ID", acct["page_id"])) if not v]
+    if missing and acct["key"] == "en":
+        print(f"missing env: {', '.join(missing)}")
+        return 1
+    if not acct["ig_id"]:
+        print(f"account {acct['key']} has no ig_business_id in config.json")
+        return 1
+
+    print(f"{pick['id']}  {acct['label']}  mode={pick['mode']}  due {pick['due_at']}")
+    try:
+        cid = create_container(pick, acct)
     except (GraphError, requests.RequestException) as e:
         if args.dry_run:
             print(f"dry run failed: {e}")
@@ -182,7 +219,7 @@ def main() -> int:
     pick["status"] = "publishing"
     save(items, f"publishing: {pick['id']}")
     try:
-        media_id = graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+        media_id = graph("POST", f"{acct['ig_id']}/media_publish", creation_id=cid)["id"]
     except (GraphError, requests.RequestException) as e:
         # A failed call can still have published; leave it for a human.
         pick["error"] = f"instagram publish call failed, check the account: {e}"
@@ -196,9 +233,9 @@ def main() -> int:
     pick.update(ig_media_id=media_id, published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     print(f"  instagram published: {media_id} {pick.get('ig_permalink', '')}")
 
-    if pick.get("fb_video_url"):
+    if pick.get("fb_video_url") and acct["page_id"]:
         try:
-            pick["fb_video_id"] = post_facebook(pick)
+            pick["fb_video_id"] = post_facebook(pick, acct["page_id"])
             print(f"  facebook published: {pick['fb_video_id']}")
         except (GraphError, requests.RequestException) as e:
             pick.update(status="fb_failed", error=f"facebook: {e}")

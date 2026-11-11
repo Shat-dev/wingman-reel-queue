@@ -17,6 +17,25 @@ with its own `"ig_audio_id": null` posts with no attached sound and keeps the
 video's audio (the motion reels, which carry a voice-over); its `fb_video_url`
 is then the same file, with nothing mixed in.
 
+## Accounts
+
+| account | Instagram        | Facebook Page   | slots (`config.json`)                  |
+|---------|------------------|-----------------|----------------------------------------|
+| `en` (or no `account` field) | @app.wingman | Wingman | `slots`, New York time |
+| `de`    | @wingman.app.de  | Wingman Deutsch | `accounts.de.slots`, Berlin time       |
+
+An item's `account` decides where it posts. English IDs come from the secrets;
+every other account's IDs live in `config.json` `accounts`. All accounts use the
+same `META_TOKEN` (system user wingman-poster in the app.wingman portfolio; the
+German Page and Instagram are owned by the separate "wingman.app.de" portfolio
+and shared to app.wingman as a partner, 2026-11-12).
+
+Queue German cards with `queue_reels.py daily/DAY [slug ...] --account de`.
+**@wingman.app.de cannot post trial reels yet** (Instagram's follower minimum,
+error 2207081), so German items must be `mode: "page"`, which is what
+`queue_reels.py` writes. `queue_motion.py` is English-only (trial mode, English
+voice-over).
+
 ## Statuses
 
 - `queued`: waiting for its slot.
@@ -31,7 +50,7 @@ A failed run exits 1 and GitHub emails the repo owner.
 
 ## Changing things
 
-- Times: `config.json` `slots` (New York time). Applies to cards queued after the change.
+- Times: `config.json` `slots` (New York time), `accounts.<key>.slots` per other account. Applies to cards queued after the change.
 - Pull a card before it posts: delete its entry from `queue.json` and push.
 - Run now: Actions tab, "Publish due reel", Run workflow.
 - Secrets: `META_TOKEN`, `IG_BUSINESS_ID`, `FB_PAGE_ID` (Settings, Secrets, Actions).
