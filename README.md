@@ -1,8 +1,9 @@
 # reel-queue
 
-Posts approved Wingman X-style reels on a schedule. GitHub Actions runs
-`publish_due.py` every 30 minutes; it posts at most one item whose `due_at` has
-passed, then commits the result back to `queue.json`.
+Posts approved Wingman X-style reels on a schedule. A cron-job.org job starts the
+"Publish due reel" workflow at :02 and :32 every hour; it runs `publish_due.py`,
+which posts at most one item whose `due_at` has passed, then commits the result
+back to `queue.json`. So an item goes out within ~5 minutes of its slot.
 
 Items are added from the Mac by `Wingman X-style reels/daily/queue_reels.py` after
 Arthur approves a batch. Nothing in this repo drafts or decides content.
@@ -47,6 +48,33 @@ voice-over).
 - `fb_failed`: live on Instagram, the Facebook post failed. `error` says why.
 
 A failed run exits 1 and GitHub emails the repo owner.
+
+## The trigger
+
+GitHub's own `schedule` is best-effort and, for this repo, fired only 3–7 times a
+day instead of 48 (median gap 5 h, Oct–Nov 2026), so posts went out hours late.
+The workflow is therefore started from outside:
+
+- **cron-job.org** (Arthur's free account), job "wingman reel-queue publish":
+  `POST https://api.github.com/repos/Shat-dev/wingman-reel-queue/actions/workflows/publish.yml/dispatches`,
+  body `{"ref":"main"}`, headers `Accept: application/vnd.github+json`,
+  `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2022-11-28`.
+  Runs at minutes 2 and 32 of every hour. GitHub answers `204` on success.
+  cron-job.org emails Arthur if it fails.
+- **Token**: fine-grained personal access token "reel-queue cron-job.org", only this
+  repository, permission Actions: read and write (nothing else). It expires; when it
+  does, the cron-job.org job starts getting `401`. Make a new one with the same
+  settings and paste it into the job's Authorization header.
+- **Backstop**: the workflow's own `schedule` (`17 * * * *`) still runs whenever
+  GitHub gets to it.
+
+Each run bills at least one Actions minute: ~1,500 of the 2,000 free minutes a
+month for this private repo. Do not tighten the cron-job.org interval below 30
+minutes without checking Actions usage first.
+
+Pause publishing: disable the cron-job.org job **and** the workflow (Actions tab,
+"Publish due reel", "...", Disable workflow). The concurrency group means two
+triggers never publish at the same time; they run one after the other.
 
 ## Changing things
 

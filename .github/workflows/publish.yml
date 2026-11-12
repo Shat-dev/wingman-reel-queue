@@ -1,8 +1,11 @@
 name: Publish due reel
 
 on:
+  # The real clock is cron-job.org, which calls workflow_dispatch at :02 and :32
+  # every hour (see README). GitHub's own schedule fires only a few times a day
+  # in practice, so it is just a backstop, hourly to save Actions minutes.
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
