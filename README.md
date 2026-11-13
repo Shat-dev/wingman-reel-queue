@@ -63,11 +63,15 @@ The workflow is therefore started from outside:
   cron-job.org emails Arthur if it fails.
 - **Token**: fine-grained personal access token "reel-queue cron-job.org", only this
   repository, permission Actions: read and write (nothing else). It expires; when it
-  does, the cron-job.org job starts getting `404 Not Found` (GitHub hides a private repo
-  from a token that can't reach it, so it is 404, not 401; that is how it showed on
-  2026-11-12, and after 26 failures cron-job.org disabled the job by itself). Make a new
-  one with the same settings, paste it into the job's Authorization header, and re-enable
-  the job.
+  does, make a new one with the same settings and paste it into the job's Authorization
+  header. The current one (2026-11-13) has no expiry.
+- **A 404 from GitHub means the call carried no usable token**, not a wrong URL: GitHub
+  hides a private repo from a request it can't authorise. On 2026-11-12 the job was found
+  saved as a plain GET with no headers or body, so every call 404'd, cron-job.org disabled
+  the job by itself after 26 failures, and reels went out 6 to 10 hours late on GitHub's
+  backstop alone. Fixed 2026-11-13: POST, body `{"ref":"main"}`, headers Accept,
+  X-GitHub-Api-Version, Content-Type and Authorization. If cron-job.org emails about
+  failures, check the job's Advanced tab before touching the token.
 - **Backstop**: the workflow's own `schedule` (`17 * * * *`) still runs whenever
   GitHub gets to it.
 
