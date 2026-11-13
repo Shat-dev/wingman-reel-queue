@@ -63,8 +63,11 @@ The workflow is therefore started from outside:
   cron-job.org emails Arthur if it fails.
 - **Token**: fine-grained personal access token "reel-queue cron-job.org", only this
   repository, permission Actions: read and write (nothing else). It expires; when it
-  does, the cron-job.org job starts getting `401`. Make a new one with the same
-  settings and paste it into the job's Authorization header.
+  does, the cron-job.org job starts getting `404 Not Found` (GitHub hides a private repo
+  from a token that can't reach it, so it is 404, not 401; that is how it showed on
+  2026-11-12, and after 26 failures cron-job.org disabled the job by itself). Make a new
+  one with the same settings, paste it into the job's Authorization header, and re-enable
+  the job.
 - **Backstop**: the workflow's own `schedule` (`17 * * * *`) still runs whenever
   GitHub gets to it.
 
