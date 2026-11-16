@@ -24,22 +24,28 @@ is then the same file, with nothing mixed in.
 |---------|------------------|-----------------|----------------------------------------|
 | `en` (or no `account` field) | @app.wingman | Wingman | `slots`, New York time |
 | `de`    | @wingman.app.de  | Wingman Deutsch | `accounts.de.slots`, Berlin time       |
+| `fr`    | @wingman.app.fr  | Wingman Français | `accounts.fr.slots`, Paris time       |
+| `es`    | @wingman.app.es  | Wingman Español | `accounts.es.slots`, Mexico City time  |
 
 An item's `account` decides where it posts. English IDs come from the secrets;
 every other account's IDs live in `config.json` `accounts`. All accounts use the
 same `META_TOKEN` (system user wingman-poster in the app.wingman portfolio; the
 German Page and Instagram are owned by the separate "wingman.app.de" portfolio
-and shared to app.wingman as a partner, 2026-11-12).
+and shared to app.wingman as a partner, 2026-11-12; the French and Spanish Pages and
+Instagram accounts are owned by app.wingman itself, added to the queue 2026-11-16).
 
 Queue German cards with `queue_reels.py daily/DAY [slug ...] --account de`, and German
-skits with `queue_motion.py <reel>-de ... --reel --account de`.
-**@wingman.app.de cannot post trial reels yet** (Instagram's follower minimum,
-error 2207081), so German items must be `mode: "page"`, which is what both
-scripts write for it.
+skits with `queue_motion.py <reel>-de ... --reel --account de`. French and Spanish work
+the same way with `--account fr` / `--account es` and reel folders ending in `-fr` / `-es`.
+**@wingman.app.de, @wingman.app.fr and @wingman.app.es cannot post trial reels yet**
+(Instagram's follower minimum, error 2207081), so their items must be `mode: "page"`,
+which is what both scripts write for them.
 
 Motion reels (skits) have their own slots, 5 a day per account since 2026-11-16:
-`motion_slots` (New York) and `accounts.de.motion_slots` (Berlin). They are
-staggered so the two accounts never fall due in the same run.
+`motion_slots` (New York) and `accounts.<key>.motion_slots` (Berlin, Paris, Mexico
+City). They are staggered so no two accounts fall due in the same run. Mexico has no
+summer time, so from March to October three Spanish slots land on an English one and
+that reel goes out one run (30 minutes) later.
 
 ## Statuses
 
