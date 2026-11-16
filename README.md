@@ -31,11 +31,15 @@ same `META_TOKEN` (system user wingman-poster in the app.wingman portfolio; the
 German Page and Instagram are owned by the separate "wingman.app.de" portfolio
 and shared to app.wingman as a partner, 2026-11-12).
 
-Queue German cards with `queue_reels.py daily/DAY [slug ...] --account de`.
+Queue German cards with `queue_reels.py daily/DAY [slug ...] --account de`, and German
+skits with `queue_motion.py <reel>-de ... --reel --account de`.
 **@wingman.app.de cannot post trial reels yet** (Instagram's follower minimum,
-error 2207081), so German items must be `mode: "page"`, which is what
-`queue_reels.py` writes. `queue_motion.py` is English-only (trial mode, English
-voice-over).
+error 2207081), so German items must be `mode: "page"`, which is what both
+scripts write for it.
+
+Motion reels (skits) have their own slots, 5 a day per account since 2026-11-16:
+`motion_slots` (New York) and `accounts.de.motion_slots` (Berlin). They are
+staggered so the two accounts never fall due in the same run.
 
 ## Statuses
 
