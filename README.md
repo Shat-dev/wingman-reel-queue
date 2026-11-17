@@ -47,6 +47,10 @@ City). They are staggered so no two accounts fall due in the same run. Mexico ha
 summer time, so from March to October three Spanish slots land on an English one and
 that reel goes out one run (30 minutes) later.
 
+French and Spanish post 2 a day since 2026-11-17 (Arthur): `accounts.fr` 12:00 and 20:00
+Paris, `accounts.es` 13:30 and 20:30 Mexico City (13:30 is 20:30 in Madrid), the same two
+times for cards and skits. English and German keep their own lists.
+
 ## Statuses
 
 - `queued`: waiting for its slot.
