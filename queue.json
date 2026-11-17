@@ -1726,5 +1726,70 @@
     "ig_media_id": "18123627362056289",
     "published_at": "2026-11-16T12:31:36+00:00",
     "fb_video_id": "972271982255680"
+  },
+  {
+    "id": "2026-11-16-skit-bar",
+    "card": "skit-bar",
+    "slug": "skit-bar",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "Three questions about her beer is an interview. One joke is a conversation.\n\nFollow @app.wingman to learn how to walk over at a bar and leave her smiling.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-17T09:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883176/reel-queue/skit-bar.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883176/reel-queue/skit-bar.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-16-skit-gym-color-v1",
+    "card": "skit-gym-color-v1",
+    "slug": "skit-gym-color-v1",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "The gym is the only room you'll be standing in again on Thursday. That changes what an approach has to be.\n\nFollow @app.wingman to learn why the gym is the easiest place to get good at this.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-17T10:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883180/reel-queue/skit-gym-color-v1.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883180/reel-queue/skit-gym-color-v1.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-16-skit-rejection-v2",
+    "card": "skit-rejection-v2",
+    "slug": "skit-rejection-v2",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "He took the no well. That's the part she remembers.\n\nFollow @app.wingman to learn how to hear a no without making it weird.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-17T11:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883184/reel-queue/skit-rejection-v2.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883184/reel-queue/skit-rejection-v2.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-16-skit-approach-v2",
+    "card": "skit-approach-v2",
+    "slug": "skit-approach-v2",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "The opener isn't a question. It's something you noticed.\n\nFollow @app.wingman to learn how to start talking without interviewing her.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-17T12:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883190/reel-queue/skit-approach-v2.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883190/reel-queue/skit-approach-v2.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-16-skit-with-friends-color-v2",
+    "card": "skit-with-friends-color-v2",
+    "slug": "skit-with-friends-color-v2",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "She's almost never alone. The men waiting for that are still waiting.\n\nFollow @app.wingman to learn how to walk up to a group without her friends shutting it down.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-17T13:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883195/reel-queue/skit-with-friends-color-v2.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794883195/reel-queue/skit-with-friends-color-v2.mp4",
+    "ig_audio_id": null
   }
 ]
