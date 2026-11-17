@@ -167,6 +167,12 @@ def main() -> int:
         print("missing env: META_TOKEN")
         return 1
 
+    if COMMIT and not args.dry_run:
+        # Read the queue as it is now, not as it was when this run was triggered. Two triggers seconds apart (the
+        # cron-job.org call and a manual one) wait on each other, but the second still checks out the commit from its
+        # trigger time, so without this it saw an already-posted item as "queued" and posted it again (2026-11-17,
+        # skit-fridge went up twice).
+        subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase"], check=True)
     items = load()
     stuck = [i["id"] for i in items if i["status"] == "publishing"]
     if stuck:
