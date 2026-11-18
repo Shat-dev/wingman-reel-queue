@@ -63,6 +63,20 @@
         "13:30",
         "20:30"
       ]
+    },
+    "ja": {
+      "label": "@wingman.app.jp",
+      "ig_business_id": "17841451456601146",
+      "fb_page_id": "1415612784979721",
+      "timezone": "Asia/Tokyo",
+      "slots": [
+        "12:00",
+        "21:00"
+      ],
+      "motion_slots": [
+        "12:00",
+        "21:00"
+      ]
     }
   }
 }

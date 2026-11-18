@@ -26,18 +26,22 @@ is then the same file, with nothing mixed in.
 | `de`    | @wingman.app.de  | Wingman Deutsch | `accounts.de.slots`, Berlin time       |
 | `fr`    | @wingman.app.fr  | Wingman Français | `accounts.fr.slots`, Paris time       |
 | `es`    | @wingman.app.es  | Wingman Español | `accounts.es.slots`, Mexico City time  |
+| `ja`    | @wingman.app.jp  | Wingman 日本語 | `accounts.ja.slots`, Tokyo time        |
 
 An item's `account` decides where it posts. English IDs come from the secrets;
 every other account's IDs live in `config.json` `accounts`. All accounts use the
 same `META_TOKEN` (system user wingman-poster in the app.wingman portfolio; the
 German Page and Instagram are owned by the separate "wingman.app.de" portfolio
 and shared to app.wingman as a partner, 2026-11-12; the French and Spanish Pages and
-Instagram accounts are owned by app.wingman itself, added to the queue 2026-11-16).
+Instagram accounts are owned by app.wingman itself, added to the queue 2026-11-16; the
+Japanese Page and Instagram account likewise, added 2026-11-18. The Japanese key is the
+language, `ja`, although the handle ends in `.jp`).
 
 Queue German cards with `queue_reels.py daily/DAY [slug ...] --account de`, and German
 skits with `queue_motion.py <reel>-de ... --reel --account de`. French and Spanish work
-the same way with `--account fr` / `--account es` and reel folders ending in `-fr` / `-es`.
-**@wingman.app.de, @wingman.app.fr and @wingman.app.es cannot post trial reels yet**
+the same way with `--account fr` / `--account es` / `--account ja` and reel folders ending
+in `-fr` / `-es` / `-ja`.
+**@wingman.app.de, @wingman.app.fr, @wingman.app.es and @wingman.app.jp cannot post trial reels yet**
 (Instagram's follower minimum, error 2207081), so their items must be `mode: "page"`,
 which is what both scripts write for them.
 
@@ -49,7 +53,9 @@ that reel goes out one run (30 minutes) later.
 
 French and Spanish post 2 a day since 2026-11-17 (Arthur): `accounts.fr` 12:00 and 20:00
 Paris, `accounts.es` 13:30 and 20:30 Mexico City (13:30 is 20:30 in Madrid), the same two
-times for cards and skits. English and German keep their own lists.
+times for cards and skits. English and German keep their own lists. Japanese starts on
+the same 2 a day, `accounts.ja` 12:00 and 21:00 Tokyo (03:00 and 12:00 UTC, clear of the
+other accounts' slots); generic lunch and evening picks, no follower data yet.
 
 ## Statuses
 
