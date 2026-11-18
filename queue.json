@@ -2391,5 +2391,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999101/reel-queue/skit-with-friends-color-v3-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999101/reel-queue/skit-with-friends-color-v3-es.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-18-skit-dog2-de-de",
+    "account": "de",
+    "card": "skit-dog2-de",
+    "slug": "skit-dog2-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Du musst nichts Kluges sagen. Sag, was du siehst.\n\nFolge @wingman.app.de und lerne, ein Gespräch anzufangen, ohne sie auszufragen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-11-19T19:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999423/reel-queue/skit-dog2-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999423/reel-queue/skit-dog2-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-18-skit-basket-de-de",
+    "account": "de",
+    "card": "skit-basket-de",
+    "slug": "skit-basket-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ein Lacher schlägt jede perfekte Frage.\n\nFolge @wingman.app.de und lerne, aus einem kleinen Moment ein echtes Gespräch zu machen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-11-19T21:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999427/reel-queue/skit-basket-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999427/reel-queue/skit-basket-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-18-skit-train-de-de",
+    "account": "de",
+    "card": "skit-train-de",
+    "slug": "skit-train-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr wartet auf denselben Zug. Mehr Gemeinsamkeit brauchst du nicht.\n\nFolge @wingman.app.de und lerne, eine Fremde anzusprechen, ohne dass es komisch wird.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-11-20T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999430/reel-queue/skit-train-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1794999430/reel-queue/skit-train-de.mp4",
+    "ig_audio_id": null
   }
 ]
