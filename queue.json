@@ -3591,5 +3591,18 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795163238/reel-queue/skit-with-friends-color-v4-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795163238/reel-queue/skit-with-friends-color-v4-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-20-split-just-looked",
+    "card": "split-just-looked",
+    "slug": "split-just-looked",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "Same street. Same girl. Two different guys.\nOne kept walking. The other said \"Left one. Trust me.\"\nSend this to the friend who always says \"next time.\"\nPractice this in the Wingman app. The Duolingo for Charisma. Link in Bio.",
+    "due_at": "2026-11-20T09:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795179050/reel-queue/split-just-looked.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795179050/reel-queue/split-just-looked.mp4",
+    "ig_audio_id": null
   }
 ]
