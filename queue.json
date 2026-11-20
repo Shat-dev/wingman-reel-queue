@@ -3640,10 +3640,14 @@
     "mode": "page",
     "caption": "Gleiche Straße. Gleiches Mädchen. Zwei verschiedene Männer.\nDer eine ist weitergegangen. Der andere hat gesagt: \"Die linke. Vertrau mir.\"\nSchick das dem Freund, der immer \"nächstes Mal\" sagt.\nÜb das in der Wingman-App. Duolingo für Charisma. Link in der Bio.",
     "due_at": "2026-11-20T17:30+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795179068/reel-queue/split-just-looked-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795179068/reel-queue/split-just-looked-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/Df-F6eHCGUL/",
+    "ig_media_id": "18155806903546955",
+    "published_at": "2026-11-20T16:33:09+00:00",
+    "fb_video_id": "1151924507488698"
   },
   {
     "id": "2026-11-20-split-just-looked-fr-fr",
