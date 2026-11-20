@@ -51,11 +51,16 @@ City). They are staggered so no two accounts fall due in the same run. Mexico ha
 summer time, so from March to October three Spanish slots land on an English one and
 that reel goes out one run (30 minutes) later.
 
-French and Spanish post 2 a day since 2026-11-17 (Arthur): `accounts.fr` 12:00 and 20:00
-Paris, `accounts.es` 13:30 and 20:30 Mexico City (13:30 is 20:30 in Madrid), the same two
-times for cards and skits. English and German keep their own lists. Japanese starts on
-the same 2 a day, `accounts.ja` 12:00 and 21:00 Tokyo (03:00 and 12:00 UTC, clear of the
-other accounts' slots); generic lunch and evening picks, no follower data yet.
+French, Spanish and Japanese post 5 a day since 2026-11-21 (Arthur: "we want at least
+5-10 a day on each account"; 2 a day before that). Cards and skits share one list per
+account, alternating as queued:
+
+- `accounts.fr` Paris 08:30, 12:00, 18:30, 20:00, 22:00 (07:30, 11:00, 17:30, 19:00, 21:00 UTC)
+- `accounts.es` Mexico City 07:30, 13:30, 17:00, 20:30, 22:00 (13:30, 19:30, 23:00, 02:30, 04:00 UTC; 13:30 is 20:30 in Madrid)
+- `accounts.ja` Tokyo 07:30, 12:00, 18:00, 21:00, 22:00 (22:30, 03:00, 09:00, 12:00, 13:00 UTC)
+
+All picked so no two accounts fall due in the same run in winter time. At 5 a day each
+account burns through its queue in 4 to 5 days, so the daily batches have to keep up.
 
 ## Statuses
 
