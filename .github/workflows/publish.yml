@@ -36,4 +36,10 @@ jobs:
         run: |
           git config user.name "reel-queue bot"
           git config user.email "actions@users.noreply.github.com"
-          python publish_due.py
+          # Up to 3 per run: at 8 a day per account (2026-11-22) two accounts can share a half-hour, and one per run
+          # would push the second back 30 minutes every time. Stops at the first "nothing due" or failure.
+          for n in 1 2 3; do
+            out=$(python publish_due.py) || { echo "$out"; exit 1; }
+            echo "$out"
+            echo "$out" | grep -q "^nothing due" && break
+          done
