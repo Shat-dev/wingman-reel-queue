@@ -3993,5 +3993,61 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224421/reel-queue/skit-approach-v7-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224421/reel-queue/skit-approach-v7-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-21-skit-photos-fr-fr",
+    "account": "fr",
+    "card": "skit-photos-fr",
+    "slug": "skit-photos-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Son appareil photo, c'est ton entrée. Dis ce que tu vois, fais-la rire, puis sors de son cadre.\n\nSuis @wingman.app.fr pour apprendre à lui parler quand elle prend des photos et la laisser avec le sourire.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-11-24T20:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224427/reel-queue/skit-photos-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224427/reel-queue/skit-photos-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-21-skit-with-friends-color-v5-fr-fr",
+    "account": "fr",
+    "card": "skit-with-friends-color-v5-fr",
+    "slug": "skit-with-friends-color-v5-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle n'est presque jamais seule. Ceux qui attendent qu'elle le soit attendent encore.\n\nSuis @wingman.app.fr pour apprendre à aborder un groupe sans te faire recaler par ses copines.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-11-24T22:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224432/reel-queue/skit-with-friends-color-v5-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224432/reel-queue/skit-with-friends-color-v5-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-21-skit-rejection-v5-fr-fr",
+    "account": "fr",
+    "card": "skit-rejection-v5-fr",
+    "slug": "skit-rejection-v5-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Il a bien pris le non. C'est ça qu'elle retient.\n\nSuis @wingman.app.fr pour apprendre à entendre un non sans rendre ça bizarre.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-11-25T08:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224435/reel-queue/skit-rejection-v5-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224435/reel-queue/skit-rejection-v5-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-21-skit-approach-v7-fr-fr",
+    "account": "fr",
+    "card": "skit-approach-v7-fr",
+    "slug": "skit-approach-v7-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "La première phrase n'est pas une question. C'est quelque chose que t'as remarqué.\n\nSuis @wingman.app.fr pour apprendre à lancer la conversation sans lui faire passer un interrogatoire.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-11-25T12:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224438/reel-queue/skit-approach-v7-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795224438/reel-queue/skit-approach-v7-fr.mp4",
+    "ig_audio_id": null
   }
 ]
