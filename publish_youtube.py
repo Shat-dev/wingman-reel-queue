@@ -1,0 +1,358 @@
+"""Upload published skits from queue.json to YouTube Shorts. Runs in GitHub Actions after publish_due.py.
+
+    python publish_youtube.py                    # upload the next waiting skit, if any
+    python publish_youtube.py --dry-run          # show what would go up next, upload nothing
+    python publish_youtube.py --preview 3        # print the title/description of 3 skits per account
+    python publish_youtube.py --test-upload de   # upload one German skit as PRIVATE, then delete it
+
+Which items go to YouTube (config.json "youtube"):
+
+- "enabled" must be true, and the item's account must have "enabled": true under
+  "youtube.accounts" with its refresh token in the environment (the account's "token_env").
+- The item's kind must be in "kinds" (["motion"]: skits only, Arthur 2026-11-23. Cards carry
+  erewhon's Instagram sound, which Content ID could claim, and recoloured reposts are the kind
+  of repeated content YouTube's inauthentic-content policy targets).
+- It must already be live on Instagram or Facebook (status "published" or "fb_failed"), and
+  published at or after "start_after", so switching this on does not dump the whole back
+  catalogue onto a new channel at once. Move "start_after" back to backfill on purpose.
+- At most "daily_cap" uploads per channel in any 24 hours, and one upload per run.
+
+Item fields written here: yt_status ("uploading", "published", "failed"), yt_video_id,
+yt_url, yt_published_at, yt_error. An item left "uploading" by a run that died is NOT retried
+automatically; check the channel, then set yt_status by hand (or delete the key to retry).
+Unlike Instagram, a YouTube video can be deleted, so a duplicate is easy to fix.
+
+A full quota or the channel's daily upload limit is not the item's fault: the item stays
+waiting, the run exits 0, and the next run tries again.
+
+Exit code 1 on any other failure, so GitHub emails the repo owner.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+from youtube_meta import youtube_metadata
+
+ROOT = Path(__file__).resolve().parent
+QUEUE = ROOT / "queue.json"
+CONFIG = json.loads((ROOT / "config.json").read_text())
+YT = CONFIG.get("youtube", {})
+COMMIT = os.environ.get("QUEUE_COMMIT") == "1"
+CLIENT_ID = os.environ.get("YT_CLIENT_ID", "")
+CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
+
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+VIDEOS_URL = "https://www.googleapis.com/youtube/v3/videos"
+CHANNELS_URL = "https://www.googleapis.com/youtube/v3/channels"
+# Errors that mean "not now", not "this video is bad".
+WAIT_REASONS = {"quotaExceeded", "uploadLimitExceeded", "rateLimitExceeded", "userRateLimitExceeded"}
+
+
+class YouTubeError(RuntimeError):
+    def __init__(self, message: str, reason: str = ""):
+        super().__init__(message)
+        self.reason = reason
+
+
+def load() -> list[dict]:
+    return json.loads(QUEUE.read_text())
+
+
+def save(items: list[dict], message: str) -> None:
+    QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n")
+    if not COMMIT:
+        return
+    subprocess.run(["git", "-C", str(ROOT), "add", "queue.json"], check=True)
+    subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", message], check=True)
+    for attempt in range(4):
+        if subprocess.run(["git", "-C", str(ROOT), "push", "-q"]).returncode == 0:
+            return
+        subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase"], check=True)
+        time.sleep(2 * (attempt + 1))
+    raise RuntimeError("could not push queue.json")
+
+
+def account_key(item: dict) -> str:
+    return item.get("account") or "en"
+
+
+def yt_account(key: str, need_token: bool = True) -> dict | None:
+    """The account's YouTube settings if it may upload now, else None."""
+    acct = YT.get("accounts", {}).get(key)
+    if not acct or not acct.get("enabled"):
+        return None
+    if need_token and not os.environ.get(acct.get("token_env", "")):
+        return None
+    return acct
+
+
+def parse_time(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+def candidates(items: list[dict], ignore_switches: bool = False, need_token: bool = True) -> list[dict]:
+    """Skits that are live elsewhere and not yet on YouTube, oldest first."""
+    start = parse_time(YT["start_after"]) if YT.get("start_after") else None
+    kinds = set(YT.get("kinds", ["motion"]))
+    out = []
+    for i in items:
+        if i.get("yt_status") or i.get("kind") not in kinds:
+            continue
+        if i.get("status") not in ("published", "fb_failed") or not i.get("published_at"):
+            continue
+        if not ignore_switches and (start and parse_time(i["published_at"]) < start):
+            continue
+        if not ignore_switches and not yt_account(account_key(i), need_token):
+            continue
+        out.append(i)
+    return sorted(out, key=lambda i: parse_time(i["published_at"]))
+
+
+def uploads_last_day(items: list[dict], key: str, now: datetime) -> int:
+    since = now - timedelta(hours=24)
+    return sum(1 for i in items if account_key(i) == key and i.get("yt_published_at")
+               and parse_time(i["yt_published_at"]) >= since)
+
+
+def pick(items: list[dict], now: datetime, need_token: bool = True) -> dict | None:
+    cap = int(YT.get("daily_cap", 6))
+    for item in candidates(items, need_token=need_token):
+        if uploads_last_day(items, account_key(item), now) < cap:
+            return item
+    return None
+
+
+def video_body(item: dict, acct: dict, privacy: str) -> dict:
+    lang = acct.get("language", account_key(item))
+    meta = youtube_metadata(item["caption"], lang)
+    return {
+        "snippet": {
+            "title": meta["title"],
+            "description": meta["description"],
+            "tags": meta["tags"],
+            "categoryId": str(YT.get("category_id", "26")),  # 26 = Howto & Style
+            "defaultLanguage": lang,
+            "defaultAudioLanguage": lang,
+        },
+        "status": {
+            "privacyStatus": privacy,
+            "selfDeclaredMadeForKids": False,
+            # Stick-figure motion graphics: not realistic footage, so no altered-content label.
+            "containsSyntheticMedia": bool(YT.get("contains_synthetic_media", False)),
+        },
+    }
+
+
+def access_token(acct: dict) -> str:
+    r = requests.post(TOKEN_URL, timeout=30, data={
+        "client_id": CLIENT_ID, "client_secret": CLIENT_SECRET,
+        "refresh_token": os.environ[acct["token_env"]], "grant_type": "refresh_token"})
+    if not r.ok:
+        # invalid_grant: the token was revoked, or the consent screen is still in "Testing" (7-day tokens).
+        raise YouTubeError(f"token refresh for {acct['token_env']}: {r.status_code} {r.text[:300]}")
+    return r.json()["access_token"]
+
+
+def error_reason(r: requests.Response) -> str:
+    try:
+        errs = r.json().get("error", {}).get("errors", [])
+        return errs[0].get("reason", "") if errs else ""
+    except ValueError:
+        return ""
+
+
+def check_channel(token: str, acct: dict) -> None:
+    """Refuse to upload if the token belongs to a different channel than config.json says."""
+    want = acct.get("channel_id")
+    if not want:
+        return
+    r = requests.get(CHANNELS_URL, params={"part": "id", "mine": "true"},
+                     headers={"Authorization": f"Bearer {token}"}, timeout=30)
+    if not r.ok:
+        raise YouTubeError(f"channels.list: {r.status_code} {r.text[:300]}", error_reason(r))
+    got = [c["id"] for c in r.json().get("items", [])]
+    if want not in got:
+        raise YouTubeError(f"{acct['token_env']} belongs to channel {got}, config.json says {want}")
+
+
+def download(url: str, dest: Path) -> int:
+    with requests.get(url, stream=True, timeout=120) as r:
+        r.raise_for_status()
+        with dest.open("wb") as fh:
+            for chunk in r.iter_content(1 << 20):
+                fh.write(chunk)
+    return dest.stat().st_size
+
+
+def upload(token: str, body: dict, path: Path) -> dict:
+    size = path.stat().st_size
+    r = requests.post(
+        UPLOAD_URL, timeout=60,
+        params={"uploadType": "resumable", "part": "snippet,status", "notifySubscribers": "false"},
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
+        data=json.dumps(body))
+    if not r.ok:
+        raise YouTubeError(f"upload start: {r.status_code} {r.text[:500]}", error_reason(r))
+    session = r.headers["Location"]
+    with path.open("rb") as fh:
+        r = requests.put(session, data=fh, timeout=600,
+                         headers={"Authorization": f"Bearer {token}", "Content-Type": "video/mp4",
+                                  "Content-Length": str(size)})
+    if not r.ok:
+        raise YouTubeError(f"upload: {r.status_code} {r.text[:500]}", error_reason(r))
+    return r.json()
+
+
+def video_url(item: dict) -> str:
+    # The Facebook copy is the one with sound; for skits it is the same file as the Instagram one.
+    return item.get("yt_video_url") or item.get("fb_video_url") or item["ig_video_url"]
+
+
+def run_upload(item: dict, items: list[dict], dry_run: bool) -> int:
+    key = account_key(item)
+    acct = yt_account(key, need_token=not dry_run)
+    body = video_body(item, acct, "public")
+    print(f"{item['id']}  YouTube {acct.get('label', key)}  published on Instagram {item['published_at']}")
+    print(f"  title: {body['snippet']['title']}")
+    if dry_run:
+        print("dry run: nothing uploaded")
+        return 0
+
+    try:
+        token = access_token(acct)
+        check_channel(token, acct)
+    except (YouTubeError, requests.RequestException) as e:
+        print(f"YouTube sign-in failed, nothing uploaded: {e}")
+        return 1
+
+    item["yt_status"] = "uploading"
+    save(items, f"youtube uploading: {item['id']}")
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "reel.mp4"
+            size = download(video_url(item), path)
+            print(f"  uploading {size / 1024 / 1024:.1f}MB...")
+            video = upload(token, body, path)
+    except YouTubeError as e:
+        if e.reason in WAIT_REASONS:
+            item.pop("yt_status", None)
+            save(items, f"youtube waiting ({e.reason}): {item['id']}")
+            print(f"YouTube says not now ({e.reason}); the skit stays waiting for a later run.")
+            return 0
+        item.update(yt_status="failed", yt_error=str(e)[:500])
+        save(items, f"youtube failed: {item['id']}")
+        print(item["yt_error"])
+        return 1
+    except requests.RequestException as e:
+        # The upload may or may not have landed; leave "uploading" for a human, like Instagram's "publishing".
+        item["yt_error"] = f"connection failed mid-upload, check the channel: {e}"[:500]
+        save(items, f"youtube check: {item['id']}")
+        print(item["yt_error"])
+        return 1
+
+    item.update(yt_status="published", yt_video_id=video["id"],
+                yt_url=f"https://www.youtube.com/shorts/{video['id']}",
+                yt_published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    item.pop("yt_error", None)
+    save(items, f"youtube published: {item['id']}")
+    print(f"  youtube published: {item['yt_url']}")
+    return 0
+
+
+def test_upload(key: str, item_id: str | None) -> int:
+    """Upload one skit as private, confirm it exists, delete it. Proves the token, channel and file path."""
+    acct = YT.get("accounts", {}).get(key)
+    if not acct:
+        print(f"no youtube.accounts.{key} in config.json")
+        return 1
+    if not os.environ.get(acct.get("token_env", "")):
+        print(f"set {acct.get('token_env')} for account {key!r} first")
+        return 1
+    items = load()
+    pool = [i for i in candidates(items, ignore_switches=True) if account_key(i) == key]
+    if item_id:
+        pool = [i for i in items if i["id"] == item_id]
+    if not pool:
+        print(f"no published skit for account {key!r} to test with")
+        return 1
+    item = pool[-1]
+    body = video_body(item, acct, "private")
+    token = access_token(acct)
+    check_channel(token, acct)
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "reel.mp4"
+        download(video_url(item), path)
+        video = upload(token, body, path)
+    print(f"test upload OK: private video {video['id']} on {acct.get('label', key)}: {body['snippet']['title']}")
+    r = requests.delete(VIDEOS_URL, params={"id": video["id"]},
+                        headers={"Authorization": f"Bearer {token}"}, timeout=30)
+    if r.status_code == 204:
+        print("  deleted again; nothing is left on the channel")
+        return 0
+    print(f"  could not delete {video['id']} ({r.status_code} {r.text[:200]}); it is private, delete it in Studio")
+    return 1
+
+
+def preview(per_account: int) -> int:
+    items = load()
+    shown: dict[str, int] = {}
+    for item in reversed(candidates(items, ignore_switches=True)):
+        key = account_key(item)
+        if shown.get(key, 0) >= per_account:
+            continue
+        shown[key] = shown.get(key, 0) + 1
+        acct = YT.get("accounts", {}).get(key, {"language": key})
+        body = video_body(item, acct, "public")["snippet"]
+        print(f"===== {key}  {item['id']}")
+        print(f"TITLE: {body['title']}\n")
+        print(body["description"])
+        print(f"\nTAGS: {', '.join(body['tags'])}\n")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--preview", type=int, metavar="N")
+    ap.add_argument("--test-upload", metavar="ACCOUNT")
+    ap.add_argument("--id", help="with --test-upload: the queue item to use")
+    args = ap.parse_args()
+
+    if args.preview:
+        return preview(args.preview)
+    if not (CLIENT_ID and CLIENT_SECRET) and not args.dry_run:
+        print("youtube: YT_CLIENT_ID / YT_CLIENT_SECRET not set, skipping")
+        return 0
+    if args.test_upload:
+        return test_upload(args.test_upload, args.id)
+    if not YT.get("enabled"):
+        print("youtube: switched off in config.json")
+        return 0
+
+    if COMMIT and not args.dry_run:
+        subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase"], check=True)
+    items = load()
+    stuck = [i["id"] for i in items if i.get("yt_status") == "uploading"]
+    if stuck:
+        print(f"warning: left 'uploading' by a run that died, check YouTube by hand: {', '.join(stuck)}")
+    item = pick(items, datetime.now(timezone.utc), need_token=not args.dry_run)
+    if not item:
+        print("youtube: nothing waiting")
+        return 0
+    return run_upload(item, items, args.dry_run)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

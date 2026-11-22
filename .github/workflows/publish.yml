@@ -43,3 +43,21 @@ jobs:
             echo "$out"
             echo "$out" | grep -q "^nothing due" && break
           done
+      - name: YouTube
+        # After Instagram and Facebook, even if that step failed, so one problem never blocks the other.
+        # Uploads at most one already-published skit per run; does nothing while config.json
+        # "youtube.enabled" is false or the YT_* secrets are missing. See publish_youtube.py.
+        if: ${{ !cancelled() }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          YT_REFRESH_TOKEN_DE: ${{ secrets.YT_REFRESH_TOKEN_DE }}
+          YT_REFRESH_TOKEN_FR: ${{ secrets.YT_REFRESH_TOKEN_FR }}
+          YT_REFRESH_TOKEN_ES: ${{ secrets.YT_REFRESH_TOKEN_ES }}
+          YT_REFRESH_TOKEN_JA: ${{ secrets.YT_REFRESH_TOKEN_JA }}
+          QUEUE_COMMIT: "1"
+        run: |
+          git config user.name "reel-queue bot"
+          git config user.email "actions@users.noreply.github.com"
+          python publish_youtube.py
