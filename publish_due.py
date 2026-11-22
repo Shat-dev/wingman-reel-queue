@@ -33,6 +33,12 @@ wingman-poster system user). An account may set its own "ig_audio_id".
 One item per run, across all accounts. The workflow runs every 30 minutes and
 slots are hours apart, so a backlog drains one post per run rather than in a burst.
 
+X-style cards are Facebook-only (Arthur, 2026-11-22: "make it only post to
+facebook, remove it from instagram entirely except for french"). A card is any
+item whose kind is not "motion"; it skips Instagram and goes straight to the
+Page unless its account is in config.json "card_instagram_accounts" (["fr"]).
+An item can force either way with its own "instagram": true/false.
+
 Exit code 1 on any failure, so GitHub emails the repo owner.
 """
 from __future__ import annotations
@@ -110,6 +116,42 @@ def account(item: dict) -> dict:
         raise GraphError(f"unknown account {key!r}: add it to config.json \"accounts\"")
     return {"key": key, "label": acct.get("label", key), "ig_id": acct["ig_business_id"],
             "page_id": acct.get("fb_page_id", ""), "ig_audio_id": acct.get("ig_audio_id", CONFIG["ig_audio_id"])}
+
+
+def posts_to_instagram(item: dict) -> bool:
+    """Skits (kind "motion") go to Instagram; X-style cards only on the accounts in card_instagram_accounts."""
+    if "instagram" in item:
+        return bool(item["instagram"])
+    if item.get("kind") == "motion":
+        return True
+    return (item.get("account") or "en") in CONFIG.get("card_instagram_accounts", [])
+
+
+def publish_facebook_only(pick: dict, items: list[dict], acct: dict, dry_run: bool) -> int:
+    """A card that skips Instagram. Facebook posts can be deleted, so no "publishing" guard is needed."""
+    print(f"{pick['id']}  {acct['label']} Facebook Page only  due {pick['due_at']}")
+    if not (pick.get("fb_video_url") and acct["page_id"]):
+        err = "facebook-only item has no fb_video_url or the account has no fb_page_id"
+        if not dry_run:
+            pick.update(status="failed", error=err)
+            save(items, f"failed: {pick['id']}")
+        print(err)
+        return 1
+    if dry_run:
+        page_token(acct["page_id"])
+        print("dry run OK: the token can see the Page; nothing posted")
+        return 0
+    try:
+        pick["fb_video_id"] = post_facebook(pick, acct["page_id"])
+    except (GraphError, requests.RequestException) as e:
+        pick.update(status="failed", error=f"facebook: {e}")
+        save(items, f"failed: {pick['id']}")
+        print(pick["error"])
+        return 1
+    pick.update(status="published", published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    print(f"  facebook published: {pick['fb_video_id']}")
+    save(items, f"published (facebook only): {pick['id']}")
+    return 0
 
 
 def create_container(item: dict, acct: dict) -> str:
@@ -198,6 +240,9 @@ def main() -> int:
             save(items, f"failed: {pick['id']}")
         print(e)
         return 1
+    if not posts_to_instagram(pick):
+        return publish_facebook_only(pick, items, acct, args.dry_run)
+
     missing = [k for k, v in (("IG_BUSINESS_ID", acct["ig_id"]), ("FB_PAGE_ID", acct["page_id"])) if not v]
     if missing and acct["key"] == "en":
         print(f"missing env: {', '.join(missing)}")

@@ -13,6 +13,14 @@ Arthur approves a batch. Nothing in this repo drafts or decides content.
 | trial | trial reel, auto-graduates (SS_PERFORMANCE) | normal reel, audio mixed in |
 | page  | normal reel                             | normal reel, audio mixed in |
 
+**X-style cards are Facebook-only since 2026-11-22**, except French (Arthur: "make it
+only post to facebook, remove it from instagram entirely except for french"). Any item
+whose `kind` is not `motion` skips Instagram and goes straight to the Page, unless its
+account is in `config.json` `card_instagram_accounts` (`["fr"]`). Skits are unchanged.
+An item can override with its own `"instagram": true` or `false`. A Facebook-only item
+goes `queued` to `published` (or `failed`) with no `publishing` step, since Facebook
+posts can be deleted.
+
 Both Instagram paths attach the sound in `config.json` (`ig_audio_id`). An item
 with its own `"ig_audio_id": null` posts with no attached sound and keeps the
 video's audio (the motion reels, which carry a voice-over); its `fb_video_url`
