@@ -159,7 +159,8 @@ def create_container(item: dict, acct: dict) -> str:
         "media_type": "REELS",
         "video_url": item["ig_video_url"],
         "caption": item["caption"],
-        "share_to_feed": "true",
+        # Reels tab only: keep reels off the profile grid (Arthur, 2026-11-23).
+        "share_to_feed": "false",
     }
     # An item can opt out of the attached sound (ig_audio_id: null), e.g. a reel
     # with its own voice-over, which the sound would play over.
