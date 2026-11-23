@@ -72,8 +72,10 @@ def published(item_id, account, minutes_ago, **extra):
 
 class Picking(unittest.TestCase):
     YT = {"enabled": True, "start_after": "2026-01-01T00:00:00+00:00", "kinds": ["motion"], "daily_cap": 2,
-          "accounts": {"en": {"enabled": True, "token_env": "T_EN"}, "de": {"enabled": True, "token_env": "T_DE"},
-                       "fr": {"enabled": False, "token_env": "T_FR"}}}
+          "accounts": {"en": {"enabled": True, "token_env": "T_EN", "channel_id": "UC_EN"},
+                       "de": {"enabled": True, "token_env": "T_DE", "channel_id": "UC_DE"},
+                       "fr": {"enabled": False, "token_env": "T_FR", "channel_id": "UC_FR"},
+                       "es": {"enabled": True, "token_env": "T_EN", "channel_id": None}}}
 
     def setUp(self):
         patcher = mock.patch.object(py, "YT", self.YT)
@@ -91,6 +93,7 @@ class Picking(unittest.TestCase):
             published("queued", "en", 300, status="queued"),
             published("done", "en", 400, yt_status="published"),
             published("french", "fr", 500),
+            published("spanish-no-channel-id", "es", 600),
             published("before-start", "en", 0, published_at="2025-12-01T00:00:00+00:00"),
         ]
         self.assertEqual([i["id"] for i in py.candidates(items)], ["old", "new"])

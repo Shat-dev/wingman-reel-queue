@@ -92,6 +92,10 @@ def yt_account(key: str, need_token: bool = True) -> dict | None:
     acct = YT.get("accounts", {}).get(key)
     if not acct or not acct.get("enabled"):
         return None
+    if not acct.get("channel_id"):
+        # Without it check_channel can't catch a token signed in to the wrong channel.
+        print(f"youtube: account {key!r} is enabled but has no channel_id in config.json, skipping it")
+        return None
     if need_token and not os.environ.get(acct.get("token_env", "")):
         return None
     return acct
