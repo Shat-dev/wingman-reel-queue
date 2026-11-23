@@ -143,7 +143,9 @@ and ends with three hashtags from the keywords. The full keyword list becomes th
 |---------|---------|--------|------------|
 | `en` | Wingman | @app.wingman | UChBglvHZWQnvkAjL40TRflg |
 | `de` | Wingman Deutsch | @wingman.deutsch | UClalMVlMsW6q5FfVBEHSXjA |
-| `fr`, `es`, `ja` | not created yet (waiting on YouTube's channel verification) | | |
+| `fr` | Wingman Français | @wingman.francais | UCSD9_YgEzxuh7bN6rJ0WAlg |
+| `es` | Wingman Español | @wingman.espanol | UChjHHgvWU2HcHzqotTG1ReA |
+| `ja` | Wingman 日本語 | @wingman.nihongo | UC81_BSm-euuTW6oe8SU-52w |
 
 All channels are Brand Account channels owned by the Google account hello@getwingman.app.
 Each channel's profile links hold the App Store link tagged `ct=yt_<account>` and its Instagram.
