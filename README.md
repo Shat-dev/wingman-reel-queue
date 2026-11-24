@@ -166,9 +166,13 @@ or the channel's daily upload limit leaves the skit waiting for the next run.
 ### Switching it on
 
 1. Google Cloud (signed in as hello@getwingman.app): create a project, enable "YouTube Data
-   API v3", configure the OAuth consent screen as External with your email as the test user,
-   then **Publish app** so its status is "In production" (in "Testing", tokens die after 7
-   days). Create credentials: OAuth client ID, type "Desktop app"; download the JSON.
+   API v3", configure the OAuth consent screen as External with the scopes `youtube.upload`
+   and `youtube.readonly` (nothing broader: the token can upload and read, never edit or
+   delete), then **Publish app** so its status is "In production" (in "Testing", tokens die
+   after 7 days). Create credentials: OAuth client ID, type "Desktop app"; download the JSON.
+   **Done 2026-11-24**: project `wingman-youtube-515616`, app "Wingman Reel Uploader" (in
+   production, unverified), client "Reel queue uploader", file saved here as
+   `client_secret.json` (gitignored), so use `--client client_secret.json` below.
 2. On the Mac, once: `../jordanPosts/.venv/bin/python yt_auth.py --client ~/Downloads/client_secret_XXX.json --set-client`
    (stores `YT_CLIENT_ID` / `YT_CLIENT_SECRET` as repository secrets with `gh`).
 3. Per channel: `../jordanPosts/.venv/bin/python yt_auth.py --client ~/Downloads/client_secret_XXX.json --account de`.
@@ -177,7 +181,8 @@ or the channel's daily upload limit leaves the skit waiting for the next run.
    `YT_REFRESH_TOKEN_DE` with `gh`.
 4. Prove it: Actions has no button for this, so run locally with the same values,
    `YT_CLIENT_ID=... YT_CLIENT_SECRET=... YT_REFRESH_TOKEN_DE=... python publish_youtube.py --test-upload de`
-   (uploads one skit private, then deletes it). Or skip and watch the first real run.
+   (uploads one skit as private; delete it by hand in YouTube Studio, since the token can't
+   delete). Or skip and watch the first real run.
 5. Set `youtube.enabled: true` and `youtube.start_after` to now, push.
 
 Quotas: the project allows 100 uploads a day across all channels; YouTube also has an

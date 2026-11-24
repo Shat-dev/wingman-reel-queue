@@ -3,7 +3,7 @@
     python publish_youtube.py                    # upload the next waiting skit, if any
     python publish_youtube.py --dry-run          # show what would go up next, upload nothing
     python publish_youtube.py --preview 3        # print the title/description of 3 skits per account
-    python publish_youtube.py --test-upload de   # upload one German skit as PRIVATE, then delete it
+    python publish_youtube.py --test-upload de   # upload one German skit as PRIVATE (delete it by hand in Studio)
 
 Which items go to YouTube (config.json "youtube"):
 
@@ -20,7 +20,7 @@ Which items go to YouTube (config.json "youtube"):
 Item fields written here: yt_status ("uploading", "published", "failed"), yt_video_id,
 yt_url, yt_published_at, yt_error. An item left "uploading" by a run that died is NOT retried
 automatically; check the channel, then set yt_status by hand (or delete the key to retry).
-Unlike Instagram, a YouTube video can be deleted, so a duplicate is easy to fix.
+A duplicate can be deleted in YouTube Studio (the token itself has no delete permission).
 
 A full quota or the channel's daily upload limit is not the item's fault: the item stays
 waiting, the run exits 0, and the next run tries again.
@@ -53,7 +53,6 @@ CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
-VIDEOS_URL = "https://www.googleapis.com/youtube/v3/videos"
 CHANNELS_URL = "https://www.googleapis.com/youtube/v3/channels"
 # Errors that mean "not now", not "this video is bad".
 WAIT_REASONS = {"quotaExceeded", "uploadLimitExceeded", "rateLimitExceeded", "userRateLimitExceeded"}
@@ -276,7 +275,11 @@ def run_upload(item: dict, items: list[dict], dry_run: bool) -> int:
 
 
 def test_upload(key: str, item_id: str | None) -> int:
-    """Upload one skit as private, confirm it exists, delete it. Proves the token, channel and file path."""
+    """Upload one skit as private. Proves the token, channel and file path.
+
+    The token has no delete permission (upload + read-only scopes), so the private video stays on
+    the channel: delete it by hand in YouTube Studio.
+    """
     acct = YT.get("accounts", {}).get(key)
     if not acct:
         print(f"no youtube.accounts.{key} in config.json")
@@ -300,13 +303,8 @@ def test_upload(key: str, item_id: str | None) -> int:
         download(video_url(item), path)
         video = upload(token, body, path)
     print(f"test upload OK: private video {video['id']} on {acct.get('label', key)}: {body['snippet']['title']}")
-    r = requests.delete(VIDEOS_URL, params={"id": video["id"]},
-                        headers={"Authorization": f"Bearer {token}"}, timeout=30)
-    if r.status_code == 204:
-        print("  deleted again; nothing is left on the channel")
-        return 0
-    print(f"  could not delete {video['id']} ({r.status_code} {r.text[:200]}); it is private, delete it in Studio")
-    return 1
+    print(f"  it is private; delete it in YouTube Studio: https://studio.youtube.com/video/{video['id']}/edit")
+    return 0
 
 
 def preview(per_account: int) -> int:

@@ -31,8 +31,12 @@ import requests
 
 ROOT = Path(__file__).resolve().parent
 REPO = "Shat-dev/wingman-reel-queue"
-# Full YouTube scope: upload, plus read the channel id and delete the private test video.
-SCOPE = "https://www.googleapis.com/auth/youtube"
+# Upload, plus read-only to check which channel the token belongs to (channels.list mine=true).
+# Deliberately not the full "youtube" scope: the token can't edit or delete anything (Arthur, 2026-11-24).
+SCOPE = " ".join([
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly",
+])
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 
