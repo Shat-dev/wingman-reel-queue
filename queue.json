@@ -1416,7 +1416,8 @@
     "ig_media_id": "17970875436212508",
     "published_at": "2026-11-15T08:03:21+00:00",
     "fb_video_id": "1102458542404737",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-14-skit-gym-color",
