@@ -9,9 +9,10 @@ Which items go to YouTube (config.json "youtube"):
 
 - "enabled" must be true, and the item's account must have "enabled": true under
   "youtube.accounts" with its refresh token in the environment (the account's "token_env").
-- The item's kind must be in "kinds" (["motion"]: skits only, Arthur 2026-11-23. Cards carry
-  erewhon's Instagram sound, which Content ID could claim, and recoloured reposts are the kind
-  of repeated content YouTube's inauthentic-content policy targets).
+- The item's kind must be in "kinds". Since 2026-11-25 every kind goes up (Arthur's call,
+  reposts included). Known risks he accepted: cards carry erewhon's sound (the Facebook copy),
+  which Content ID could claim, and recoloured reposts repeat the same card, the kind of
+  repeated content YouTube's inauthentic-content policy targets. ["motion"] = skits only.
 - It must already be live on Instagram or Facebook (status "published" or "fb_failed"), and
   published at or after "start_after", so switching this on does not dump the whole back
   catalogue onto a new channel at once. Move "start_after" back to backfill on purpose.

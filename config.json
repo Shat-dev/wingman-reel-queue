@@ -165,12 +165,17 @@
     "22:30"
   ],
   "youtube": {
-    "enabled": false,
-    "start_after": null,
+    "enabled": true,
+    "start_after": "2026-11-24T13:34:58Z",
     "kinds": [
-      "motion"
+      "motion",
+      "new",
+      "repost",
+      "sequel",
+      "rehook",
+      "sibling"
     ],
-    "daily_cap": 6,
+    "daily_cap": 12,
     "category_id": "26",
     "contains_synthetic_media": false,
     "accounts": {
