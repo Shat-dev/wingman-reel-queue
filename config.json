@@ -165,14 +165,7 @@
   "youtube": {
     "enabled": true,
     "start_after": "2026-11-24T13:34:58Z",
-    "kinds": [
-      "motion",
-      "new",
-      "repost",
-      "sequel",
-      "rehook",
-      "sibling"
-    ],
+    "kinds": ["motion"],
     "daily_cap": 12,
     "category_id": "26",
     "contains_synthetic_media": false,

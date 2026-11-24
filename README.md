@@ -126,14 +126,12 @@ triggers never publish at the same time; they run one after the other.
 
 Instagram posts cannot be deleted through the API. Facebook ones can.
 
-## YouTube Shorts (built 2026-11-23, on since 2026-11-25)
+## YouTube Shorts (built 2026-11-23, on since 2026-11-24, skits only)
 
 After the Instagram/Facebook step, the workflow runs `publish_youtube.py`, which uploads at
-most one video per run to that language's YouTube channel. Since 2026-11-25 every kind goes
-up: skits, cards and recoloured reposts (Arthur's call). Cards upload their Facebook copy, which
-carries erewhon's sound, so Content ID may claim some (a claim is not a strike), and reposts
-repeat the same card in new colours, which YouTube's inauthentic-content policy can flag; set
-`kinds` back to `["motion"]` for skits only. It uploads a video only after it is live on
+most one video per run to that language's YouTube channel. Skits only (`kinds: ["motion"]`):
+X-style cards and reposts go to Facebook only (Arthur, 2026-11-25). Every kind went up for about
+a day before that, from 2026-11-24 13:35 UTC. It uploads a video only after it is live on
 Instagram or Facebook, public, not made for kids, subscribers not notified.
 
 The title is the caption's first line (cut to 100 characters). The description keeps the
