@@ -1985,7 +1985,10 @@
     "published_at": "2026-11-17T20:33:01+00:00",
     "fb_video_id": "3203949986633247",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "PuMMpDjNzVQ",
+    "yt_url": "https://www.youtube.com/shorts/PuMMpDjNzVQ",
+    "yt_published_at": "2026-11-24T18:32:41+00:00"
   },
   {
     "id": "2026-11-17-skit-with-friends-color-v2-de-de",
