@@ -1760,7 +1760,10 @@
     "published_at": "2026-11-16T18:32:53+00:00",
     "fb_video_id": "999563539866303",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "wYKrRLO7d4o",
+    "yt_url": "https://www.youtube.com/shorts/wYKrRLO7d4o",
+    "yt_published_at": "2026-11-24T17:02:45+00:00"
   },
   {
     "id": "2026-11-16-skit-with-friends-color-v1-de-de",
