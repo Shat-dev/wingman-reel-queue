@@ -1417,7 +1417,10 @@
     "published_at": "2026-11-15T08:03:21+00:00",
     "fb_video_id": "1102458542404737",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "gAZNGlBkqhc",
+    "yt_url": "https://www.youtube.com/shorts/gAZNGlBkqhc",
+    "yt_published_at": "2026-11-24T16:33:34+00:00"
   },
   {
     "id": "2026-11-14-skit-gym-color",
