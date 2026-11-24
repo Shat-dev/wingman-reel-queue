@@ -2693,7 +2693,8 @@
     "ig_media_id": "17966115912216056",
     "published_at": "2026-11-20T17:02:59+00:00",
     "fb_video_id": "1719675686436281",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-19-skit-eggs-v2-de-de",
