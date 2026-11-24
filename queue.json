@@ -924,7 +924,8 @@
     "ig_media_id": "17957148810340663",
     "published_at": "2026-11-13T06:36:25+00:00",
     "fb_video_id": "2074905353300471",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-11-b2-remember-after",
