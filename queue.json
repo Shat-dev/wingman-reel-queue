@@ -544,7 +544,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DfXSz76FYLg/",
     "ig_media_id": "17953792776301872",
     "published_at": "2026-11-05T14:55:28+00:00",
-    "fb_video_id": "28953857814266233"
+    "fb_video_id": "28953857814266233",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-05-b2-compliments-2",
@@ -918,7 +919,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DfrACGzET4r/",
     "ig_media_id": "17957148810340663",
     "published_at": "2026-11-13T06:36:25+00:00",
-    "fb_video_id": "2074905353300471"
+    "fb_video_id": "2074905353300471",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-11-b2-remember-after",
@@ -1054,7 +1056,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DfuYDL5ko-5/",
     "ig_media_id": "17916549729557112",
     "published_at": "2026-11-14T14:03:55+00:00",
-    "fb_video_id": "1675394584364848"
+    "fb_video_id": "1675394584364848",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-13-b2-ask-out-blue",
@@ -1361,7 +1364,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DfvBKf6mZ6z/",
     "ig_media_id": "18130365334857748",
     "published_at": "2026-11-14T20:03:02+00:00",
-    "fb_video_id": "1639721631229356"
+    "fb_video_id": "1639721631229356",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-14-skit-cafe-color",
@@ -1395,7 +1399,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DfwTkrOjNs9/",
     "ig_media_id": "17970875436212508",
     "published_at": "2026-11-15T08:03:21+00:00",
-    "fb_video_id": "1102458542404737"
+    "fb_video_id": "1102458542404737",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-14-skit-gym-color",
@@ -1499,7 +1504,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DfwMsX0khPS/",
     "ig_media_id": "18126526172296522",
     "published_at": "2026-11-15T07:03:05+00:00",
-    "fb_video_id": "1150371101259240"
+    "fb_video_id": "1150371101259240",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-14-skit-with-friends-color-de-de",
@@ -1728,7 +1734,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df0AdSXE4pG/",
     "ig_media_id": "18035274575858348",
     "published_at": "2026-11-16T18:32:53+00:00",
-    "fb_video_id": "999563539866303"
+    "fb_video_id": "999563539866303",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-with-friends-color-v1-de-de",
@@ -1832,7 +1839,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df2UFmNClrg/",
     "ig_media_id": "17879771073635499",
     "published_at": "2026-11-17T16:03:08+00:00",
-    "fb_video_id": "1163892026330594"
+    "fb_video_id": "1163892026330594",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-approach-v2",
@@ -1866,7 +1874,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df2h0aOj2Yb/",
     "ig_media_id": "18210008995370301",
     "published_at": "2026-11-17T18:02:59+00:00",
-    "fb_video_id": "1644507637175878"
+    "fb_video_id": "1644507637175878",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-bar-de-de",
@@ -1938,7 +1947,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df2y_cpEkh1/",
     "ig_media_id": "18156912412544061",
     "published_at": "2026-11-17T20:33:01+00:00",
-    "fb_video_id": "3203949986633247"
+    "fb_video_id": "3203949986633247",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-with-friends-color-v2-de-de",
@@ -1974,7 +1984,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df4aAHEDnKK/",
     "ig_media_id": "18134622988878051",
     "published_at": "2026-11-18T11:33:09+00:00",
-    "fb_video_id": "1133446126087767"
+    "fb_video_id": "1133446126087767",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-approach-v4-de-de",
@@ -1992,7 +2003,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df48UXdEi9u/",
     "ig_media_id": "17916576213286448",
     "published_at": "2026-11-18T16:32:56+00:00",
-    "fb_video_id": "1669038997957253"
+    "fb_video_id": "1669038997957253",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-fridge",
@@ -2099,7 +2111,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df3cLqSj82I/",
     "ig_media_id": "18112080092351639",
     "published_at": "2026-11-18T02:33:01+00:00",
-    "fb_video_id": "1682391013250586"
+    "fb_video_id": "1682391013250586",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-rejection-fr-fr",
@@ -2171,7 +2184,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df6A-ixAQYb/",
     "ig_media_id": "18060903095654104",
     "published_at": "2026-11-19T02:32:58+00:00",
-    "fb_video_id": "2055458751824827"
+    "fb_video_id": "2055458751824827",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-with-friends-color-es-es",
@@ -2418,7 +2432,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgAWKjBFCzZ/",
     "ig_media_id": "18096263426278353",
     "published_at": "2026-11-21T13:33:28+00:00",
-    "fb_video_id": "4496188437360751"
+    "fb_video_id": "4496188437360751",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-with-friends-color-v3-es-es",
@@ -2454,7 +2469,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df7u3TZoVTa/",
     "ig_media_id": "17954890209340140",
     "published_at": "2026-11-19T18:33:13+00:00",
-    "fb_video_id": "1137794178986649"
+    "fb_video_id": "1137794178986649",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-basket-de-de",
@@ -2472,7 +2488,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df8AAcGDv1k/",
     "ig_media_id": "18089920730309446",
     "published_at": "2026-11-19T21:03:01+00:00",
-    "fb_video_id": "2357943718302309"
+    "fb_video_id": "2357943718302309",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-train-de-de",
@@ -2611,7 +2628,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df-JVj6lZ3r/",
     "ig_media_id": "17966115912216056",
     "published_at": "2026-11-20T17:02:59+00:00",
-    "fb_video_id": "1719675686436281"
+    "fb_video_id": "1719675686436281",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-19-skit-eggs-v2-de-de",
@@ -2737,7 +2755,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df7COfYCkTW/",
     "ig_media_id": "18121477315983750",
     "published_at": "2026-11-19T12:03:27+00:00",
-    "fb_video_id": "1101905059339973"
+    "fb_video_id": "1101905059339973",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-19-de-269-ask-number-de-de",
@@ -3616,7 +3635,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgDx02DkrIJ/",
     "ig_media_id": "18136375354665869",
     "published_at": "2026-11-22T21:32:59+00:00",
-    "fb_video_id": "1112726384888722"
+    "fb_video_id": "1112726384888722",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-19-skit-rejection-v4-es-es",
@@ -3670,7 +3690,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df_ODmKiPmn/",
     "ig_media_id": "18159708010578278",
     "published_at": "2026-11-21T03:03:24+00:00",
-    "fb_video_id": "2251276065798641"
+    "fb_video_id": "2251276065798641",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-with-friends-color-fr-fr",
@@ -3688,7 +3709,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df-XEZCmHqR/",
     "ig_media_id": "18694021195060270",
     "published_at": "2026-11-20T19:02:58+00:00",
-    "fb_video_id": "1142698148496163"
+    "fb_video_id": "1142698148496163",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-airport-fr-fr",
@@ -3814,7 +3836,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgDTBjiirzG/",
     "ig_media_id": "18136524112793995",
     "published_at": "2026-11-22T17:03:55+00:00",
-    "fb_video_id": "1160351529810044"
+    "fb_video_id": "1160351529810044",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-rejection-v4-fr-fr",
@@ -3939,7 +3962,8 @@
     "ig_permalink": "https://www.instagram.com/reel/Df-vGmLiq2k/",
     "ig_media_id": "18169313689492652",
     "published_at": "2026-11-20T22:32:58+00:00",
-    "fb_video_id": "2615666768860493"
+    "fb_video_id": "2615666768860493",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-staring",
@@ -3956,7 +3980,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgC0BtSica1/",
     "ig_media_id": "18139340947778592",
     "published_at": "2026-11-22T12:32:59+00:00",
-    "fb_video_id": "2145694903004847"
+    "fb_video_id": "2145694903004847",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-ask-out",
@@ -4027,7 +4052,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgEzEnhiCLK/",
     "ig_media_id": "17903816055609197",
     "published_at": "2026-11-23T07:03:10+00:00",
-    "fb_video_id": "2553801138474065"
+    "fb_video_id": "2553801138474065",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-ask-out-fr-fr",
@@ -4063,7 +4089,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgEedUnnJ8r/",
     "ig_media_id": "18125642747297343",
     "published_at": "2026-11-23T04:03:16+00:00",
-    "fb_video_id": "1613302513348547"
+    "fb_video_id": "1613302513348547",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-ask-out-es-es",
@@ -4081,7 +4108,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgGuq3aDiPM/",
     "ig_media_id": "18040559078892458",
     "published_at": "2026-11-24T01:03:29+00:00",
-    "fb_video_id": "1854931429077446"
+    "fb_video_id": "1854931429077446",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-staring-ja-ja",
@@ -4099,7 +4127,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgCVIcegkYB/",
     "ig_media_id": "17959902357290790",
     "published_at": "2026-11-22T08:03:06+00:00",
-    "fb_video_id": "1472771911480492"
+    "fb_video_id": "1472771911480492",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-ask-out-ja-ja",
@@ -4304,7 +4333,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgFR9M6CrsU/",
     "ig_media_id": "18100758956542512",
     "published_at": "2026-11-23T11:33:05+00:00",
-    "fb_video_id": "1834904118415189"
+    "fb_video_id": "1834904118415189",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-rejection-v5-fr-fr",
@@ -4322,7 +4352,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgHln1iFIVh/",
     "ig_media_id": "18121888928326329",
     "published_at": "2026-11-24T09:03:14+00:00",
-    "fb_video_id": "1125902750259357"
+    "fb_video_id": "1125902750259357",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-approach-v7-fr-fr",
@@ -4340,7 +4371,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgHskCtgpYt/",
     "ig_media_id": "18135625507686375",
     "published_at": "2026-11-24T10:04:04+00:00",
-    "fb_video_id": "1119502347370649"
+    "fb_video_id": "1119502347370649",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-photos-es-es",
@@ -4358,7 +4390,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgG49-qDDOr/",
     "ig_media_id": "18223992049351031",
     "published_at": "2026-11-24T02:33:08+00:00",
-    "fb_video_id": "1795334025084395"
+    "fb_video_id": "1795334025084395",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-with-friends-color-v5-es-es",
@@ -4376,7 +4409,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgHDU8eCOJX/",
     "ig_media_id": "18139210846671835",
     "published_at": "2026-11-24T04:03:39+00:00",
-    "fb_video_id": "1013956225096088"
+    "fb_video_id": "1013956225096088",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-rejection-v5-es-es",
@@ -4430,7 +4464,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgCmYroiVM6/",
     "ig_media_id": "17956420995334957",
     "published_at": "2026-11-22T10:33:44+00:00",
-    "fb_video_id": "1827846051882923"
+    "fb_video_id": "1827846051882923",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-sync-rejection",
@@ -4532,7 +4567,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgBawoAAWgP/",
     "ig_media_id": "17982186126151034",
     "published_at": "2026-11-21T23:32:56+00:00",
-    "fb_video_id": "1816357549664858"
+    "fb_video_id": "1816357549664858",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-sync-bookstore",
@@ -4566,7 +4602,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgBr7TVlLZx/",
     "ig_media_id": "18139298800727373",
     "published_at": "2026-11-22T02:03:04+00:00",
-    "fb_video_id": "1870847847396038"
+    "fb_video_id": "1870847847396038",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-approach-v8-de-de",
@@ -8290,7 +8327,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgCi969CLPo/",
     "ig_media_id": "18654966133045403",
     "published_at": "2026-11-22T10:03:54+00:00",
-    "fb_video_id": "2128556985201123"
+    "fb_video_id": "2128556985201123",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-dog2-v4-de-de",
@@ -8380,7 +8418,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgDWcwzCJVC/",
     "ig_media_id": "18142976272627019",
     "published_at": "2026-11-22T17:33:48+00:00",
-    "fb_video_id": "1157466943307905"
+    "fb_video_id": "1157466943307905",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-dog2-v9-de-de",
@@ -9180,7 +9219,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgFfsjYEmeL/",
     "ig_media_id": "17992140038919667",
     "published_at": "2026-11-23T13:33:04+00:00",
-    "fb_video_id": "1658801529073461"
+    "fb_video_id": "1658801529073461",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-conversation-black-fr-fr",
@@ -9198,7 +9238,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgFw91mijGW/",
     "ig_media_id": "17969024420980147",
     "published_at": "2026-11-23T16:04:17+00:00",
-    "fb_video_id": "1867765281138480"
+    "fb_video_id": "1867765281138480",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-group-black-fr-fr",
@@ -9216,7 +9257,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgF32vagTA1/",
     "ig_media_id": "18474426172136765",
     "published_at": "2026-11-23T17:04:24+00:00",
-    "fb_video_id": "1854254615620241"
+    "fb_video_id": "1854254615620241",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-coffee-black-fr-fr",
@@ -9234,7 +9276,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgGCBhTgVG5/",
     "ig_media_id": "18094490561694642",
     "published_at": "2026-11-23T18:33:04+00:00",
-    "fb_video_id": "1683970183404722"
+    "fb_video_id": "1683970183404722",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-gym-black-fr-fr",
@@ -9360,7 +9403,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgGMbZ9lVWa/",
     "ig_media_id": "18104980991649790",
     "published_at": "2026-11-23T20:03:59+00:00",
-    "fb_video_id": "1808933413721614"
+    "fb_video_id": "1808933413721614",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-gym-black-es-es",
@@ -9414,7 +9458,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgGny1pGYSA/",
     "ig_media_id": "17956012293316975",
     "published_at": "2026-11-24T00:03:00+00:00",
-    "fb_video_id": "1596645005815190"
+    "fb_video_id": "1596645005815190",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-rejection-black-ja-ja",
@@ -9432,7 +9477,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgFf4VFCAmO/",
     "ig_media_id": "18645779380002738",
     "published_at": "2026-11-23T13:34:49+00:00",
-    "fb_video_id": "2332344024184450"
+    "fb_video_id": "2332344024184450",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-conversation-black-ja-ja",
@@ -9468,7 +9514,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgGn7Z8CXrf/",
     "ig_media_id": "17883590487546891",
     "published_at": "2026-11-24T00:04:29+00:00",
-    "fb_video_id": "2082562275727538"
+    "fb_video_id": "2082562275727538",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-coffee-black-ja-ja",
@@ -9486,7 +9533,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgG8cBMk5Er/",
     "ig_media_id": "18114238244225753",
     "published_at": "2026-11-24T03:03:24+00:00",
-    "fb_video_id": "2483180712207564"
+    "fb_video_id": "2483180712207564",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-gym-black-ja-ja",
@@ -9504,7 +9552,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgHKJL2D5O9/",
     "ig_media_id": "18084771782432050",
     "published_at": "2026-11-24T05:03:11+00:00",
-    "fb_video_id": "28751312471208402"
+    "fb_video_id": "28751312471208402",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-bookstore-black-ja-ja",
@@ -9540,7 +9589,8 @@
     "ig_permalink": "https://www.instagram.com/reel/DgHeuLtCaVT/",
     "ig_media_id": "18399762481164547",
     "published_at": "2026-11-24T08:03:02+00:00",
-    "fb_video_id": "1850924706042606"
+    "fb_video_id": "1850924706042606",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-23-sync-ex",

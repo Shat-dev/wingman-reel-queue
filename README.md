@@ -159,6 +159,10 @@ Settings, `config.json` `youtube`:
 - `accounts.<key>`: `enabled`, `channel_id` (the upload refuses a token for a different
   channel), `language`, `token_env` (the secret holding that channel's refresh token).
 
+Backfill: an older item with `"yt_backfill": true` goes up even though it was published before
+`start_after` (still skits only, still the daily cap, oldest first, so it goes ahead of new ones).
+2026-11-25: the top 10 skits per account by Instagram views (as of that day) were flagged.
+
 Item fields: `yt_status` (`uploading`, `published`, `failed`), `yt_video_id`, `yt_url`,
 `yt_published_at`, `yt_error`. `uploading` left behind by a dead run is never retried; check
 the channel, then set `published` (with the id) or delete `yt_status` to retry. A full quota

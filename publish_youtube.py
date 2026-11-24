@@ -13,7 +13,8 @@ Which items go to YouTube (config.json "youtube"):
   go to Facebook only (Arthur, 2026-11-25: "Facebook only"). Every kind went up for a day
   before that (2026-11-24 13:35 UTC to 2026-11-25).
 - It must already be live on Instagram or Facebook (status "published" or "fb_failed"), and
-  published at or after "start_after", so switching this on does not dump the whole back
+  published at or after "start_after" (or carry "yt_backfill": true, set by hand for older
+  videos picked to backfill), so switching this on does not dump the whole back
   catalogue onto a new channel at once. Move "start_after" back to backfill on purpose.
 - At most "daily_cap" uploads per channel in any 24 hours, and one upload per run.
 
@@ -114,7 +115,8 @@ def candidates(items: list[dict], ignore_switches: bool = False, need_token: boo
             continue
         if i.get("status") not in ("published", "fb_failed") or not i.get("published_at"):
             continue
-        if not ignore_switches and (start and parse_time(i["published_at"]) < start):
+        if not ignore_switches and (start and parse_time(i["published_at"]) < start
+                                    and not i.get("yt_backfill")):
             continue
         if not ignore_switches and not yt_account(account_key(i), need_token):
             continue

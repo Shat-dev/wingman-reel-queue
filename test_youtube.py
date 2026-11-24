@@ -98,6 +98,18 @@ class Picking(unittest.TestCase):
         ]
         self.assertEqual([i["id"] for i in py.candidates(items)], ["old", "new"])
 
+    def test_backfill_flag_skips_start_after_only(self):
+        items = [
+            published("new", "en", 10),
+            published("picked", "en", 0, published_at="2025-12-01T00:00:00+00:00", yt_backfill=True),
+            published("not-picked", "en", 0, published_at="2025-12-01T00:00:00+00:00"),
+            published("picked-card", "en", 0, published_at="2025-12-01T00:00:00+00:00",
+                      kind="new", yt_backfill=True),
+            published("picked-done", "en", 0, published_at="2025-12-01T00:00:00+00:00",
+                      yt_backfill=True, yt_status="published"),
+        ]
+        self.assertEqual([i["id"] for i in py.candidates(items)], ["picked", "new"])
+
     def test_missing_token_skips_account_unless_dry_run(self):
         items = [published("a", "de", 10)]
         with mock.patch.dict(os.environ, {"T_DE": ""}):
