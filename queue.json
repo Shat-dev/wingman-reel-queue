@@ -2026,7 +2026,10 @@
     "published_at": "2026-11-18T11:33:09+00:00",
     "fb_video_id": "1133446126087767",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "6_sBaj3ZIqc",
+    "yt_url": "https://www.youtube.com/shorts/6_sBaj3ZIqc",
+    "yt_published_at": "2026-11-24T19:32:35+00:00"
   },
   {
     "id": "2026-11-17-skit-approach-v4-de-de",
