@@ -2049,7 +2049,10 @@
     "published_at": "2026-11-18T16:32:56+00:00",
     "fb_video_id": "1669038997957253",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "q3hxWaro5jw",
+    "yt_url": "https://www.youtube.com/shorts/q3hxWaro5jw",
+    "yt_published_at": "2026-11-24T20:02:51+00:00"
   },
   {
     "id": "2026-11-17-skit-fridge",
