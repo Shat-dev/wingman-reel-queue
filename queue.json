@@ -1377,7 +1377,8 @@
     "ig_media_id": "18130365334857748",
     "published_at": "2026-11-14T20:03:02+00:00",
     "fb_video_id": "1639721631229356",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-14-skit-cafe-color",
