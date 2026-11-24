@@ -2238,7 +2238,10 @@
     "published_at": "2026-11-19T02:32:58+00:00",
     "fb_video_id": "2055458751824827",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "9OZWLVuMwOQ",
+    "yt_url": "https://www.youtube.com/shorts/9OZWLVuMwOQ",
+    "yt_published_at": "2026-11-24T20:32:35+00:00"
   },
   {
     "id": "2026-11-16-skit-with-friends-color-es-es",
