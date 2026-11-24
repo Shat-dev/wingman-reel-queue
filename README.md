@@ -13,10 +13,11 @@ Arthur approves a batch. Nothing in this repo drafts or decides content.
 | trial | trial reel, auto-graduates (SS_PERFORMANCE) | normal reel, audio mixed in |
 | page  | normal reel                             | normal reel, audio mixed in |
 
-**X-style cards are Facebook-only since 2026-11-22**, except French (Arthur: "make it
-only post to facebook, remove it from instagram entirely except for french"). Any item
-whose `kind` is not `motion` skips Instagram and goes straight to the Page, unless its
-account is in `config.json` `card_instagram_accounts` (`["fr"]`). Skits are unchanged.
+**X-style cards are Facebook-only on every account.** Since 2026-11-22 everywhere but
+French; French too since 2026-11-25 (Arthur: "remove them from all the channels
+instagrams, they should only go to their facebooks"). Any item whose `kind` is not
+`motion` skips Instagram and goes straight to the Page, unless its account is in
+`config.json` `card_instagram_accounts` (now `[]`). Skits are unchanged.
 An item can override with its own `"instagram": true` or `false`. A Facebook-only item
 goes `queued` to `published` (or `failed`) with no `publishing` step, since Facebook
 posts can be deleted.

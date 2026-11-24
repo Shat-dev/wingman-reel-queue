@@ -34,9 +34,11 @@ One item per run, across all accounts. The workflow runs every 30 minutes and
 slots are hours apart, so a backlog drains one post per run rather than in a burst.
 
 X-style cards are Facebook-only (Arthur, 2026-11-22: "make it only post to
-facebook, remove it from instagram entirely except for french"). A card is any
-item whose kind is not "motion"; it skips Instagram and goes straight to the
-Page unless its account is in config.json "card_instagram_accounts" (["fr"]).
+facebook, remove it from instagram entirely except for french"); French too
+since 2026-11-25 ("remove them from all the channels instagrams, they should
+only go to their facebooks"). A card is any item whose kind is not "motion"; it
+skips Instagram and goes straight to the Page unless its account is in
+config.json "card_instagram_accounts" (now []).
 An item can force either way with its own "instagram": true/false.
 
 Exit code 1 on any failure, so GitHub emails the repo owner.
