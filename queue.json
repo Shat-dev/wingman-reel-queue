@@ -546,7 +546,10 @@
     "published_at": "2026-11-05T14:55:28+00:00",
     "fb_video_id": "28953857814266233",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "gV8TFeOBpuE",
+    "yt_url": "https://www.youtube.com/shorts/gV8TFeOBpuE",
+    "yt_published_at": "2026-11-24T14:33:54+00:00"
   },
   {
     "id": "2026-11-05-b2-compliments-2",
