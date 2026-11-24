@@ -1065,7 +1065,8 @@
     "ig_media_id": "17916549729557112",
     "published_at": "2026-11-14T14:03:55+00:00",
     "fb_video_id": "1675394584364848",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-13-b2-ask-out-blue",
