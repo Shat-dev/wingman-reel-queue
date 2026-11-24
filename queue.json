@@ -2527,7 +2527,10 @@
     "published_at": "2026-11-19T18:33:13+00:00",
     "fb_video_id": "1137794178986649",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "KGu3VdaZ7kA",
+    "yt_url": "https://www.youtube.com/shorts/KGu3VdaZ7kA",
+    "yt_published_at": "2026-11-24T21:32:50+00:00"
   },
   {
     "id": "2026-11-18-skit-basket-de-de",
