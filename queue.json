@@ -2025,7 +2025,8 @@
     "ig_media_id": "18134622988878051",
     "published_at": "2026-11-18T11:33:09+00:00",
     "fb_video_id": "1133446126087767",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-17-skit-approach-v4-de-de",
