@@ -2694,7 +2694,10 @@
     "published_at": "2026-11-20T17:02:59+00:00",
     "fb_video_id": "1719675686436281",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "t8ho1LDp81g",
+    "yt_url": "https://www.youtube.com/shorts/t8ho1LDp81g",
+    "yt_published_at": "2026-11-24T22:32:36+00:00"
   },
   {
     "id": "2026-11-19-skit-eggs-v2-de-de",
