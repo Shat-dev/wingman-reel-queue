@@ -1868,7 +1868,8 @@
     "ig_media_id": "17879771073635499",
     "published_at": "2026-11-17T16:03:08+00:00",
     "fb_video_id": "1163892026330594",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-16-skit-approach-v2",
