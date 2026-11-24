@@ -1,0 +1,181 @@
+"""Checks for the YouTube side. No network.
+
+    ../jordanPosts/.venv/bin/python -m unittest test_youtube
+"""
+from __future__ import annotations
+
+import json
+import os
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+import publish_youtube as py
+from youtube_meta import APP_LINE, TITLE_MAX, hashtag, youtube_metadata
+
+QUEUE = json.loads((Path(__file__).parent / "queue.json").read_text())
+SKITS = [i for i in QUEUE if i.get("kind") == "motion"]
+
+
+class Metadata(unittest.TestCase):
+    def test_every_real_skit_caption(self):
+        self.assertGreater(len(SKITS), 50)
+        for item in SKITS:
+            lang = item.get("account") or "en"
+            with self.subTest(item=item["id"]):
+                meta = youtube_metadata(item["caption"], lang)
+                title, desc = meta["title"], meta["description"]
+                self.assertTrue(title)
+                self.assertLessEqual(len(title), TITLE_MAX)
+                self.assertTrue(desc.startswith(title.rstrip("…")))
+                for bad in ("@app.wingman", "@wingman.app", "Link in bio", "Link in der Bio", "Lien en bio",
+                            "Link en la bio", "リンクはプロフィールから", "Keywords", "Mots-clés",
+                            "Palabras clave", "キーワード", "[", "<", ">"):
+                    self.assertNotIn(bad, desc + title)
+                self.assertIn(APP_LINE[lang], desc)
+                self.assertLessEqual(len(desc.encode()), 5000)
+                self.assertLessEqual(sum(len(t) + (2 if " " in t else 0) for t in meta["tags"])
+                                     + len(meta["tags"]), 500)
+                self.assertTrue(desc.rstrip().split("\n")[-1].startswith("#"))
+
+    def test_english_shape(self):
+        cap = ("She isn't deciding whether you're impressive.\n\nFollow @app.wingman to learn how.\n\n"
+               "Wingman is the app.\n\nPractice this in the Wingman app. Link in Bio.\n\nLink in bio.\n\n"
+               "Keywords:\n[dating confidence, how to talk to women, better conversations]")
+        meta = youtube_metadata(cap, "en")
+        self.assertEqual(meta["title"], "She isn't deciding whether you're impressive.")
+        self.assertEqual(meta["description"].split("\n\n"), [
+            "She isn't deciding whether you're impressive.", "Wingman is the app.",
+            "Practice this in the Wingman app.", APP_LINE["en"],
+            "#DatingConfidence #HowToTalkToWomen #BetterConversations"])
+        self.assertEqual(meta["tags"], ["dating confidence", "how to talk to women", "better conversations"])
+
+    def test_long_title_cut_on_a_word(self):
+        hook = "word " * 40
+        title = youtube_metadata(hook + "\n\nKeywords:\n[a]", "en")["title"]
+        self.assertLessEqual(len(title), TITLE_MAX)
+        self.assertTrue(title.endswith("word…"))
+
+    def test_hashtags(self):
+        self.assertEqual(hashtag("Frauen ansprechen"), "#FrauenAnsprechen")
+        self.assertEqual(hashtag("cómo hablarle a una mujer"), "#CómoHablarleAUnaMujer")
+        self.assertEqual(hashtag("恋愛"), "#恋愛")
+        self.assertEqual(hashtag("Mots-clés"), "#MotsClés")
+
+
+def published(item_id, account, minutes_ago, **extra):
+    t = (datetime.now(timezone.utc) - timedelta(minutes=minutes_ago)).isoformat(timespec="seconds")
+    return {"id": item_id, "account": account, "kind": "motion", "status": "published",
+            "published_at": t, "caption": "Hook\n\nKeywords:\n[a]", "fb_video_url": "x", **extra}
+
+
+class Picking(unittest.TestCase):
+    YT = {"enabled": True, "start_after": "2026-01-01T00:00:00+00:00", "kinds": ["motion"], "daily_cap": 2,
+          "accounts": {"en": {"enabled": True, "token_env": "T_EN", "channel_id": "UC_EN"},
+                       "de": {"enabled": True, "token_env": "T_DE", "channel_id": "UC_DE"},
+                       "fr": {"enabled": False, "token_env": "T_FR", "channel_id": "UC_FR"},
+                       "es": {"enabled": True, "token_env": "T_EN", "channel_id": None}}}
+
+    def setUp(self):
+        patcher = mock.patch.object(py, "YT", self.YT)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        env = mock.patch.dict(os.environ, {"T_EN": "x", "T_DE": "x", "T_FR": "x"})
+        env.start()
+        self.addCleanup(env.stop)
+
+    def test_oldest_first_and_filters(self):
+        items = [
+            published("new", "en", 10),
+            published("old", "en", 100),
+            published("card", "en", 200, kind="new"),
+            published("queued", "en", 300, status="queued"),
+            published("done", "en", 400, yt_status="published"),
+            published("french", "fr", 500),
+            published("spanish-no-channel-id", "es", 600),
+            published("before-start", "en", 0, published_at="2025-12-01T00:00:00+00:00"),
+        ]
+        self.assertEqual([i["id"] for i in py.candidates(items)], ["old", "new"])
+
+    def test_missing_token_skips_account_unless_dry_run(self):
+        items = [published("a", "de", 10)]
+        with mock.patch.dict(os.environ, {"T_DE": ""}):
+            self.assertEqual(py.candidates(items), [])
+            self.assertEqual([i["id"] for i in py.candidates(items, need_token=False)], ["a"])
+
+    def test_daily_cap_per_channel(self):
+        now = datetime.now(timezone.utc)
+        recent = now.isoformat(timespec="seconds")
+        items = [
+            published("en1", "en", 900, yt_status="published", yt_published_at=recent),
+            published("en2", "en", 800, yt_status="published", yt_published_at=recent),
+            published("en3", "en", 50),
+            published("de1", "de", 10),
+        ]
+        self.assertEqual(py.pick(items, now)["id"], "de1")
+        old = (now - timedelta(hours=25)).isoformat(timespec="seconds")
+        items[0]["yt_published_at"] = old
+        self.assertEqual(py.pick(items, now)["id"], "en3")
+
+
+class Upload(unittest.TestCase):
+    """run_upload's bookkeeping, with the network faked."""
+
+    def setUp(self):
+        for target, value in (("YT", Picking.YT), ("COMMIT", False)):
+            p = mock.patch.object(py, target, value)
+            p.start()
+            self.addCleanup(p.stop)
+        env = mock.patch.dict(os.environ, {"T_EN": "x"})
+        env.start()
+        self.addCleanup(env.stop)
+        self.saved = []
+        p = mock.patch.object(py, "save", lambda items, msg: self.saved.append(msg))
+        p.start()
+        self.addCleanup(p.stop)
+        for name in ("access_token", "check_channel"):
+            p = mock.patch.object(py, name, return_value="tok")
+            p.start()
+            self.addCleanup(p.stop)
+        p = mock.patch.object(py, "download", return_value=1024)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_success(self):
+        item = published("a", "en", 10)
+        with mock.patch.object(py, "upload", return_value={"id": "VID"}):
+            self.assertEqual(py.run_upload(item, [item], False), 0)
+        self.assertEqual(item["yt_status"], "published")
+        self.assertEqual(item["yt_url"], "https://www.youtube.com/shorts/VID")
+        self.assertEqual(self.saved, ["youtube uploading: a", "youtube published: a"])
+
+    def test_quota_leaves_item_waiting(self):
+        item = published("a", "en", 10)
+        err = py.YouTubeError("full", "uploadLimitExceeded")
+        with mock.patch.object(py, "upload", side_effect=err):
+            self.assertEqual(py.run_upload(item, [item], False), 0)
+        self.assertNotIn("yt_status", item)
+
+    def test_rejected_video_fails(self):
+        item = published("a", "en", 10)
+        with mock.patch.object(py, "upload", side_effect=py.YouTubeError("bad", "invalidTitle")):
+            self.assertEqual(py.run_upload(item, [item], False), 1)
+        self.assertEqual(item["yt_status"], "failed")
+
+    def test_connection_drop_stays_uploading(self):
+        item = published("a", "en", 10)
+        with mock.patch.object(py, "upload", side_effect=py.requests.ConnectionError("reset")):
+            self.assertEqual(py.run_upload(item, [item], False), 1)
+        self.assertEqual(item["yt_status"], "uploading")
+
+    def test_sign_in_failure_touches_nothing(self):
+        item = published("a", "en", 10)
+        with mock.patch.object(py, "access_token", side_effect=py.YouTubeError("invalid_grant")):
+            self.assertEqual(py.run_upload(item, [item], False), 1)
+        self.assertNotIn("yt_status", item)
+        self.assertEqual(self.saved, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

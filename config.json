@@ -163,5 +163,52 @@
     "19:30",
     "21:00",
     "22:30"
-  ]
+  ],
+  "youtube": {
+    "enabled": false,
+    "start_after": null,
+    "kinds": [
+      "motion"
+    ],
+    "daily_cap": 6,
+    "category_id": "26",
+    "contains_synthetic_media": false,
+    "accounts": {
+      "en": {
+        "enabled": true,
+        "label": "@app.wingman",
+        "channel_id": "UChBglvHZWQnvkAjL40TRflg",
+        "language": "en",
+        "token_env": "YT_REFRESH_TOKEN_EN"
+      },
+      "de": {
+        "enabled": true,
+        "label": "@wingman.deutsch",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA",
+        "language": "de",
+        "token_env": "YT_REFRESH_TOKEN_DE"
+      },
+      "fr": {
+        "enabled": true,
+        "label": "@wingman.francais",
+        "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg",
+        "language": "fr",
+        "token_env": "YT_REFRESH_TOKEN_FR"
+      },
+      "es": {
+        "enabled": true,
+        "label": "@wingman.espanol",
+        "channel_id": "UChjHHgvWU2HcHzqotTG1ReA",
+        "language": "es",
+        "token_env": "YT_REFRESH_TOKEN_ES"
+      },
+      "ja": {
+        "enabled": true,
+        "label": "@wingman.nihongo",
+        "channel_id": "UC81_BSm-euuTW6oe8SU-52w",
+        "language": "ja",
+        "token_env": "YT_REFRESH_TOKEN_JA"
+      }
+    }
+  }
 }

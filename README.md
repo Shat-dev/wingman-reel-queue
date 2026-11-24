@@ -124,3 +124,66 @@ triggers never publish at the same time; they run one after the other.
 - Secrets: `META_TOKEN`, `IG_BUSINESS_ID`, `FB_PAGE_ID` (Settings, Secrets, Actions).
 
 Instagram posts cannot be deleted through the API. Facebook ones can.
+
+## YouTube Shorts (built 2026-11-23, switched off)
+
+After the Instagram/Facebook step, the workflow runs `publish_youtube.py`, which uploads at
+most one skit per run to that language's YouTube channel. Skits only (`kind: "motion"`):
+cards carry erewhon's Instagram sound (Content ID risk) and recoloured reposts are the kind
+of repeated upload YouTube's inauthentic-content policy targets. It uploads a skit only after
+it is live on Instagram or Facebook, public, not made for kids, subscribers not notified.
+
+The title is the caption's first line (cut to 100 characters). The description keeps the
+caption minus the `Follow @...` line, "Link in bio" and the keyword block, adds a line telling
+viewers to search "Wingman" on the App Store (Shorts descriptions can't hold clickable links),
+and ends with three hashtags from the keywords. The full keyword list becomes the video's tags.
+`python publish_youtube.py --preview 2` prints what each channel would get.
+
+| account | channel | handle | channel id |
+|---------|---------|--------|------------|
+| `en` | Wingman | @app.wingman | UChBglvHZWQnvkAjL40TRflg |
+| `de` | Wingman Deutsch | @wingman.deutsch | UClalMVlMsW6q5FfVBEHSXjA |
+| `fr` | Wingman Français | @wingman.francais | UCSD9_YgEzxuh7bN6rJ0WAlg |
+| `es` | Wingman Español | @wingman.espanol | UChjHHgvWU2HcHzqotTG1ReA |
+| `ja` | Wingman 日本語 | @wingman.nihongo | UC81_BSm-euuTW6oe8SU-52w |
+
+All channels are Brand Account channels owned by the Google account hello@getwingman.app.
+Each channel's profile links hold the App Store link tagged `ct=yt_<account>` and its Instagram.
+
+Settings, `config.json` `youtube`:
+- `enabled`: master switch. `start_after`: only skits published on Instagram at or after this
+  time go up (set it to the switch-on time so the back catalogue isn't dumped at once; move it
+  back on purpose to backfill). `kinds`, `daily_cap` (per channel per 24 h), `category_id`
+  (26 = Howto & Style).
+- `accounts.<key>`: `enabled`, `channel_id` (the upload refuses a token for a different
+  channel), `language`, `token_env` (the secret holding that channel's refresh token).
+
+Item fields: `yt_status` (`uploading`, `published`, `failed`), `yt_video_id`, `yt_url`,
+`yt_published_at`, `yt_error`. `uploading` left behind by a dead run is never retried; check
+the channel, then set `published` (with the id) or delete `yt_status` to retry. A full quota
+or the channel's daily upload limit leaves the skit waiting for the next run.
+
+### Switching it on
+
+1. Google Cloud (signed in as hello@getwingman.app): create a project, enable "YouTube Data
+   API v3", configure the OAuth consent screen as External with the scopes `youtube.upload`
+   and `youtube.readonly` (nothing broader: the token can upload and read, never edit or
+   delete), then **Publish app** so its status is "In production" (in "Testing", tokens die
+   after 7 days). Create credentials: OAuth client ID, type "Desktop app"; download the JSON.
+   **Done 2026-11-24**: project `wingman-youtube-515616`, app "Wingman Reel Uploader" (in
+   production, unverified), client "Reel queue uploader", file saved here as
+   `client_secret.json` (gitignored), so use `--client client_secret.json` below.
+2. On the Mac, once: `../jordanPosts/.venv/bin/python yt_auth.py --client ~/Downloads/client_secret_XXX.json --set-client`
+   (stores `YT_CLIENT_ID` / `YT_CLIENT_SECRET` as repository secrets with `gh`).
+3. Per channel: `../jordanPosts/.venv/bin/python yt_auth.py --client ~/Downloads/client_secret_XXX.json --account de`.
+   In the browser pick hello@getwingman.app, then the channel, then Advanced -> Go to (unsafe)
+   on Google's unverified-app warning. The script checks the channel id and stores
+   `YT_REFRESH_TOKEN_DE` with `gh`.
+4. Prove it: Actions has no button for this, so run locally with the same values,
+   `YT_CLIENT_ID=... YT_CLIENT_SECRET=... YT_REFRESH_TOKEN_DE=... python publish_youtube.py --test-upload de`
+   (uploads one skit as private; delete it by hand in YouTube Studio, since the token can't
+   delete). Or skip and watch the first real run.
+5. Set `youtube.enabled: true` and `youtube.start_after` to now, push.
+
+Quotas: the project allows 100 uploads a day across all channels; YouTube also has an
+unpublished per-channel daily limit. Each upload adds roughly 20 seconds to an Actions run.
