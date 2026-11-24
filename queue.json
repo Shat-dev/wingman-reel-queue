@@ -2550,7 +2550,10 @@
     "published_at": "2026-11-19T21:03:01+00:00",
     "fb_video_id": "2357943718302309",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "ImGqFDbXt2E",
+    "yt_url": "https://www.youtube.com/shorts/ImGqFDbXt2E",
+    "yt_published_at": "2026-11-24T22:02:25+00:00"
   },
   {
     "id": "2026-11-18-skit-train-de-de",
