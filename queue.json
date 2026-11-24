@@ -1378,7 +1378,10 @@
     "published_at": "2026-11-14T20:03:02+00:00",
     "fb_video_id": "1639721631229356",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "CdRJx4eyi6o",
+    "yt_url": "https://www.youtube.com/shorts/CdRJx4eyi6o",
+    "yt_published_at": "2026-11-24T15:49:13+00:00"
   },
   {
     "id": "2026-11-14-skit-cafe-color",
