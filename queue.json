@@ -2549,7 +2549,8 @@
     "ig_media_id": "18089920730309446",
     "published_at": "2026-11-19T21:03:01+00:00",
     "fb_video_id": "2357943718302309",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-18-skit-train-de-de",
