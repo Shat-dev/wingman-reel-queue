@@ -9476,7 +9476,8 @@
     "ig_media_id": "17992140038919667",
     "published_at": "2026-11-23T13:33:04+00:00",
     "fb_video_id": "1658801529073461",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-23-sync-conversation-black-fr-fr",
