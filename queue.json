@@ -10689,5 +10689,35 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795558509/reel-queue/repost/feel-safe-3--light-5s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795558511/reel-queue/repost/feel-safe-3--light-5s.fb.mp4"
+  },
+  {
+    "id": "repost-2026-11-25-ask-out-4--black-6s",
+    "account": "en",
+    "card": "ask-out-4--black-6s",
+    "slug": "ask-out-4",
+    "kind": "repost",
+    "style": "black",
+    "seconds": 6,
+    "mode": "trial",
+    "caption": "Parts one to three were when to ask and what to ask for. This is how to say it.\n\nFollow @app.wingman to learn how to ask for a date she can say yes to in one word.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-01T19:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795601705/reel-queue/repost/ask-out-4--black-6s.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795601707/reel-queue/repost/ask-out-4--black-6s.fb.mp4"
+  },
+  {
+    "id": "repost-2026-11-25-ask-out-2--navy-5s",
+    "account": "en",
+    "card": "ask-out-2--navy-5s",
+    "slug": "ask-out-2",
+    "kind": "repost",
+    "style": "navy",
+    "seconds": 5,
+    "mode": "trial",
+    "caption": "How women want you to ask them out:\n\nFollow @app.wingman to learn when to ask her out so it lands as a plan, not a question.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-01T22:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795601709/reel-queue/repost/ask-out-2--navy-5s.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795601710/reel-queue/repost/ask-out-2--navy-5s.fb.mp4"
   }
 ]
