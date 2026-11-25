@@ -4586,7 +4586,10 @@
     "published_at": "2026-11-22T10:33:44+00:00",
     "fb_video_id": "1827846051882923",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "iDpVg9Qkl20",
+    "yt_url": "https://www.youtube.com/shorts/iDpVg9Qkl20",
+    "yt_published_at": "2026-11-25T02:32:33+00:00"
   },
   {
     "id": "2026-11-20-sync-rejection",
