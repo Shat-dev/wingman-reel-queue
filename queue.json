@@ -9555,7 +9555,8 @@
     "ig_media_id": "18094490561694642",
     "published_at": "2026-11-23T18:33:04+00:00",
     "fb_video_id": "1683970183404722",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-23-sync-gym-black-fr-fr",
