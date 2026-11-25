@@ -4684,7 +4684,8 @@
     "ig_media_id": "17982186126151034",
     "published_at": "2026-11-21T23:32:56+00:00",
     "fb_video_id": "1816357549664858",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-sync-bookstore",
