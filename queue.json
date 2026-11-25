@@ -8494,7 +8494,8 @@
     "ig_media_id": "18654966133045403",
     "published_at": "2026-11-22T10:03:54+00:00",
     "fb_video_id": "2128556985201123",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-21-skit-dog2-v4-de-de",
