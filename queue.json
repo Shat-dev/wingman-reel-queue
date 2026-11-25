@@ -4585,7 +4585,8 @@
     "ig_media_id": "17956420995334957",
     "published_at": "2026-11-22T10:33:44+00:00",
     "fb_video_id": "1827846051882923",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-sync-rejection",
