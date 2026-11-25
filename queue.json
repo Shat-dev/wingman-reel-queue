@@ -3763,7 +3763,8 @@
     "ig_media_id": "18159708010578278",
     "published_at": "2026-11-21T03:03:24+00:00",
     "fb_video_id": "2251276065798641",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-17-skit-with-friends-color-fr-fr",
