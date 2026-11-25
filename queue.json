@@ -4685,7 +4685,10 @@
     "published_at": "2026-11-21T23:32:56+00:00",
     "fb_video_id": "1816357549664858",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "wb7HtonCZPs",
+    "yt_url": "https://www.youtube.com/shorts/wb7HtonCZPs",
+    "yt_published_at": "2026-11-25T00:39:00+00:00"
   },
   {
     "id": "2026-11-20-sync-bookstore",
