@@ -66,7 +66,7 @@ class Metadata(unittest.TestCase):
 
 def published(item_id, account, minutes_ago, **extra):
     t = (datetime.now(timezone.utc) - timedelta(minutes=minutes_ago)).isoformat(timespec="seconds")
-    return {"id": item_id, "account": account, "kind": "motion", "status": "published",
+    return {"id": item_id, "card": item_id, "account": account, "kind": "motion", "status": "published",
             "published_at": t, "caption": "Hook\n\nKeywords:\n[a]", "fb_video_url": "x", **extra}
 
 
@@ -115,6 +115,32 @@ class Picking(unittest.TestCase):
         with mock.patch.dict(os.environ, {"T_DE": ""}):
             self.assertEqual(py.candidates(items), [])
             self.assertEqual([i["id"] for i in py.candidates(items, need_token=False)], ["a"])
+
+    def test_repeats_of_an_animation_already_up_are_skipped(self):
+        items = [
+            published("first", "de", 300, card="skit-approach-de", yt_status="published", yt_video_id="V1"),
+            published("recolour", "de", 200, card="skit-approach-v5-de"),
+            published("dub", "es", 150, card="skit-approach-es"),
+            published("colour-dub", "en", 140, card="sync-gym-black", yt_backfill=True),
+            published("forced", "en", 120, card="skit-approach-v9", yt_repeat_ok=True),
+            published("other", "en", 100, card="skit-bar-v2"),
+            published("other-dub", "de", 50, card="skit-bar-de"),
+            published("gym", "en", 400, card="sync-gym", yt_status="uploading"),
+        ]
+        # Two waiting copies of a new animation both stay candidates; the first one up takes it.
+        self.assertEqual([i["id"] for i in py.candidates(items)], ["forced", "other", "other-dub"])
+        items[5].update(yt_status="published", yt_video_id="V2")
+        self.assertEqual([i["id"] for i in py.candidates(items)], ["forced"])
+        self.assertEqual(len(py.repeats_waiting(items)), 4)
+        with mock.patch.dict(self.YT, {"skip_repeats": False}):
+            self.assertEqual(len(py.candidates(items)), 4)
+
+    def test_base_card(self):
+        for card, base in [("skit-approach-v5-de", "skit-approach"), ("skit-dog2-v6-de-de", "skit-dog2"),
+                           ("b2-flirt-2-purple", "b2-flirt-2"), ("sync-gym-black-ja", "sync-gym"),
+                           ("skit-with-friends-color-v4-es", "skit-with-friends"),
+                           ("sx-flirt-2-isometric", "sx-flirt-2-isometric"), ("b2-make-a-move-2", "b2-make-a-move-2")]:
+            self.assertEqual(py.base_card(card), base)
 
     def test_daily_cap_per_channel(self):
         now = datetime.now(timezone.utc)

@@ -17,6 +17,12 @@ Which items go to YouTube (config.json "youtube"):
   videos picked to backfill), so switching this on does not dump the whole back
   catalogue onto a new channel at once. Move "start_after" back to backfill on purpose.
 - At most "daily_cap" uploads per channel in any 24 hours, and one upload per run.
+- One upload per animation across all five channels ("skip_repeats", on unless set to false).
+  A recolour (-vN, -blue, -black, ...) or another language's dub of a skit that is already
+  on any of the channels is skipped: on 2026-11-24/25 first uploads got 500-1,350 views
+  and every repeat 0-15, dubs included, and the German channel went to 0 on everything
+  after four recolours in a row (Arthur, 2026-11-25: "yes, skip repeats"). An item with
+  "yt_repeat_ok": true goes up anyway.
 
 Item fields written here: yt_status ("uploading", "published", "failed"), yt_video_id,
 yt_url, yt_published_at, yt_error. An item left "uploading" by a run that died is NOT retried
@@ -33,6 +39,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -101,6 +108,31 @@ def yt_account(key: str, need_token: bool = True) -> dict | None:
     return acct
 
 
+# Recolour endings on card names: -v3 on skits, a colour on B2 and sync reels, "-color" on the
+# coloured remakes of the first skits. Language endings mark dubs.
+VARIANT_END = re.compile(r"-(v\d+|de|fr|es|ja|color|black|blue|green|purple|teal|coral|cyan|goldnavy|indigo"
+                         r"|lime|magenta|mint|orange|pink|rednavy|rose|sky|violet|yellow)$")
+
+
+def base_card(card: str) -> str:
+    """The animation a card shows: "skit-approach-v5-de" and "skit-approach-es" are both "skit-approach"."""
+    base = card
+    while True:
+        shorter = VARIANT_END.sub("", base)
+        if shorter == base:
+            return base
+        base = shorter
+
+
+def on_youtube(items: list[dict]) -> dict[str, str]:
+    """Base animation -> id of the item that already took it (uploaded, or mid-upload)."""
+    taken = {}
+    for i in items:
+        if i.get("yt_video_id") or i.get("yt_status") in ("uploading", "published"):
+            taken.setdefault(base_card(i["card"]), i["id"])
+    return taken
+
+
 def parse_time(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
@@ -109,9 +141,12 @@ def candidates(items: list[dict], ignore_switches: bool = False, need_token: boo
     """Skits that are live elsewhere and not yet on YouTube, oldest first."""
     start = parse_time(YT["start_after"]) if YT.get("start_after") else None
     kinds = set(YT.get("kinds", ["motion"]))
+    taken = on_youtube(items) if YT.get("skip_repeats", True) and not ignore_switches else {}
     out = []
     for i in items:
         if i.get("yt_status") or i.get("kind") not in kinds:
+            continue
+        if base_card(i["card"]) in taken and not i.get("yt_repeat_ok"):
             continue
         if i.get("status") not in ("published", "fb_failed") or not i.get("published_at"):
             continue
@@ -136,6 +171,20 @@ def pick(items: list[dict], now: datetime, need_token: bool = True) -> dict | No
         if uploads_last_day(items, account_key(item), now) < cap:
             return item
     return None
+
+
+def repeats_waiting(items: list[dict]) -> list[str]:
+    """Items that would go up but for skip_repeats, for the log."""
+    if not YT.get("skip_repeats", True):
+        return []
+    taken = on_youtube(items)
+    start = parse_time(YT["start_after"]) if YT.get("start_after") else None
+    kinds = set(YT.get("kinds", ["motion"]))
+    return [f"{i['id']} (repeats {taken[base_card(i['card'])]})" for i in items
+            if not i.get("yt_status") and i.get("kind") in kinds and not i.get("yt_repeat_ok")
+            and i.get("status") in ("published", "fb_failed") and i.get("published_at")
+            and (not start or parse_time(i["published_at"]) >= start or i.get("yt_backfill"))
+            and base_card(i["card"]) in taken]
 
 
 def video_body(item: dict, acct: dict, privacy: str) -> dict:
@@ -351,6 +400,10 @@ def main() -> int:
     stuck = [i["id"] for i in items if i.get("yt_status") == "uploading"]
     if stuck:
         print(f"warning: left 'uploading' by a run that died, check YouTube by hand: {', '.join(stuck)}")
+    skipped = repeats_waiting(items)
+    if skipped:
+        print(f"youtube: {len(skipped)} skipped as repeats of an animation already up"
+              + (f": {', '.join(skipped)}" if args.dry_run else ""))
     item = pick(items, datetime.now(timezone.utc), need_token=not args.dry_run)
     if not item:
         print("youtube: nothing waiting")

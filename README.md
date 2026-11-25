@@ -163,6 +163,14 @@ Backfill: an older item with `"yt_backfill": true` goes up even though it was pu
 `start_after` (still skits only, still the daily cap, oldest first, so it goes ahead of new ones).
 2026-11-25: the top 10 skits per account by Instagram views (as of that day) were flagged.
 
+**One upload per animation, across all five channels (since 2026-11-25).** A recolour (`-v3`,
+`-blue`, `-black`, `-color`) or a dub (`-de`, `-es`, ...) of a skit already on any channel is
+skipped. On the first day, first uploads got 500 to 1,350 views and every repeat 0 to 15, dubs
+included, and @wingman.deutsch got 0 on everything after four recolours in a row. The first copy
+to go up (oldest Instagram post) takes the animation; the rest are skipped. `config.json`
+`youtube.skip_repeats: false` turns this off; an item's own `"yt_repeat_ok": true` lets one through.
+`--dry-run` lists what is being skipped.
+
 Item fields: `yt_status` (`uploading`, `published`, `failed`), `yt_video_id`, `yt_url`,
 `yt_published_at`, `yt_error`. `uploading` left behind by a dead run is never retried; check
 the channel, then set `published` (with the id) or delete `yt_status` to retry. A full quota
