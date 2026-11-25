@@ -3921,7 +3921,8 @@
     "ig_media_id": "18136524112793995",
     "published_at": "2026-11-22T17:03:55+00:00",
     "fb_video_id": "1160351529810044",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-rejection-v4-fr-fr",
