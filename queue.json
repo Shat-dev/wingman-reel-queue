@@ -9556,7 +9556,10 @@
     "published_at": "2026-11-23T18:33:04+00:00",
     "fb_video_id": "1683970183404722",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "9dTQG9AdVzE",
+    "yt_url": "https://www.youtube.com/shorts/9dTQG9AdVzE",
+    "yt_published_at": "2026-11-25T13:32:54+00:00"
   },
   {
     "id": "2026-11-23-sync-gym-black-fr-fr",
