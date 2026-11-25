@@ -9502,7 +9502,10 @@
     "published_at": "2026-11-23T16:04:17+00:00",
     "fb_video_id": "1867765281138480",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "m0mooPAW2dA",
+    "yt_url": "https://www.youtube.com/shorts/m0mooPAW2dA",
+    "yt_published_at": "2026-11-25T12:32:33+00:00"
   },
   {
     "id": "2026-11-23-sync-group-black-fr-fr",
