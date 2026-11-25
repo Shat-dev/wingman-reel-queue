@@ -9529,7 +9529,10 @@
     "published_at": "2026-11-23T17:04:24+00:00",
     "fb_video_id": "1854254615620241",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "bxKRok1zVpA",
+    "yt_url": "https://www.youtube.com/shorts/bxKRok1zVpA",
+    "yt_published_at": "2026-11-25T13:03:20+00:00"
   },
   {
     "id": "2026-11-23-sync-coffee-black-fr-fr",
