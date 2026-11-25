@@ -4724,7 +4724,10 @@
     "published_at": "2026-11-22T02:03:04+00:00",
     "fb_video_id": "1870847847396038",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "xrhVqmHK1bU",
+    "yt_url": "https://www.youtube.com/shorts/xrhVqmHK1bU",
+    "yt_published_at": "2026-11-25T01:02:44+00:00"
   },
   {
     "id": "2026-11-21-skit-approach-v8-de-de",
