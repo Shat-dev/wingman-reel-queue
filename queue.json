@@ -9501,7 +9501,8 @@
     "ig_media_id": "17969024420980147",
     "published_at": "2026-11-23T16:04:17+00:00",
     "fb_video_id": "1867765281138480",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-23-sync-group-black-fr-fr",
