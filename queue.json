@@ -3922,7 +3922,10 @@
     "published_at": "2026-11-22T17:03:55+00:00",
     "fb_video_id": "1160351529810044",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "4QNouqQzKTI",
+    "yt_url": "https://www.youtube.com/shorts/4QNouqQzKTI",
+    "yt_published_at": "2026-11-25T11:32:31+00:00"
   },
   {
     "id": "2026-11-20-skit-rejection-v4-fr-fr",
