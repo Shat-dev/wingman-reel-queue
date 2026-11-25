@@ -4223,7 +4223,8 @@
     "ig_media_id": "18040559078892458",
     "published_at": "2026-11-24T01:03:29+00:00",
     "fb_video_id": "1854931429077446",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-staring-ja-ja",
