@@ -4322,7 +4322,8 @@
     "fb_video_id": "1613302513348547",
     "yt_backfill": true,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705965/reel-queue/yt/skit-staring-es--25d.mp4",
-    "yt_look": "25d"
+    "yt_look": "25d",
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-ask-out-es-es",
