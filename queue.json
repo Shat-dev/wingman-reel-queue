@@ -2241,7 +2241,8 @@
     "fb_video_id": "2206173550281313",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705939/reel-queue/yt/skit-rejection-fr--hose.mp4",
     "yt_look": "hose",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-17-skit-approach-fr-fr",
