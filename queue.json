@@ -2776,7 +2776,8 @@
     "fb_video_id": "2623096208197875",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712839/reel-queue/yt/skit-house-party-de--faced.mp4",
     "yt_look": "faced",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-19-skit-approach-v5-de-de",
