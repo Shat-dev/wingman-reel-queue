@@ -2115,7 +2115,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df1Pc8fj1aV/",
     "ig_media_id": "18121427290784730",
     "published_at": "2026-11-17T06:03:16+00:00",
-    "fb_video_id": "1103657622628717"
+    "fb_video_id": "1103657622628717",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709009/reel-queue/yt/skit-fridge-fr--hose.mp4",
+    "yt_look": "hose",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-fridge-es-es",
@@ -2175,7 +2178,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df1x3D3D4Sj/",
     "ig_media_id": "17972800485189460",
     "published_at": "2026-11-17T11:03:56+00:00",
-    "fb_video_id": "1512505864265413"
+    "fb_video_id": "1512505864265413",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709005/reel-queue/yt/skit-bar-fr--hose.mp4",
+    "yt_look": "hose",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-bar-es-es",
@@ -2258,7 +2264,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df5Q6WHjI_x/",
     "ig_media_id": "18113486429614930",
     "published_at": "2026-11-18T19:32:57+00:00",
-    "fb_video_id": "29486318627670487"
+    "fb_video_id": "29486318627670487",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709019/reel-queue/yt/skit-rejection-es--25d.mp4",
+    "yt_look": "25d",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-approach-es-es",
@@ -2494,7 +2503,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df8lxp3iE9h/",
     "ig_media_id": "17928824481432422",
     "published_at": "2026-11-20T02:33:00+00:00",
-    "fb_video_id": "1815910319688871"
+    "fb_video_id": "1815910319688871",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709023/reel-queue/yt/skit-airport-es--25d.mp4",
+    "yt_look": "25d",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-rejection-v3-es-es",
@@ -3869,7 +3881,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df_s5uPDxPj/",
     "ig_media_id": "18084387485363107",
     "published_at": "2026-11-21T07:32:59+00:00",
-    "fb_video_id": "2900514473653327"
+    "fb_video_id": "2900514473653327",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709016/reel-queue/yt/skit-airport-fr--hose.mp4",
+    "yt_look": "hose",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-rejection-v3-fr-fr",
@@ -4513,7 +4528,10 @@
     "ig_permalink": "https://www.instagram.com/reel/DgFH0lYEo69/",
     "ig_media_id": "18102369938451974",
     "published_at": "2026-11-23T10:04:29+00:00",
-    "fb_video_id": "1846345943038897"
+    "fb_video_id": "1846345943038897",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709013/reel-queue/yt/skit-photos-fr--hose.mp4",
+    "yt_look": "hose",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-fr-fr",
