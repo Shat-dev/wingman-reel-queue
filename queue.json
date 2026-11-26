@@ -4280,7 +4280,8 @@
     "fb_video_id": "2553801138474065",
     "yt_backfill": true,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705935/reel-queue/yt/skit-staring-fr--hose.mp4",
-    "yt_look": "hose"
+    "yt_look": "hose",
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-ask-out-fr-fr",
