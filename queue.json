@@ -10974,5 +10974,50 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795644925/reel-queue/repost/overlooked--black-5s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795644926/reel-queue/repost/overlooked--black-5s.fb.mp4"
+  },
+  {
+    "id": "repost-2026-11-26-baddie--navy-7s",
+    "account": "en",
+    "card": "baddie--navy-7s",
+    "slug": "baddie",
+    "kind": "repost",
+    "style": "navy",
+    "seconds": 7,
+    "mode": "trial",
+    "caption": "Most of approaching her happens before you open your mouth. Here are the first four.\n\nFollow @app.wingman to learn how to get from noticing her to standing in front of her.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-02T18:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688110/reel-queue/repost/baddie--navy-7s.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688112/reel-queue/repost/baddie--navy-7s.fb.mp4"
+  },
+  {
+    "id": "repost-2026-11-26-grocery-flirt--light-5s",
+    "account": "en",
+    "card": "grocery-flirt--light-5s",
+    "slug": "grocery-flirt",
+    "kind": "repost",
+    "style": "light",
+    "seconds": 5,
+    "mode": "trial",
+    "caption": "No bar, no music, no drinks. Just you, her, and the cereal aisle.\n\nFollow @app.wingman to learn how to flirt in the places you already go.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-02T19:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688114/reel-queue/repost/grocery-flirt--light-5s.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688115/reel-queue/repost/grocery-flirt--light-5s.fb.mp4"
+  },
+  {
+    "id": "repost-2026-11-26-see-again--black-6s",
+    "account": "en",
+    "card": "see-again--black-6s",
+    "slug": "see-again",
+    "kind": "repost",
+    "style": "black",
+    "seconds": 6,
+    "mode": "trial",
+    "caption": "She doesn't want to see the best conversation again. She wants to see the one that felt unfinished.\n\nFollow @app.wingman to learn how to leave a conversation so she wants another one.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-02T22:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688118/reel-queue/repost/see-again--black-6s.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688119/reel-queue/repost/see-again--black-6s.fb.mp4"
   }
 ]
