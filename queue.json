@@ -11696,5 +11696,21 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705450/reel-queue/yt/sync-almost-fr--hose.mp4",
     "yt_look": "hose"
+  },
+  {
+    "id": "2026-11-26-sync-almost-es-es",
+    "account": "es",
+    "card": "sync-almost-es",
+    "slug": "sync-almost-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Casi dijo hola 500 veces. Otro lo dijo una sola vez.\n\n¿Cuántas veces has estado a punto de decir hola? Sé honesto 👇\n\nMándaselo al amigo que siempre dice “la próxima”.\n\nSigue a @wingman.app.es para aprender a decir hola antes de que pase el momento.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-11-30T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705457/reel-queue/sync-almost-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705457/reel-queue/sync-almost-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705461/reel-queue/yt/sync-almost-es--25d.mp4",
+    "yt_look": "25d"
   }
 ]
