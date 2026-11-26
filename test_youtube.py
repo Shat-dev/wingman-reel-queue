@@ -135,6 +135,23 @@ class Picking(unittest.TestCase):
         with mock.patch.dict(self.YT, {"skip_repeats": False}):
             self.assertEqual(len(py.candidates(items)), 4)
 
+    def test_a_channel_with_a_look_uploads_only_that_look(self):
+        accounts = {**self.YT["accounts"], "de": {**self.YT["accounts"]["de"], "look": "faced"}}
+        items = [
+            published("en-first", "en", 300, card="skit-shirts", yt_status="published", yt_video_id="V1"),
+            published("de-stickman", "de", 200, card="skit-shirts-de"),                                    # no look render: never
+            published("de-other-look", "de", 190, card="skit-eggs-de", yt_look="hose", yt_video_url="u"),  # another channel's look
+            published("de-no-file", "de", 180, card="skit-bar-de", yt_look="faced"),                       # look named, no render
+            published("de-faced", "de", 170, card="skit-shirts-de", yt_look="faced", yt_video_url="u"),    # same skit as English, own look
+            published("de-faced-again", "de", 160, card="skit-shirts-v2-de", yt_look="faced", yt_video_url="u"),
+        ]
+        with mock.patch.dict(self.YT, {"accounts": accounts}):
+            # the English upload does not block the German look; both German copies wait until one is up
+            self.assertEqual([i["id"] for i in py.candidates(items)], ["de-faced", "de-faced-again"])
+            items[4].update(yt_status="published", yt_video_id="V2")
+            self.assertEqual([i["id"] for i in py.candidates(items)], [])
+            self.assertEqual(len(py.repeats_waiting(items)), 1)
+
     def test_base_card(self):
         for card, base in [("skit-approach-v5-de", "skit-approach"), ("skit-dog2-v6-de-de", "skit-dog2"),
                            ("b2-flirt-2-purple", "b2-flirt-2"), ("sync-gym-black-ja", "sync-gym"),

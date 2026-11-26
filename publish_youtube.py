@@ -23,6 +23,12 @@ Which items go to YouTube (config.json "youtube"):
   and every repeat 0-15, dubs included, and the German channel went to 0 on everything
   after four recolours in a row (Arthur, 2026-11-25: "yes, skip repeats"). An item with
   "yt_repeat_ok": true goes up anyway.
+- One animation style per channel (Arthur, 2026-11-26). An account with a "look" in config.json
+  ("faced", "hose", "25d", "boldpop") uploads only items rendered in that look: the item carries
+  "yt_look" with the same name and "yt_video_url" pointing at that render (queue_motion.py sets
+  both when out/<reel>--<look>/reel.mp4 exists). Anything else on that account is skipped, so
+  switching a channel on can never put the Instagram stickman on it. Two looks are two
+  animations: a repeat is only a repeat inside one look.
 
 Item fields written here: yt_status ("uploading", "published", "failed"), yt_video_id,
 yt_url, yt_published_at, yt_error. An item left "uploading" by a run that died is NOT retried
@@ -124,12 +130,24 @@ def base_card(card: str) -> str:
         base = shorter
 
 
+def animation(item: dict) -> str:
+    """What YouTube would see as the same animation: the base skit, in one look."""
+    look = item.get("yt_look")
+    return base_card(item["card"]) + (f"@{look}" if look else "")
+
+
+def wrong_look(item: dict) -> bool:
+    """True when the item's account has its own look and this item is not rendered in it."""
+    look = (YT.get("accounts", {}).get(account_key(item)) or {}).get("look")
+    return bool(look) and (item.get("yt_look") != look or not item.get("yt_video_url"))
+
+
 def on_youtube(items: list[dict]) -> dict[str, str]:
-    """Base animation -> id of the item that already took it (uploaded, or mid-upload)."""
+    """Animation (base skit in one look) -> id of the item that already took it (uploaded, or mid-upload)."""
     taken = {}
     for i in items:
         if i.get("yt_video_id") or i.get("yt_status") in ("uploading", "published"):
-            taken.setdefault(base_card(i["card"]), i["id"])
+            taken.setdefault(animation(i), i["id"])
     return taken
 
 
@@ -146,7 +164,9 @@ def candidates(items: list[dict], ignore_switches: bool = False, need_token: boo
     for i in items:
         if i.get("yt_status") or i.get("kind") not in kinds:
             continue
-        if base_card(i["card"]) in taken and not i.get("yt_repeat_ok"):
+        if wrong_look(i):
+            continue
+        if animation(i) in taken and not i.get("yt_repeat_ok"):
             continue
         if i.get("status") not in ("published", "fb_failed") or not i.get("published_at"):
             continue
@@ -180,11 +200,11 @@ def repeats_waiting(items: list[dict]) -> list[str]:
     taken = on_youtube(items)
     start = parse_time(YT["start_after"]) if YT.get("start_after") else None
     kinds = set(YT.get("kinds", ["motion"]))
-    return [f"{i['id']} (repeats {taken[base_card(i['card'])]})" for i in items
+    return [f"{i['id']} (repeats {taken[animation(i)]})" for i in items
             if not i.get("yt_status") and i.get("kind") in kinds and not i.get("yt_repeat_ok")
             and i.get("status") in ("published", "fb_failed") and i.get("published_at")
             and (not start or parse_time(i["published_at"]) >= start or i.get("yt_backfill"))
-            and base_card(i["card"]) in taken]
+            and not wrong_look(i) and animation(i) in taken]
 
 
 def video_body(item: dict, acct: dict, privacy: str) -> dict:

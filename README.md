@@ -198,5 +198,12 @@ or the channel's daily upload limit leaves the skit waiting for the next run.
    delete). Or skip and watch the first real run.
 5. Set `youtube.enabled: true` and `youtube.start_after` to now, push.
 
+**One animation style per channel (2026-11-27).** `youtube.accounts.<key>.look` names the channel's look: `de` faced
+(the old faced stickman with a card header), `fr` hose (rubber hose), `es` 25d, `ja` boldpop; English has none and
+keeps the stickman. A channel with a look uploads only items that carry the same `yt_look` and a `yt_video_url`
+(the reel rendered with `node render.js <reel> --look <look>`, uploaded by `queue_motion.py` when that render
+exists). Everything else on that account is skipped, so enabling a channel cannot put the Instagram stickman on
+it. A skit already up in one look does not block the same skit in another channel's look.
+
 Quotas: the project allows 100 uploads a day across all channels; YouTube also has an
 unpublished per-channel daily limit. Each upload adds roughly 20 seconds to an Actions run.
