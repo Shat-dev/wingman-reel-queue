@@ -122,7 +122,7 @@ VARIANT_END = re.compile(r"-(v\d+|de|fr|es|ja|color|black|blue|green|purple|teal
 
 def base_card(card: str) -> str:
     """The animation a card shows: "skit-approach-v5-de" and "skit-approach-es" are both "skit-approach"."""
-    base = card
+    base = card.split("--")[0]   # "skit-eggs-v4--25d" (a look render queued as its own card) is still skit-eggs
     while True:
         shorter = VARIANT_END.sub("", base)
         if shorter == base:

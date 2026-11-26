@@ -156,7 +156,8 @@ class Picking(unittest.TestCase):
         for card, base in [("skit-approach-v5-de", "skit-approach"), ("skit-dog2-v6-de-de", "skit-dog2"),
                            ("b2-flirt-2-purple", "b2-flirt-2"), ("sync-gym-black-ja", "sync-gym"),
                            ("skit-with-friends-color-v4-es", "skit-with-friends"),
-                           ("sx-flirt-2-isometric", "sx-flirt-2-isometric"), ("b2-make-a-move-2", "b2-make-a-move-2")]:
+                           ("sx-flirt-2-isometric", "sx-flirt-2-isometric"), ("b2-make-a-move-2", "b2-make-a-move-2"),
+                           ("skit-eggs-v4--25d", "skit-eggs")]:
             self.assertEqual(py.base_card(card), base)
 
     def test_daily_cap_per_channel(self):
