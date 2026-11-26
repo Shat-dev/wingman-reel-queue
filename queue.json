@@ -2179,7 +2179,10 @@
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709005/reel-queue/yt/skit-bar-fr--hose.mp4",
     "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "ZWSZ1fGN2RY",
+    "yt_url": "https://www.youtube.com/shorts/ZWSZ1fGN2RY",
+    "yt_published_at": "2026-11-26T16:33:13+00:00"
   },
   {
     "id": "2026-11-16-skit-bar-es-es",
