@@ -178,7 +178,7 @@
         "token_env": "YT_REFRESH_TOKEN_EN"
       },
       "de": {
-        "enabled": false,
+        "enabled": true,
         "label": "@wingman.deutsch",
         "channel_id": "UClalMVlMsW6q5FfVBEHSXjA",
         "language": "de",
@@ -186,7 +186,7 @@
         "look": "faced"
       },
       "fr": {
-        "enabled": false,
+        "enabled": true,
         "label": "@wingman.francais",
         "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg",
         "language": "fr",
@@ -194,7 +194,7 @@
         "look": "hose"
       },
       "es": {
-        "enabled": false,
+        "enabled": true,
         "label": "@wingman.espanol",
         "channel_id": "UChjHHgvWU2HcHzqotTG1ReA",
         "language": "es",
@@ -202,7 +202,7 @@
         "look": "25d"
       },
       "ja": {
-        "enabled": false,
+        "enabled": true,
         "label": "@wingman.nihongo",
         "channel_id": "UC81_BSm-euuTW6oe8SU-52w",
         "language": "ja",
