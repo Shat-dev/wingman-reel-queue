@@ -11029,5 +11029,43 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688118/reel-queue/repost/see-again--black-6s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795688119/reel-queue/repost/see-again--black-6s.fb.mp4"
+  },
+  {
+    "id": "yt-test-2026-11-26-skit-eggs-v4--25d",
+    "account": "en",
+    "card": "skit-eggs-v4--25d",
+    "slug": "skit-eggs-v4",
+    "kind": "motion",
+    "mode": "page",
+    "instagram": false,
+    "caption": "The eggs in her hand are the easiest opener in the store.\n\nFollow @app.wingman to learn how to turn a small moment into a real conversation.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-26T12:59:39+00:00",
+    "status": "published",
+    "published_at": "2026-11-26T12:59:39+00:00",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795697966/reel-queue/yt-test/skit-eggs-v4--25d.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795697966/reel-queue/yt-test/skit-eggs-v4--25d.mp4",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795697966/reel-queue/yt-test/skit-eggs-v4--25d.mp4",
+    "yt_repeat_ok": true,
+    "yt_look": "25d",
+    "yt_test": "audio reuse: same audio as YouTube p0vBGFXZtsU (skit-eggs-v4), new 2.5D look and new title; YouTube only, never posted on Instagram or Facebook (Arthur, 2026-11-26)"
+  },
+  {
+    "id": "yt-test-2026-11-26-skit-shirts--25d",
+    "account": "en",
+    "card": "skit-shirts--25d",
+    "slug": "skit-shirts",
+    "kind": "motion",
+    "mode": "page",
+    "instagram": false,
+    "caption": "She can't pick between two shirts. Help her choose, get the laugh, then go.\n\nFollow @app.wingman to learn how to start talking when she's shopping and leave her smiling.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-11-26T12:59:39+00:00",
+    "status": "published",
+    "published_at": "2026-11-26T12:59:39+00:00",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795697970/reel-queue/yt-test/skit-shirts--25d.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795697970/reel-queue/yt-test/skit-shirts--25d.mp4",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795697970/reel-queue/yt-test/skit-shirts--25d.mp4",
+    "yt_repeat_ok": true,
+    "yt_look": "25d",
+    "yt_test": "audio reuse: same audio as YouTube CeDbrSe_li8 (skit-shirts), new 2.5D look and new title; YouTube only, never posted on Instagram or Facebook (Arthur, 2026-11-26)"
   }
 ]
