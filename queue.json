@@ -2534,7 +2534,8 @@
     "fb_video_id": "1815910319688871",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709023/reel-queue/yt/skit-airport-es--25d.mp4",
     "yt_look": "25d",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-18-skit-rejection-v3-es-es",
