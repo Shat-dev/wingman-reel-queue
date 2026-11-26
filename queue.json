@@ -2666,7 +2666,8 @@
     "fb_video_id": "1627124332549207",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705917/reel-queue/yt/skit-train-de--faced.mp4",
     "yt_look": "faced",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-19-skit-house-party",
