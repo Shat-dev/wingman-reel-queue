@@ -11680,5 +11680,21 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705439/reel-queue/yt/sync-almost-de--faced.mp4",
     "yt_look": "faced"
+  },
+  {
+    "id": "2026-11-26-sync-almost-fr-fr",
+    "account": "fr",
+    "card": "sync-almost-fr",
+    "slug": "sync-almost-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "500 fois, il a failli dire salut. Un autre l'a dit une fois.\n\nT'as failli dire salut combien de fois ? Sois honnête 👇\n\nEnvoie ça au pote qui dit toujours « la prochaine fois ».\n\nSuis @wingman.app.fr pour apprendre à dire salut avant que le moment passe.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-11-30T10:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705446/reel-queue/sync-almost-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705446/reel-queue/sync-almost-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705450/reel-queue/yt/sync-almost-fr--hose.mp4",
+    "yt_look": "hose"
   }
 ]
