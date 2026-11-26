@@ -11651,5 +11651,18 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795703787/reel-queue/skit-approach-v24-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795703787/reel-queue/skit-approach-v24-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-11-26-sync-almost",
+    "card": "sync-almost",
+    "slug": "sync-almost",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "He almost said hi 500 times. Someone else said it once.\n\nHow many times have you almost said hi? Be honest 👇\n\nSend this to the friend who always says \"next time.\"\n\nFollow @app.wingman to learn how to say hi before the moment is gone.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-03T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705428/reel-queue/sync-almost.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705428/reel-queue/sync-almost.mp4",
+    "ig_audio_id": null
   }
 ]
