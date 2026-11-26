@@ -1512,7 +1512,10 @@
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705927/reel-queue/yt/skit-rejection-de--faced.mp4",
     "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "_kUwXoPGreo",
+    "yt_url": "https://www.youtube.com/shorts/_kUwXoPGreo",
+    "yt_published_at": "2026-11-26T15:32:34+00:00"
   },
   {
     "id": "2026-11-14-skit-approach-de-de",
