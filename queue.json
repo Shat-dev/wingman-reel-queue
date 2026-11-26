@@ -4386,7 +4386,10 @@
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705975/reel-queue/yt/skit-ask-out-ja--boldpop.mp4",
     "yt_look": "boldpop",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "NKKpyPFQmcY",
+    "yt_url": "https://www.youtube.com/shorts/NKKpyPFQmcY",
+    "yt_published_at": "2026-11-26T22:17:23+00:00"
   },
   {
     "id": "2026-11-20-skit-photos",
