@@ -2667,7 +2667,10 @@
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705917/reel-queue/yt/skit-train-de--faced.mp4",
     "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "-HsIhB1FxVg",
+    "yt_url": "https://www.youtube.com/shorts/-HsIhB1FxVg",
+    "yt_published_at": "2026-11-26T20:32:39+00:00"
   },
   {
     "id": "2026-11-19-skit-house-party",
