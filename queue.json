@@ -2115,10 +2115,7 @@
     "ig_permalink": "https://www.instagram.com/reel/Df1Pc8fj1aV/",
     "ig_media_id": "18121427290784730",
     "published_at": "2026-11-17T06:03:16+00:00",
-    "fb_video_id": "1103657622628717",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709009/reel-queue/yt/skit-fridge-fr--hose.mp4",
-    "yt_look": "hose",
-    "yt_backfill": true
+    "fb_video_id": "1103657622628717"
   },
   {
     "id": "2026-11-16-skit-fridge-es-es",
@@ -2264,10 +2261,7 @@
     "ig_permalink": "https://www.instagram.com/reel/Df5Q6WHjI_x/",
     "ig_media_id": "18113486429614930",
     "published_at": "2026-11-18T19:32:57+00:00",
-    "fb_video_id": "29486318627670487",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709019/reel-queue/yt/skit-rejection-es--25d.mp4",
-    "yt_look": "25d",
-    "yt_backfill": true
+    "fb_video_id": "29486318627670487"
   },
   {
     "id": "2026-11-16-skit-approach-es-es",
