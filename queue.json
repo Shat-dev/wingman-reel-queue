@@ -4385,7 +4385,8 @@
     "fb_video_id": "1129779759671294",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705975/reel-queue/yt/skit-ask-out-ja--boldpop.mp4",
     "yt_look": "boldpop",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-photos",
