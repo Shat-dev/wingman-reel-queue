@@ -11050,7 +11050,10 @@
     "yt_repeat_ok": true,
     "yt_look": "25d",
     "yt_test": "audio reuse: same audio as YouTube p0vBGFXZtsU (skit-eggs-v4), new 2.5D look and new title; YouTube only, never posted on Instagram or Facebook (Arthur, 2026-11-26)",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "SPO6RvscuM4",
+    "yt_url": "https://www.youtube.com/shorts/SPO6RvscuM4",
+    "yt_published_at": "2026-11-26T13:02:39+00:00"
   },
   {
     "id": "yt-test-2026-11-26-skit-shirts--25d",
