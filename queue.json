@@ -1951,7 +1951,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df11LqvmSc9/",
     "ig_media_id": "18197643352402501",
     "published_at": "2026-11-17T11:32:57+00:00",
-    "fb_video_id": "1481831187255398"
+    "fb_video_id": "1481831187255398",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712841/reel-queue/yt/skit-bar-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-17-skit-gym-color-v1-de-de",
@@ -2415,7 +2418,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df5KDXDkykH/",
     "ig_media_id": "17979157041140580",
     "published_at": "2026-11-18T18:32:55+00:00",
-    "fb_video_id": "1180345224340287"
+    "fb_video_id": "1180345224340287",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712846/reel-queue/yt/skit-airport-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-18-skit-eggs-v1-de-de",
@@ -2739,7 +2745,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df9jk8uFVJR/",
     "ig_media_id": "17975975232075126",
     "published_at": "2026-11-20T11:33:02+00:00",
-    "fb_video_id": "2623096208197875"
+    "fb_video_id": "2623096208197875",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712839/reel-queue/yt/skit-house-party-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-19-skit-approach-v5-de-de",
@@ -4203,7 +4212,10 @@
     "ig_permalink": "https://www.instagram.com/reel/DgHzUNQjFuN/",
     "ig_media_id": "18581218486076585",
     "published_at": "2026-11-24T11:02:58+00:00",
-    "fb_video_id": "2603429226840108"
+    "fb_video_id": "2603429226840108",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712835/reel-queue/yt/skit-ask-out-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-staring-fr-fr",
@@ -4440,7 +4452,10 @@
     "ig_permalink": "https://www.instagram.com/reel/DgIBEUhiD1N/",
     "ig_media_id": "18100753406447270",
     "published_at": "2026-11-24T13:03:09+00:00",
-    "fb_video_id": "1108646662207369"
+    "fb_video_id": "1108646662207369",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712844/reel-queue/yt/skit-photos-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-de-de",
