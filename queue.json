@@ -4325,15 +4325,8 @@
     "published_at": "2026-11-23T09:02:58+00:00",
     "fb_video_id": "1859237351932553",
     "yt_backfill": true,
-    "yt_retired": {
-      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705943/reel-queue/yt/skit-ask-out-fr--hose.mp4",
-      "look": "hose",
-      "status": "published",
-      "video_id": "un6m73Jj8xE",
-      "url": "https://www.youtube.com/shorts/un6m73Jj8xE",
-      "published_at": "2026-11-27T00:03:28+00:00",
-      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
-    }
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779634/reel-queue/yt/skit-ask-out-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-20-skit-staring-es-es",
@@ -4635,15 +4628,8 @@
     "published_at": "2026-11-23T10:04:29+00:00",
     "fb_video_id": "1846345943038897",
     "yt_backfill": true,
-    "yt_retired": {
-      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709013/reel-queue/yt/skit-photos-fr--hose.mp4",
-      "look": "hose",
-      "status": "published",
-      "video_id": "wIU0rpW9i3U",
-      "url": "https://www.youtube.com/shorts/wIU0rpW9i3U",
-      "published_at": "2026-11-27T00:32:33+00:00",
-      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
-    }
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779638/reel-queue/yt/skit-photos-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-fr-fr",
