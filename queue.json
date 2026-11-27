@@ -2248,15 +2248,8 @@
     "published_at": "2026-11-18T11:03:02+00:00",
     "fb_video_id": "2206173550281313",
     "yt_backfill": true,
-    "yt_retired": {
-      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705939/reel-queue/yt/skit-rejection-fr--hose.mp4",
-      "look": "hose",
-      "status": "published",
-      "video_id": "C-KK-HSy06k",
-      "url": "https://www.youtube.com/shorts/C-KK-HSy06k",
-      "published_at": "2026-11-26T18:32:38+00:00",
-      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
-    }
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779378/reel-queue/yt/skit-rejection-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-17-skit-approach-fr-fr",
@@ -3957,15 +3950,8 @@
     "published_at": "2026-11-21T07:32:59+00:00",
     "fb_video_id": "2900514473653327",
     "yt_backfill": true,
-    "yt_retired": {
-      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709016/reel-queue/yt/skit-airport-fr--hose.mp4",
-      "look": "hose",
-      "status": "published",
-      "video_id": "ltxv-n-gHzg",
-      "url": "https://www.youtube.com/shorts/ltxv-n-gHzg",
-      "published_at": "2026-11-26T21:33:38+00:00",
-      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
-    }
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779382/reel-queue/yt/skit-airport-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-18-skit-rejection-v3-fr-fr",
