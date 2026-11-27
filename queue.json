@@ -9373,7 +9373,8 @@
     "fb_video_id": "969097372693611",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705979/reel-queue/yt/skit-shirts-ja--boldpop.mp4",
     "yt_look": "boldpop",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "repost-2026-11-22-bookstore--black-6s",
