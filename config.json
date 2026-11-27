@@ -183,7 +183,7 @@
         "channel_id": "UClalMVlMsW6q5FfVBEHSXjA",
         "language": "de",
         "token_env": "YT_REFRESH_TOKEN_DE",
-        "look": "tag",
+        "look": "smooth",
         "daily_cap": 2,
         "min_gap_hours": 6
       },
@@ -193,7 +193,7 @@
         "channel_id": "UCKYDKd8VczKMonxurWIOFvQ",
         "language": "fr",
         "token_env": "YT_REFRESH_TOKEN_FR",
-        "look": "nuit",
+        "look": "coach",
         "daily_cap": 2,
         "min_gap_hours": 6
       },
