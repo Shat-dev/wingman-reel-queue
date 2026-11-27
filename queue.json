@@ -12431,5 +12431,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796103/reel-queue/yt/stick-four-stats-es--25d.mp4",
     "yt_look": "25d"
+  },
+  {
+    "id": "2026-11-28-stick-no-matches-ja-ja",
+    "account": "ja",
+    "card": "stick-no-matches-ja",
+    "slug": "stick-no-matches-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "悪いのは顔じゃない。アプリの仕組みだ。\n\n4つのうち、一番刺さったのはどれ?正直にどうぞ👇\n\n3年スワイプし続けてる友達に送ってあげて。\n\n@wingman.app.jp をフォローして、写真じゃ伝わらない魅力で出会う方法を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-11-29T17:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796110/reel-queue/stick-no-matches-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796110/reel-queue/stick-no-matches-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796114/reel-queue/yt/stick-no-matches-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-11-28-stick-four-stats-ja-ja",
+    "account": "ja",
+    "card": "stick-four-stats-ja",
+    "slug": "stick-four-stats-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "半分近くは一度も話しかけない。でも動いた男は、だいたい報われる。\n\n一番意外だった数字はどれ?👇\n\nいつも「また今度」って言う友達に送ってあげて。\n\n@wingman.app.jp をフォローして、本当に話しかけられる男になろう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-11-29T18:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796119/reel-queue/stick-four-stats-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796119/reel-queue/stick-four-stats-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796125/reel-queue/yt/stick-four-stats-ja--boldpop.mp4",
+    "yt_look": "boldpop"
   }
 ]
