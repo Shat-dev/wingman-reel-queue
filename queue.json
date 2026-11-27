@@ -3925,12 +3925,17 @@
     "published_at": "2026-11-20T19:02:58+00:00",
     "fb_video_id": "1142698148496163",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "mMoUSFOhy-c",
-    "yt_url": "https://www.youtube.com/shorts/mMoUSFOhy-c",
-    "yt_published_at": "2026-11-24T23:02:36+00:00",
-    "yt_deleted_at": "2026-11-25T13:00:00Z",
-    "yt_deleted_reason": "repeat of an animation already on YouTube, 0-15 views (deleted by hand in Studio)"
+    "yt_retired": {
+      "status": "published",
+      "video_id": "mMoUSFOhy-c",
+      "url": "https://www.youtube.com/shorts/mMoUSFOhy-c",
+      "published_at": "2026-11-24T23:02:36+00:00",
+      "deleted_at": "2026-11-25T13:00:00Z",
+      "deleted_reason": "repeat of an animation already on YouTube, 0-15 views (deleted by hand in Studio)",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    },
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779479/reel-queue/yt/skit-with-friends-color-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-18-skit-airport-fr-fr",
@@ -4299,15 +4304,8 @@
     "published_at": "2026-11-23T07:03:10+00:00",
     "fb_video_id": "2553801138474065",
     "yt_backfill": true,
-    "yt_retired": {
-      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705935/reel-queue/yt/skit-staring-fr--hose.mp4",
-      "look": "hose",
-      "status": "published",
-      "video_id": "wxy2TWgUZD4",
-      "url": "https://www.youtube.com/shorts/wxy2TWgUZD4",
-      "published_at": "2026-11-26T23:33:27+00:00",
-      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
-    }
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779483/reel-queue/yt/skit-staring-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-20-skit-ask-out-fr-fr",
