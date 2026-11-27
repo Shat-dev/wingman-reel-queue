@@ -4531,7 +4531,10 @@
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712844/reel-queue/yt/skit-photos-de--faced.mp4",
     "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "W-Ijdcec1Kk",
+    "yt_url": "https://www.youtube.com/shorts/W-Ijdcec1Kk",
+    "yt_published_at": "2026-11-27T03:02:33+00:00"
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-de-de",
