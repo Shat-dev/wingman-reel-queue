@@ -2719,13 +2719,20 @@
     "ig_media_id": "17959224735277502",
     "published_at": "2026-11-20T06:33:16+00:00",
     "fb_video_id": "1627124332549207",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705917/reel-queue/yt/skit-train-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "-HsIhB1FxVg",
-    "yt_url": "https://www.youtube.com/shorts/-HsIhB1FxVg",
-    "yt_published_at": "2026-11-26T20:32:39+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705917/reel-queue/yt/skit-train-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "-HsIhB1FxVg",
+        "url": "https://www.youtube.com/shorts/-HsIhB1FxVg",
+        "published_at": "2026-11-26T20:32:39+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781337/reel-queue/yt/skit-train-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-19-skit-house-party",
@@ -2829,13 +2836,20 @@
     "ig_media_id": "17975975232075126",
     "published_at": "2026-11-20T11:33:02+00:00",
     "fb_video_id": "2623096208197875",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712839/reel-queue/yt/skit-house-party-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "T9mPygf0Z_k",
-    "yt_url": "https://www.youtube.com/shorts/T9mPygf0Z_k",
-    "yt_published_at": "2026-11-26T21:02:39+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712839/reel-queue/yt/skit-house-party-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "T9mPygf0Z_k",
+        "url": "https://www.youtube.com/shorts/T9mPygf0Z_k",
+        "published_at": "2026-11-26T21:02:39+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781342/reel-queue/yt/skit-house-party-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-19-skit-approach-v5-de-de",
@@ -3770,13 +3784,20 @@
     "ig_media_id": "17943747975394261",
     "published_at": "2026-11-21T17:33:00+00:00",
     "fb_video_id": "2679600975832242",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795745329/reel-queue/yt/skit-library-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "hwPIpUa2YAY",
-    "yt_url": "https://www.youtube.com/shorts/hwPIpUa2YAY",
-    "yt_published_at": "2026-11-27T02:32:37+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795745329/reel-queue/yt/skit-library-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "hwPIpUa2YAY",
+        "url": "https://www.youtube.com/shorts/hwPIpUa2YAY",
+        "published_at": "2026-11-27T02:32:37+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781344/reel-queue/yt/skit-library-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-20-skit-with-friends-color-v4-de-de",
@@ -4299,13 +4320,20 @@
     "ig_media_id": "18113899040223991",
     "published_at": "2026-11-24T10:03:05+00:00",
     "fb_video_id": "1674590974069116",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705921/reel-queue/yt/skit-staring-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "c02ON-MFXjU",
-    "yt_url": "https://www.youtube.com/shorts/c02ON-MFXjU",
-    "yt_published_at": "2026-11-27T01:32:26+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705921/reel-queue/yt/skit-staring-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "c02ON-MFXjU",
+        "url": "https://www.youtube.com/shorts/c02ON-MFXjU",
+        "published_at": "2026-11-27T01:32:26+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781347/reel-queue/yt/skit-staring-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-20-skit-ask-out-de-de",
@@ -4324,13 +4352,20 @@
     "ig_media_id": "18581218486076585",
     "published_at": "2026-11-24T11:02:58+00:00",
     "fb_video_id": "2603429226840108",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712835/reel-queue/yt/skit-ask-out-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "SgYwPkQ30hk",
-    "yt_url": "https://www.youtube.com/shorts/SgYwPkQ30hk",
-    "yt_published_at": "2026-11-27T02:02:38+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712835/reel-queue/yt/skit-ask-out-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "SgYwPkQ30hk",
+        "url": "https://www.youtube.com/shorts/SgYwPkQ30hk",
+        "published_at": "2026-11-27T02:02:38+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781350/reel-queue/yt/skit-ask-out-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-20-skit-staring-fr-fr",
@@ -4576,13 +4611,20 @@
     "ig_media_id": "18100753406447270",
     "published_at": "2026-11-24T13:03:09+00:00",
     "fb_video_id": "1108646662207369",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712844/reel-queue/yt/skit-photos-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "W-Ijdcec1Kk",
-    "yt_url": "https://www.youtube.com/shorts/W-Ijdcec1Kk",
-    "yt_published_at": "2026-11-27T03:02:33+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712844/reel-queue/yt/skit-photos-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "W-Ijdcec1Kk",
+        "url": "https://www.youtube.com/shorts/W-Ijdcec1Kk",
+        "published_at": "2026-11-27T03:02:33+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781353/reel-queue/yt/skit-photos-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-de-de",
