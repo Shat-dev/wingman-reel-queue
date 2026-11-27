@@ -4263,7 +4263,8 @@
     "fb_video_id": "2603429226840108",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712835/reel-queue/yt/skit-ask-out-de--faced.mp4",
     "yt_look": "faced",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-staring-fr-fr",
