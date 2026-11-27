@@ -188,7 +188,7 @@
         "min_gap_hours": 6
       },
       "fr": {
-        "enabled": false,
+        "enabled": true,
         "label": "@wingman.enfrancais",
         "channel_id": "UCKYDKd8VczKMonxurWIOFvQ",
         "language": "fr",

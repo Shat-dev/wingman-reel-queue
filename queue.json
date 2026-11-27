@@ -2122,7 +2122,10 @@
     "ig_permalink": "https://www.instagram.com/reel/Df1Pc8fj1aV/",
     "ig_media_id": "18121427290784730",
     "published_at": "2026-11-17T06:03:16+00:00",
-    "fb_video_id": "1103657622628717"
+    "fb_video_id": "1103657622628717",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779241/reel-queue/yt/skit-fridge-fr--nuit.mp4",
+    "yt_look": "nuit",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-16-skit-fridge-es-es",
@@ -2191,13 +2194,18 @@
     "ig_media_id": "17972800485189460",
     "published_at": "2026-11-17T11:03:56+00:00",
     "fb_video_id": "1512505864265413",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709005/reel-queue/yt/skit-bar-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "ZWSZ1fGN2RY",
-    "yt_url": "https://www.youtube.com/shorts/ZWSZ1fGN2RY",
-    "yt_published_at": "2026-11-26T16:33:13+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709005/reel-queue/yt/skit-bar-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "ZWSZ1fGN2RY",
+      "url": "https://www.youtube.com/shorts/ZWSZ1fGN2RY",
+      "published_at": "2026-11-26T16:33:13+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    },
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779245/reel-queue/yt/skit-bar-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-16-skit-bar-es-es",
@@ -2239,13 +2247,16 @@
     "ig_media_id": "18387550060237844",
     "published_at": "2026-11-18T11:03:02+00:00",
     "fb_video_id": "2206173550281313",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705939/reel-queue/yt/skit-rejection-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "C-KK-HSy06k",
-    "yt_url": "https://www.youtube.com/shorts/C-KK-HSy06k",
-    "yt_published_at": "2026-11-26T18:32:38+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705939/reel-queue/yt/skit-rejection-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "C-KK-HSy06k",
+      "url": "https://www.youtube.com/shorts/C-KK-HSy06k",
+      "published_at": "2026-11-26T18:32:38+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    }
   },
   {
     "id": "2026-11-17-skit-approach-fr-fr",
@@ -2264,13 +2275,18 @@
     "ig_media_id": "18109890743204762",
     "published_at": "2026-11-18T19:02:56+00:00",
     "fb_video_id": "1108028175394915",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705948/reel-queue/yt/skit-approach-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "goYL_dpAyV8",
-    "yt_url": "https://www.youtube.com/shorts/goYL_dpAyV8",
-    "yt_published_at": "2026-11-26T19:32:34+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705948/reel-queue/yt/skit-approach-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "goYL_dpAyV8",
+      "url": "https://www.youtube.com/shorts/goYL_dpAyV8",
+      "published_at": "2026-11-26T19:32:34+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    },
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779248/reel-queue/yt/skit-approach-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-16-skit-rejection-es-es",
@@ -3940,13 +3956,16 @@
     "ig_media_id": "18084387485363107",
     "published_at": "2026-11-21T07:32:59+00:00",
     "fb_video_id": "2900514473653327",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709016/reel-queue/yt/skit-airport-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "ltxv-n-gHzg",
-    "yt_url": "https://www.youtube.com/shorts/ltxv-n-gHzg",
-    "yt_published_at": "2026-11-26T21:33:38+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709016/reel-queue/yt/skit-airport-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "ltxv-n-gHzg",
+      "url": "https://www.youtube.com/shorts/ltxv-n-gHzg",
+      "published_at": "2026-11-26T21:33:38+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    }
   },
   {
     "id": "2026-11-18-skit-rejection-v3-fr-fr",
@@ -4294,12 +4313,15 @@
     "published_at": "2026-11-23T07:03:10+00:00",
     "fb_video_id": "2553801138474065",
     "yt_backfill": true,
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705935/reel-queue/yt/skit-staring-fr--hose.mp4",
-    "yt_look": "hose",
-    "yt_status": "published",
-    "yt_video_id": "wxy2TWgUZD4",
-    "yt_url": "https://www.youtube.com/shorts/wxy2TWgUZD4",
-    "yt_published_at": "2026-11-26T23:33:27+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705935/reel-queue/yt/skit-staring-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "wxy2TWgUZD4",
+      "url": "https://www.youtube.com/shorts/wxy2TWgUZD4",
+      "published_at": "2026-11-26T23:33:27+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    }
   },
   {
     "id": "2026-11-20-skit-ask-out-fr-fr",
@@ -4318,13 +4340,16 @@
     "ig_media_id": "18347030014260249",
     "published_at": "2026-11-23T09:02:58+00:00",
     "fb_video_id": "1859237351932553",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705943/reel-queue/yt/skit-ask-out-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "un6m73Jj8xE",
-    "yt_url": "https://www.youtube.com/shorts/un6m73Jj8xE",
-    "yt_published_at": "2026-11-27T00:03:28+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705943/reel-queue/yt/skit-ask-out-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "un6m73Jj8xE",
+      "url": "https://www.youtube.com/shorts/un6m73Jj8xE",
+      "published_at": "2026-11-27T00:03:28+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    }
   },
   {
     "id": "2026-11-20-skit-staring-es-es",
@@ -4625,13 +4650,16 @@
     "ig_media_id": "18102369938451974",
     "published_at": "2026-11-23T10:04:29+00:00",
     "fb_video_id": "1846345943038897",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709013/reel-queue/yt/skit-photos-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "wIU0rpW9i3U",
-    "yt_url": "https://www.youtube.com/shorts/wIU0rpW9i3U",
-    "yt_published_at": "2026-11-27T00:32:33+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709013/reel-queue/yt/skit-photos-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "wIU0rpW9i3U",
+      "url": "https://www.youtube.com/shorts/wIU0rpW9i3U",
+      "published_at": "2026-11-27T00:32:33+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    }
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-fr-fr",
@@ -9226,13 +9254,18 @@
     "ig_media_id": "18455542207131225",
     "published_at": "2026-11-25T16:33:16+00:00",
     "fb_video_id": "1802155627562421",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705953/reel-queue/yt/skit-shirts-fr--hose.mp4",
-    "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "KYqDAlDHt2g",
-    "yt_url": "https://www.youtube.com/shorts/KYqDAlDHt2g",
-    "yt_published_at": "2026-11-27T03:32:37+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705953/reel-queue/yt/skit-shirts-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "KYqDAlDHt2g",
+      "url": "https://www.youtube.com/shorts/KYqDAlDHt2g",
+      "published_at": "2026-11-27T03:32:37+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    },
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779252/reel-queue/yt/skit-shirts-fr--nuit.mp4",
+    "yt_look": "nuit"
   },
   {
     "id": "2026-11-22-skit-with-friends-color-v6-fr-fr",
@@ -11993,16 +12026,19 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705446/reel-queue/sync-almost-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705446/reel-queue/sync-almost-fr.mp4",
     "ig_audio_id": null,
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705450/reel-queue/yt/sync-almost-fr--hose.mp4",
-    "yt_look": "hose",
     "ig_permalink": "https://www.instagram.com/reel/DgNfPhVKntA/",
     "ig_media_id": "18087843149713673",
     "published_at": "2026-11-26T16:03:00+00:00",
     "fb_video_id": "1884623312986064",
-    "yt_status": "published",
-    "yt_video_id": "evptbYIS_Ls",
-    "yt_url": "https://www.youtube.com/shorts/evptbYIS_Ls",
-    "yt_published_at": "2026-11-27T04:32:22+00:00"
+    "yt_retired": {
+      "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705450/reel-queue/yt/sync-almost-fr--hose.mp4",
+      "look": "hose",
+      "status": "published",
+      "video_id": "evptbYIS_Ls",
+      "url": "https://www.youtube.com/shorts/evptbYIS_Ls",
+      "published_at": "2026-11-27T04:32:22+00:00",
+      "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg"
+    }
   },
   {
     "id": "2026-11-26-sync-almost-es-es",
