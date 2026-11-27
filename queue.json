@@ -12399,5 +12399,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796082/reel-queue/yt/stick-four-stats-fr--nuit.mp4",
     "yt_look": "nuit"
+  },
+  {
+    "id": "2026-11-27-stick-no-matches-es-es",
+    "account": "es",
+    "card": "stick-no-matches-es",
+    "slug": "stick-no-matches-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "No es tu cara. Es el formato.\n\n¿Cuál de las 4 te pegó más? Sé honesto 👇\n\nMándale esto al amigo que lleva tres años dando swipe.\n\nSigue a @wingman.app.es para aprender a conocer mujeres donde ninguna foto compite contigo.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-11-30T09:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796089/reel-queue/stick-no-matches-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796089/reel-queue/stick-no-matches-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796093/reel-queue/yt/stick-no-matches-es--25d.mp4",
+    "yt_look": "25d"
+  },
+  {
+    "id": "2026-11-27-stick-four-stats-es-es",
+    "account": "es",
+    "card": "stick-four-stats-es",
+    "slug": "stick-four-stats-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Casi la mitad nunca se anima. Los que sí, casi siempre ganan.\n\n¿Qué número te sorprendió más? 👇\n\nMándale esto al amigo que siempre dice \"la próxima\".\n\nSigue a @wingman.app.es para ser el que sí se acerca.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-11-30T18:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796097/reel-queue/stick-four-stats-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796097/reel-queue/stick-four-stats-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795796103/reel-queue/yt/stick-four-stats-es--25d.mp4",
+    "yt_look": "25d"
   }
 ]
