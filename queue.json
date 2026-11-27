@@ -1732,13 +1732,20 @@
     "ig_media_id": "17966606808197353",
     "published_at": "2026-11-16T06:33:37+00:00",
     "fb_video_id": "1491842846210195",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705913/reel-queue/yt/skit-eggs-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "yxGKmUDq3Xo",
-    "yt_url": "https://www.youtube.com/shorts/yxGKmUDq3Xo",
-    "yt_published_at": "2026-11-26T16:03:12+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705913/reel-queue/yt/skit-eggs-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "yxGKmUDq3Xo",
+        "url": "https://www.youtube.com/shorts/yxGKmUDq3Xo",
+        "published_at": "2026-11-26T16:03:12+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781279/reel-queue/yt/skit-eggs-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-16-skit-rejection-v1-de-de",
@@ -1952,13 +1959,20 @@
     "ig_media_id": "18197643352402501",
     "published_at": "2026-11-17T11:32:57+00:00",
     "fb_video_id": "1481831187255398",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712841/reel-queue/yt/skit-bar-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "Cppb79alQBg",
-    "yt_url": "https://www.youtube.com/shorts/Cppb79alQBg",
-    "yt_published_at": "2026-11-26T17:32:35+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712841/reel-queue/yt/skit-bar-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "Cppb79alQBg",
+        "url": "https://www.youtube.com/shorts/Cppb79alQBg",
+        "published_at": "2026-11-26T17:32:35+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781283/reel-queue/yt/skit-bar-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-17-skit-gym-color-v1-de-de",
@@ -2173,13 +2187,20 @@
     "ig_media_id": "18113332163226273",
     "published_at": "2026-11-17T19:32:58+00:00",
     "fb_video_id": "1676820150805319",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705924/reel-queue/yt/skit-fridge-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "FlbyEMujnxQ",
-    "yt_url": "https://www.youtube.com/shorts/FlbyEMujnxQ",
-    "yt_published_at": "2026-11-26T18:03:16+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705924/reel-queue/yt/skit-fridge-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "FlbyEMujnxQ",
+        "url": "https://www.youtube.com/shorts/FlbyEMujnxQ",
+        "published_at": "2026-11-26T18:03:16+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781286/reel-queue/yt/skit-fridge-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-17-skit-bar-fr-fr",
@@ -2448,13 +2469,20 @@
     "ig_media_id": "17979157041140580",
     "published_at": "2026-11-18T18:32:55+00:00",
     "fb_video_id": "1180345224340287",
-    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712846/reel-queue/yt/skit-airport-de--faced.mp4",
-    "yt_look": "faced",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "yRnqsSnXoOU",
-    "yt_url": "https://www.youtube.com/shorts/yRnqsSnXoOU",
-    "yt_published_at": "2026-11-26T19:03:13+00:00"
+    "yt_retired": [
+      {
+        "video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712846/reel-queue/yt/skit-airport-de--faced.mp4",
+        "look": "faced",
+        "status": "published",
+        "video_id": "yRnqsSnXoOU",
+        "url": "https://www.youtube.com/shorts/yRnqsSnXoOU",
+        "published_at": "2026-11-26T19:03:13+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781289/reel-queue/yt/skit-airport-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-18-skit-eggs-v1-de-de",
@@ -2632,10 +2660,17 @@
     "published_at": "2026-11-19T18:33:13+00:00",
     "fb_video_id": "1137794178986649",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "KGu3VdaZ7kA",
-    "yt_url": "https://www.youtube.com/shorts/KGu3VdaZ7kA",
-    "yt_published_at": "2026-11-24T21:32:50+00:00"
+    "yt_retired": [
+      {
+        "status": "published",
+        "video_id": "KGu3VdaZ7kA",
+        "url": "https://www.youtube.com/shorts/KGu3VdaZ7kA",
+        "published_at": "2026-11-24T21:32:50+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781291/reel-queue/yt/skit-dog2-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-18-skit-basket-de-de",
@@ -2655,10 +2690,17 @@
     "published_at": "2026-11-19T21:03:01+00:00",
     "fb_video_id": "2357943718302309",
     "yt_backfill": true,
-    "yt_status": "published",
-    "yt_video_id": "ImGqFDbXt2E",
-    "yt_url": "https://www.youtube.com/shorts/ImGqFDbXt2E",
-    "yt_published_at": "2026-11-24T22:02:25+00:00"
+    "yt_retired": [
+      {
+        "status": "published",
+        "video_id": "ImGqFDbXt2E",
+        "url": "https://www.youtube.com/shorts/ImGqFDbXt2E",
+        "published_at": "2026-11-24T22:02:25+00:00",
+        "channel_id": "UClalMVlMsW6q5FfVBEHSXjA"
+      }
+    ],
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795781294/reel-queue/yt/skit-basket-de--tag.mp4",
+    "yt_look": "tag"
   },
   {
     "id": "2026-11-18-skit-train-de-de",

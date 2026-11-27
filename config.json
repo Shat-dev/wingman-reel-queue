@@ -183,7 +183,7 @@
         "channel_id": "UClalMVlMsW6q5FfVBEHSXjA",
         "language": "de",
         "token_env": "YT_REFRESH_TOKEN_DE",
-        "look": "faced",
+        "look": "tag",
         "daily_cap": 2,
         "min_gap_hours": 6
       },
