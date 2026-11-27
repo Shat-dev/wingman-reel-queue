@@ -3714,7 +3714,10 @@
     "ig_permalink": "https://www.instagram.com/reel/DgAxkHGieRr/",
     "ig_media_id": "17943747975394261",
     "published_at": "2026-11-21T17:33:00+00:00",
-    "fb_video_id": "2679600975832242"
+    "fb_video_id": "2679600975832242",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795745329/reel-queue/yt/skit-library-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-20-skit-with-friends-color-v4-de-de",
@@ -4520,7 +4523,10 @@
     "ig_permalink": "https://www.instagram.com/reel/DgIBEUhiD1N/",
     "ig_media_id": "18100753406447270",
     "published_at": "2026-11-24T13:03:09+00:00",
-    "fb_video_id": "1108646662207369"
+    "fb_video_id": "1108646662207369",
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795712844/reel-queue/yt/skit-photos-de--faced.mp4",
+    "yt_look": "faced",
+    "yt_backfill": true
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-de-de",
