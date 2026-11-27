@@ -4691,7 +4691,10 @@
     "yt_backfill": true,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795705956/reel-queue/yt/skit-photos-es--25d.mp4",
     "yt_look": "25d",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "pBZJrJS2zpI",
+    "yt_url": "https://www.youtube.com/shorts/pBZJrJS2zpI",
+    "yt_published_at": "2026-11-27T01:02:45+00:00"
   },
   {
     "id": "2026-11-20-skit-with-friends-color-v5-es-es",
