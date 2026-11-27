@@ -3717,7 +3717,8 @@
     "fb_video_id": "2679600975832242",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795745329/reel-queue/yt/skit-library-de--faced.mp4",
     "yt_look": "faced",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-20-skit-with-friends-color-v4-de-de",
