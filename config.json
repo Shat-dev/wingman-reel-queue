@@ -189,11 +189,13 @@
       },
       "fr": {
         "enabled": false,
-        "label": "@wingman.francais",
-        "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg",
+        "label": "@wingman.enfrancais",
+        "channel_id": "UCKYDKd8VczKMonxurWIOFvQ",
         "language": "fr",
         "token_env": "YT_REFRESH_TOKEN_FR",
-        "look": "hose"
+        "look": "nuit",
+        "daily_cap": 2,
+        "min_gap_hours": 6
       },
       "es": {
         "enabled": true,
