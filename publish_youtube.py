@@ -180,14 +180,31 @@ def candidates(items: list[dict], ignore_switches: bool = False, need_token: boo
     return sorted(out, key=lambda i: parse_time(i["published_at"]))
 
 
+def upload_times(items: list[dict], key: str) -> list[datetime]:
+    """When this account's channel got an upload: the ones on record, and the ones set aside under
+    "yt_retired" when a skit was re-queued in a new look, as long as they went to the same channel
+    (a retired upload on a channel the account has since left does not count)."""
+    channel = (YT.get("accounts", {}).get(key) or {}).get("channel_id")
+    times = []
+    for i in items:
+        if account_key(i) != key:
+            continue
+        if i.get("yt_published_at"):
+            times.append(parse_time(i["yt_published_at"]))
+        old = i.get("yt_retired") or []
+        for r in old if isinstance(old, list) else [old]:
+            if r.get("published_at") and r.get("channel_id") == channel:
+                times.append(parse_time(r["published_at"]))
+    return times
+
+
 def uploads_last_day(items: list[dict], key: str, now: datetime) -> int:
     since = now - timedelta(hours=24)
-    return sum(1 for i in items if account_key(i) == key and i.get("yt_published_at")
-               and parse_time(i["yt_published_at"]) >= since)
+    return sum(1 for t in upload_times(items, key) if t >= since)
 
 
 def last_upload(items: list[dict], key: str) -> datetime | None:
-    times = [parse_time(i["yt_published_at"]) for i in items if account_key(i) == key and i.get("yt_published_at")]
+    times = upload_times(items, key)
     return max(times) if times else None
 
 

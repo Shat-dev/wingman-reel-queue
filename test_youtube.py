@@ -190,6 +190,18 @@ class Picking(unittest.TestCase):
             self.assertEqual(py.pick(items, now)["id"], "en1")      # two in the last day: capped
 
 
+    def test_a_retired_upload_counts_only_on_the_same_channel(self):
+        yt = {**self.YT, "daily_cap": 1}
+        now = datetime.now(timezone.utc)
+        recent = (now - timedelta(hours=2)).isoformat(timespec="seconds")
+        with mock.patch.object(py, "YT", yt):
+            same = published("en1", "en", 900, yt_retired={"published_at": recent, "channel_id": "UC_EN", "video_id": "old"})
+            items = [same, published("de1", "de", 10)]
+            self.assertEqual(py.pick(items, now)["id"], "de1")      # en1's old upload went to this channel 2 h ago: capped
+            same["yt_retired"] = [{"published_at": recent, "channel_id": "UC_GONE", "video_id": "old"}]
+            self.assertEqual(py.pick(items, now)["id"], "en1")      # it went to a channel the account has left: free
+
+
 class Upload(unittest.TestCase):
     """run_upload's bookkeeping, with the network faked."""
 
