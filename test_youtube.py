@@ -175,6 +175,21 @@ class Picking(unittest.TestCase):
         self.assertEqual(py.pick(items, now)["id"], "en3")
 
 
+    def test_an_account_can_set_its_own_cap_and_gap(self):
+        yt = {**self.YT, "daily_cap": 12, "accounts": {**self.YT["accounts"],
+              "de": {**self.YT["accounts"]["de"], "daily_cap": 2, "min_gap_hours": 6}}}
+        now = datetime.now(timezone.utc)
+        ago = lambda h: (now - timedelta(hours=h)).isoformat(timespec="seconds")
+        with mock.patch.object(py, "YT", yt):
+            items = [published("de1", "de", 900, yt_status="published", yt_published_at=ago(3)),
+                     published("de2", "de", 50), published("en1", "en", 10)]
+            self.assertEqual(py.pick(items, now)["id"], "en1")      # German uploaded 3 h ago: too soon
+            items[0]["yt_published_at"] = ago(7)
+            self.assertEqual(py.pick(items, now)["id"], "de2")      # 7 h ago: its turn
+            items.insert(1, published("de0", "de", 800, yt_status="published", yt_published_at=ago(20)))
+            self.assertEqual(py.pick(items, now)["id"], "en1")      # two in the last day: capped
+
+
 class Upload(unittest.TestCase):
     """run_upload's bookkeeping, with the network faked."""
 

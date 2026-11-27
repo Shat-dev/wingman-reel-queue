@@ -183,10 +183,12 @@
         "channel_id": "UClalMVlMsW6q5FfVBEHSXjA",
         "language": "de",
         "token_env": "YT_REFRESH_TOKEN_DE",
-        "look": "faced"
+        "look": "faced",
+        "daily_cap": 2,
+        "min_gap_hours": 6
       },
       "fr": {
-        "enabled": true,
+        "enabled": false,
         "label": "@wingman.francais",
         "channel_id": "UCSD9_YgEzxuh7bN6rJ0WAlg",
         "language": "fr",

@@ -16,7 +16,8 @@ Which items go to YouTube (config.json "youtube"):
   published at or after "start_after" (or carry "yt_backfill": true, set by hand for older
   videos picked to backfill), so switching this on does not dump the whole back
   catalogue onto a new channel at once. Move "start_after" back to backfill on purpose.
-- At most "daily_cap" uploads per channel in any 24 hours, and one upload per run.
+- At most "daily_cap" uploads per channel in any 24 hours, and one upload per run. An account can
+  set its own "daily_cap" and a "min_gap_hours" between its uploads.
 - One upload per animation across all five channels ("skip_repeats", on unless set to false).
   A recolour (-vN, -blue, -black, ...) or another language's dub of a skit that is already
   on any of the channels is skipped: on 2026-11-24/25 first uploads got 500-1,350 views
@@ -185,11 +186,27 @@ def uploads_last_day(items: list[dict], key: str, now: datetime) -> int:
                and parse_time(i["yt_published_at"]) >= since)
 
 
+def last_upload(items: list[dict], key: str) -> datetime | None:
+    times = [parse_time(i["yt_published_at"]) for i in items if account_key(i) == key and i.get("yt_published_at")]
+    return max(times) if times else None
+
+
 def pick(items: list[dict], now: datetime, need_token: bool = True) -> dict | None:
-    cap = int(YT.get("daily_cap", 6))
+    """The oldest waiting item whose channel still has room: under its daily cap and, where the
+    account sets "min_gap_hours", that long after the channel's last upload. An account's own
+    "daily_cap" overrides the shared one (Arthur, 2026-11-27: German to two a day, spaced, after
+    bursts of 9 to 12 a day left most uploads with no views)."""
     for item in candidates(items, need_token=need_token):
-        if uploads_last_day(items, account_key(item), now) < cap:
-            return item
+        key = account_key(item)
+        acct = YT.get("accounts", {}).get(key) or {}
+        cap = int(acct.get("daily_cap", YT.get("daily_cap", 6)))
+        gap = float(acct.get("min_gap_hours", YT.get("min_gap_hours", 0)) or 0)
+        if uploads_last_day(items, key, now) >= cap:
+            continue
+        last = last_upload(items, key)
+        if gap and last and now - last < timedelta(hours=gap):
+            continue
+        return item
     return None
 
 
