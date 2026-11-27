@@ -2125,7 +2125,8 @@
     "fb_video_id": "1103657622628717",
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795779241/reel-queue/yt/skit-fridge-fr--nuit.mp4",
     "yt_look": "nuit",
-    "yt_backfill": true
+    "yt_backfill": true,
+    "yt_status": "uploading"
   },
   {
     "id": "2026-11-16-skit-fridge-es-es",
