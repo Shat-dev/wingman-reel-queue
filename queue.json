@@ -4609,7 +4609,10 @@
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795709013/reel-queue/yt/skit-photos-fr--hose.mp4",
     "yt_look": "hose",
     "yt_backfill": true,
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "wIU0rpW9i3U",
+    "yt_url": "https://www.youtube.com/shorts/wIU0rpW9i3U",
+    "yt_published_at": "2026-11-27T00:32:33+00:00"
   },
   {
     "id": "2026-11-21-skit-with-friends-color-v5-fr-fr",
