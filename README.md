@@ -160,6 +160,8 @@ Settings, `config.json` `youtube`:
   (26 = Howto & Style).
 - `accounts.<key>`: `enabled`, `channel_id` (the upload refuses a token for a different
   channel), `language`, `token_env` (the secret holding that channel's refresh token).
+  Optional: `look` (the channel's own animation style), `daily_cap` (overrides the shared one) and
+  `min_gap_hours` (wait that long after the channel's last upload). German and French: 2 a day, 6 h apart.
 
 Backfill: an older item with `"yt_backfill": true` goes up even though it was published before
 `start_after` (still skits only, still the daily cap, oldest first, so it goes ahead of new ones).
