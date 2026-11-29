@@ -10653,7 +10653,10 @@
     "ig_media_id": "18133225771872560",
     "published_at": "2026-11-29T12:33:14+00:00",
     "fb_video_id": "29485317841098973",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "PnQZhCfjleY",
+    "yt_url": "https://www.youtube.com/shorts/PnQZhCfjleY",
+    "yt_published_at": "2026-11-29T12:33:28+00:00"
   },
   {
     "id": "2026-11-23-sync-split",
