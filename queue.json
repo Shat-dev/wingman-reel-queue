@@ -15262,5 +15262,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133808/reel-queue/skit-staring-v3-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133808/reel-queue/skit-staring-v3-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-rejection-v14-fr-fr",
+    "account": "fr",
+    "card": "skit-rejection-v14-fr",
+    "slug": "skit-rejection-v14-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Il a bien pris le non. C'est ça qu'elle retient.\n\nSuis @wingman.app.fr pour apprendre à entendre un non sans rendre ça bizarre.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-03T17:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133815/reel-queue/skit-rejection-v14-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133815/reel-queue/skit-rejection-v14-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-fridge-v4-fr-fr",
+    "account": "fr",
+    "card": "skit-fridge-v4-fr",
+    "slug": "skit-fridge-v4-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Parle d'abord au frigo.\n\nSuis @wingman.app.fr pour apprendre à transformer un petit moment en vraie conversation.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-03T19:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133818/reel-queue/skit-fridge-v4-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133818/reel-queue/skit-fridge-v4-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-bar-v4-fr-fr",
+    "account": "fr",
+    "card": "skit-bar-v4-fr",
+    "slug": "skit-bar-v4-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Trois questions sur sa bière, c'est un interrogatoire. Une blague, c'est une conversation.\n\nSuis @wingman.app.fr pour apprendre à l'aborder dans un bar et la laisser avec le sourire.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-03T20:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133823/reel-queue/skit-bar-v4-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133823/reel-queue/skit-bar-v4-fr.mp4",
+    "ig_audio_id": null
   }
 ]
