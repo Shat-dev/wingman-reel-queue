@@ -15033,5 +15033,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133691/reel-queue/yt/skit-train-fr--coach.mp4",
     "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-01-skit-rejection-friend-es-es",
+    "account": "es",
+    "card": "skit-rejection-friend-es",
+    "slug": "skit-rejection-friend-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Dijo que no y su amiga escuchó todo. Acepta el no, sé amable y vete primero.\n\n¿En qué nivel has estado frente a sus amigas? Sé honesto 👇\n\nMándaselo al amigo que le pregunta a la siguiente en cuanto le dicen que no.\n\nSigue a @wingman.app.es para aprender a aceptar un no sin que se ponga incómodo.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-03T18:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133698/reel-queue/skit-rejection-friend-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133698/reel-queue/skit-rejection-friend-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133703/reel-queue/yt/skit-rejection-friend-es--25d.mp4",
+    "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-01-skit-ask-out-busy-es-es",
+    "account": "es",
+    "card": "skit-ask-out-busy-es",
+    "slug": "skit-ask-out-busy-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "\"Estoy ocupada esta semana\" no siempre es un no. Habla primero y deja que ella elija el día.\n\n¿En qué nivel estás cuando te dice que está ocupada? Sé honesto 👇\n\nMándaselo al amigo que está libre hasta que se muera.\n\nSigue a @wingman.app.es para aprender a invitarla a salir sin que se ponga raro.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-03T12:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133706/reel-queue/skit-ask-out-busy-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133706/reel-queue/skit-ask-out-busy-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133710/reel-queue/yt/skit-ask-out-busy-es--25d.mp4",
+    "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-01-skit-train-es-es",
+    "account": "es",
+    "card": "skit-train-es",
+    "slug": "skit-train-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "El tren va tarde. Ahí tienes cómo empezar. Di lo que ves, hazla reír y vete primero.\n\n¿En qué nivel estás en el andén? Sé honesto 👇\n\nMándaselo al amigo que se sabe su horario de memoria.\n\nSigue a @wingman.app.es para aprender a hablarle a una chica donde sea, hasta esperando el tren.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-04T18:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133714/reel-queue/skit-train-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133714/reel-queue/skit-train-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133719/reel-queue/yt/skit-train-es--25d.mp4",
+    "yt_look": "25d"
   }
 ]
