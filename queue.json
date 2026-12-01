@@ -15304,5 +15304,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133823/reel-queue/skit-bar-v4-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133823/reel-queue/skit-bar-v4-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-with-friends-color-v18-es-es",
+    "account": "es",
+    "card": "skit-with-friends-color-v18-es",
+    "slug": "skit-with-friends-color-v18-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Casi nunca está sola. Los que esperan a que lo esté siguen esperando.\n\nSigue a @wingman.app.es para aprender a acercarte a un grupo sin que sus amigas te bloqueen.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-02T15:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133831/reel-queue/skit-with-friends-color-v18-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133831/reel-queue/skit-with-friends-color-v18-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-ask-out-v7-es-es",
+    "account": "es",
+    "card": "skit-ask-out-v7-es",
+    "slug": "skit-ask-out-v7-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "\"Deberíamos vernos un día\" no es invitarla a salir. Un día y un plan, sí.\n\n¿En qué nivel estás cuando la quieres invitar? Sé honesto 👇\n\nMándale esto al amigo que lleva un año diciendo \"deberíamos vernos\".\n\nSigue a @wingman.app.es para aprender a invitarla sin decirte que no tú solo.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-04T15:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133835/reel-queue/skit-ask-out-v7-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133835/reel-queue/skit-ask-out-v7-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-sync-group-fridge-v2-es-es",
+    "account": "es",
+    "card": "sync-group-fridge-v2-es",
+    "slug": "sync-group-fridge-v2-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sus amigas deciden primero. Ella está viendo cómo las tratas.\n\n¿En qué nivel estás cuando ella sale con sus amigas? Sé honesto 👇\n\nMándaselo al amigo que solo le habla a la más bonita.\n\nSigue a @wingman.app.es para aprender a acercarte a un grupo sin congelarte.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-01T12:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133837/reel-queue/sync-group-fridge-v2-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133837/reel-queue/sync-group-fridge-v2-es.mp4",
+    "ig_audio_id": null
   }
 ]
