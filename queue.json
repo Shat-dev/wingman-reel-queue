@@ -14953,5 +14953,37 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133643/reel-queue/skit-train.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133643/reel-queue/skit-train.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-rejection-friend-de-de",
+    "account": "de",
+    "card": "skit-rejection-friend-de",
+    "slug": "skit-rejection-friend-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie hat Nein gesagt und ihre Freundin hat's gehört. Nimm das Nein an, bleib freundlich, geh zuerst.\n\nWelches Level warst du schon vor ihren Freundinnen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der direkt die Nächste fragt.\n\nFolge @wingman.app.de und lerne, wie du ein Nein nimmst, ohne dass es komisch wird.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-04T18:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133651/reel-queue/skit-rejection-friend-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133651/reel-queue/skit-rejection-friend-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133656/reel-queue/yt/skit-rejection-friend-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-01-skit-ask-out-busy-de-de",
+    "account": "de",
+    "card": "skit-ask-out-busy-de",
+    "slug": "skit-ask-out-busy-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "„Diese Woche hab ich keine Zeit\" heißt nicht immer Nein. Erst reden, dann lass sie den Tag wählen.\n\nWelches Level bist du, wenn sie keine Zeit hat? Sei ehrlich 👇\n\nSchick das dem Kumpel, der bis an sein Lebensende Zeit hat.\n\nFolge @wingman.app.de und lerne, wie du sie nach einem Date fragst, ohne dass es peinlich wird.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-03T14:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133659/reel-queue/skit-ask-out-busy-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133659/reel-queue/skit-ask-out-busy-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133663/reel-queue/yt/skit-ask-out-busy-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
