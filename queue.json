@@ -15220,5 +15220,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133796/reel-queue/skit-rejection-v13.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133796/reel-queue/skit-rejection-v13.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-sync-gym-black-v6-de-de",
+    "account": "de",
+    "card": "sync-gym-black-v6-de",
+    "slug": "sync-gym-black-v6-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Warte auf ihre Pause, frag sie um Hilfe und lass sie dann weitermachen.\n\nWelches Level hast du in deinem Gym schon gesehen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der Technik-Tipps gibt, nach denen keiner gefragt hat.\n\nFolge @wingman.app.de und lerne, im Gym jemanden anzusprechen, ohne dieser Typ zu sein.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-02T20:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133804/reel-queue/sync-gym-black-v6-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133804/reel-queue/sync-gym-black-v6-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-eggs-v6-de-de",
+    "account": "de",
+    "card": "skit-eggs-v6-de",
+    "slug": "skit-eggs-v6-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Frag sie nicht aus. Sag, was du siehst.\n\nFolge @wingman.app.de und lerne, aus einem kleinen Moment ein echtes Gespräch zu machen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-01T17:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133805/reel-queue/skit-eggs-v6-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133805/reel-queue/skit-eggs-v6-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-01-skit-staring-v3-de-de",
+    "account": "de",
+    "card": "skit-staring-v3-de",
+    "slug": "skit-staring-v3-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Erwischt zu werden ist nicht das Problem. So zu tun, als wärst du's nicht gewesen, schon.\n\nAuf welchem Level warst du, als sie dich das letzte Mal erwischt hat? Sei ehrlich 👇\n\nSchick das dem Freund, der starrt und dann die Wand studiert.\n\nFolge @wingman.app.de und lerne, aus dem Erwischtwerden ein Gespräch zu machen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-03T15:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133808/reel-queue/skit-staring-v3-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796133808/reel-queue/skit-staring-v3-de.mp4",
+    "ig_audio_id": null
   }
 ]
