@@ -15952,5 +15952,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208293/reel-queue/yt/skit-dog2-runs-es--25d.mp4",
     "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-02-skit-eye-contact-ja-ja",
+    "account": "ja",
+    "card": "skit-eye-contact-ja",
+    "slug": "skit-eye-contact-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "見てるのがバレるのは問題じゃない。見てないフリをするのが問題。\n\n最後にバレた時、あなたはどのレベルだった?正直にどうぞ👇\n\nジロジロ見たあと壁を眺めてごまかす友達に送ってあげて。\n\n@wingman.app.jp をフォローして、バレた瞬間を会話に変えるコツを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-03T19:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208299/reel-queue/skit-eye-contact-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208299/reel-queue/skit-eye-contact-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208305/reel-queue/yt/skit-eye-contact-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-02-skit-dog2-dogs-ja-ja",
+    "account": "ja",
+    "card": "skit-dog2-dogs-ja",
+    "slug": "skit-dog2-dogs-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "犬がきっかけ。見たことを言って、笑わせて、先に去ろう。\n\n犬の散歩中の子の前で、あなたはどのレベル？正直に👇\n\n女の子より犬に話しかける友達に送ろう。\n\n@wingman.app.jp をフォローして、犬の散歩中の女の子に話しかけるコツを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-04T17:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208308/reel-queue/skit-dog2-dogs-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208308/reel-queue/skit-dog2-dogs-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208314/reel-queue/yt/skit-dog2-dogs-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-02-skit-dog2-runs-ja-ja",
+    "account": "ja",
+    "card": "skit-dog2-runs-ja",
+    "slug": "skit-dog2-runs-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "犬がきっかけ。見たことを言って、笑わせて、先に去ろう。\n\n犬の散歩中の子の前で、あなたはどのレベル？正直に👇\n\n女の子より犬に話しかける友達に送ろう。\n\n@wingman.app.jp をフォローして、犬の散歩中の女の子に話しかけるコツを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-04T19:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208316/reel-queue/skit-dog2-runs-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208316/reel-queue/skit-dog2-runs-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796208322/reel-queue/yt/skit-dog2-runs-ja--boldpop.mp4",
+    "yt_look": "boldpop"
   }
 ]
