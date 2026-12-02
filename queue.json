@@ -14903,7 +14903,10 @@
     "ig_media_id": "17959333530273026",
     "published_at": "2026-12-02T03:03:14+00:00",
     "fb_video_id": "2608120166348656",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "sJ65HJwLvPE",
+    "yt_url": "https://www.youtube.com/shorts/sJ65HJwLvPE",
+    "yt_published_at": "2026-12-02T03:03:27+00:00"
   },
   {
     "id": "2026-12-01-sync-bodycount-ja-ja",
