@@ -14928,7 +14928,10 @@
     "ig_media_id": "18117913835583326",
     "published_at": "2026-12-02T15:33:15+00:00",
     "fb_video_id": "1477873734471363",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "MaQ5xYjbOpc",
+    "yt_url": "https://www.youtube.com/shorts/MaQ5xYjbOpc",
+    "yt_published_at": "2026-12-02T15:33:31+00:00"
   },
   {
     "id": "2026-12-01-sync-cold-es-es",
