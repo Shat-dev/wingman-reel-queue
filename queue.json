@@ -14776,7 +14776,10 @@
     "ig_media_id": "18156254854548162",
     "published_at": "2026-12-02T01:03:16+00:00",
     "fb_video_id": "1599713121920567",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "ncSGFAlQB3Y",
+    "yt_url": "https://www.youtube.com/shorts/ncSGFAlQB3Y",
+    "yt_published_at": "2026-12-02T01:03:28+00:00"
   },
   {
     "id": "2026-12-01-sync-goodbye-es-es",
