@@ -13206,7 +13206,10 @@
     "ig_media_id": "18141716821631409",
     "published_at": "2026-12-04T21:33:15+00:00",
     "fb_video_id": "1902831660742852",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "bYXhW1XSZRM",
+    "yt_url": "https://www.youtube.com/shorts/bYXhW1XSZRM",
+    "yt_published_at": "2026-12-04T21:34:17+00:00"
   },
   {
     "id": "2026-11-27-sync-busy",
