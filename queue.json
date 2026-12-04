@@ -15186,13 +15186,17 @@
     "mode": "page",
     "caption": "音楽はうるさくても、話しかけ方まで大声じゃなくていい。\n\nパーティーでのあなたはどのレベル？正直にどうぞ👇\n\n初対面ですぐ自慢を始める友達に送ってあげて。\n\n@wingman.app.jp をフォローして、パーティーで誰とでも話せるコツを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
     "due_at": "2026-12-04T12:00+09:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796114878/reel-queue/sync-kick-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796114878/reel-queue/sync-kick-ja.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796114883/reel-queue/yt/sync-kick-ja--boldpop.mp4",
     "yt_look": "boldpop",
-    "retry_note": "requeued 2026-12-02 on Arthur's yes: first try failed at Instagram processing (2207085), nothing was posted"
+    "retry_note": "requeued 2026-12-02 on Arthur's yes: first try failed at Instagram processing (2207085), nothing was posted",
+    "ig_permalink": "https://www.instagram.com/reel/DggsWwkzHrc/",
+    "ig_media_id": "18085607354709046",
+    "published_at": "2026-12-04T03:03:08+00:00",
+    "fb_video_id": "1150129990960673"
   },
   {
     "id": "2026-12-01-sync-goodbye-ja-ja",
