@@ -13173,7 +13173,10 @@
     "ig_media_id": "18024301376731813",
     "published_at": "2026-12-04T17:03:12+00:00",
     "fb_video_id": "4503365209979770",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "k6glzOI63Co",
+    "yt_url": "https://www.youtube.com/shorts/k6glzOI63Co",
+    "yt_published_at": "2026-12-04T17:04:43+00:00"
   },
   {
     "id": "2026-11-27-sync-karaoke",
