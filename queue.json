@@ -18374,5 +18374,21 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796394523/reel-queue/yt/skit-boyfriend-fr--coach.mp4",
     "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-04-skit-boyfriend-es-es",
+    "account": "es",
+    "card": "skit-boyfriend-es",
+    "slug": "skit-boyfriend-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "\"Tengo novio\" es una respuesta, no un ataque. Tómalo con humor y vete con una risa.\n\n¿En qué nivel estás cuando te lo dice? Sé honesto 👇\n\nMándaselo al amigo que todo se lo toma personal.\n\nSigue a @wingman.app.es para aprender a tomar un no sin que sea incómodo.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-06T19:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796394530/reel-queue/skit-boyfriend-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796394530/reel-queue/skit-boyfriend-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796394535/reel-queue/yt/skit-boyfriend-es--25d.mp4",
+    "yt_look": "25d"
   }
 ]
