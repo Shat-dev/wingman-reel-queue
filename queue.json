@@ -13152,7 +13152,10 @@
     "ig_media_id": "18111153941209924",
     "published_at": "2026-12-04T15:04:02+00:00",
     "fb_video_id": "2227088638224804",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "g90u3jFgSWE",
+    "yt_url": "https://www.youtube.com/shorts/g90u3jFgSWE",
+    "yt_published_at": "2026-12-04T15:04:17+00:00"
   },
   {
     "id": "2026-11-27-sync-pagenine",
