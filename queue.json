@@ -18145,5 +18145,61 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390710/reel-queue/skit-train-v4-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390710/reel-queue/skit-train-v4-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-04-skit-rejection-v17-fr-fr",
+    "account": "fr",
+    "card": "skit-rejection-v17-fr",
+    "slug": "skit-rejection-v17-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Il a bien pris le non. C'est ça qu'elle retient.\n\nSuis @wingman.app.fr pour apprendre à entendre un non sans rendre ça bizarre.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-06T20:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390717/reel-queue/skit-rejection-v17-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390717/reel-queue/skit-rejection-v17-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-04-skit-fridge-v7-fr-fr",
+    "account": "fr",
+    "card": "skit-fridge-v7-fr",
+    "slug": "skit-fridge-v7-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Parle d'abord au frigo.\n\nSuis @wingman.app.fr pour apprendre à transformer un petit moment en vraie conversation.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-06T21:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390719/reel-queue/skit-fridge-v7-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390719/reel-queue/skit-fridge-v7-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-04-skit-bar-v7-fr-fr",
+    "account": "fr",
+    "card": "skit-bar-v7-fr",
+    "slug": "skit-bar-v7-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Trois questions sur sa bière, c'est un interrogatoire. Une blague, c'est une conversation.\n\nSuis @wingman.app.fr pour apprendre à l'aborder dans un bar et la laisser avec le sourire.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-07T12:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390723/reel-queue/skit-bar-v7-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390723/reel-queue/skit-bar-v7-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-04-sync-busy-v1-fr-fr",
+    "account": "fr",
+    "card": "sync-busy-v1-fr",
+    "slug": "sync-busy-v1-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Mets sa copine de ton côté d'abord. Le reste suit.\n\nT'es à quel niveau quand sa copine s'interpose ? Sois honnête 👇\n\nEnvoie ça au pote qui se fâche toujours avec la meilleure amie.\n\nSuis @wingman.app.fr pour apprendre à mettre tout son groupe de ton côté.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-05T17:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390728/reel-queue/sync-busy-v1-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390728/reel-queue/sync-busy-v1-fr.mp4",
+    "ig_audio_id": null
   }
 ]
