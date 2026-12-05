@@ -15052,7 +15052,10 @@
     "ig_media_id": "17918520843513860",
     "published_at": "2026-12-02T09:03:16+00:00",
     "fb_video_id": "28735734929439745",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "zMRpVsDlHec",
+    "yt_url": "https://www.youtube.com/shorts/zMRpVsDlHec",
+    "yt_published_at": "2026-12-05T01:03:19+00:00"
   },
   {
     "id": "2026-12-01-sync-bodycount-fr-fr",
