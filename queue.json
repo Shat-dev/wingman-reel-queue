@@ -19242,5 +19242,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453823/reel-queue/yt/skit-twice-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-05-skit-rejection-late-fr-fr",
+    "account": "fr",
+    "card": "skit-rejection-late-fr",
+    "slug": "skit-rejection-late-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle a dit non, et le train a trois minutes de retard. Accepte le non, reste léger, laisse-lui de l'espace.\n\nT'es à quel niveau sur le quai ? Sois honnête 👇\n\nEnvoie ça au pote qui met le malaise après un non.\n\nSuis @wingman.app.fr pour apprendre à encaisser un non sans que ce soit gênant.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-07T19:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453830/reel-queue/skit-rejection-late-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453830/reel-queue/skit-rejection-late-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453835/reel-queue/yt/skit-rejection-late-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-05-skit-with-friends-watch-fr-fr",
+    "account": "fr",
+    "card": "skit-with-friends-watch-fr",
+    "slug": "skit-with-friends-watch-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ses copines t'ont regardé tout le long. Parle à tout le monde, ris de toi, puis demande-lui.\n\nT'es à quel niveau quand ses copines te fixent ? Sois honnête 👇\n\nEnvoie ça au pote qui se fige à mi-chemin.\n\nSuis @wingman.app.fr pour apprendre à aborder un groupe sans te figer.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-08T18:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453838/reel-queue/skit-with-friends-watch-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453838/reel-queue/skit-with-friends-watch-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453843/reel-queue/yt/skit-with-friends-watch-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-05-skit-twice-fr-fr",
+    "account": "fr",
+    "card": "skit-twice-fr",
+    "slug": "skit-twice-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ce matin au café, et encore maintenant. Dis ce que vous avez remarqué tous les deux, fais-la rire, puis propose un plan.\n\nT'es à quel niveau quand tu la croises deux fois ? Sois honnête 👇\n\nEnvoie ça au pote qui dirait le niveau 2 à voix haute.\n\nSuis @wingman.app.fr pour apprendre quoi dire quand tu la recroises.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-09T18:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453845/reel-queue/skit-twice-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453845/reel-queue/skit-twice-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796453851/reel-queue/yt/skit-twice-fr--coach.mp4",
+    "yt_look": "coach"
   }
 ]
