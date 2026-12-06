@@ -19862,5 +19862,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530933/reel-queue/yt/skit-staring-rehearse-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-06-skit-staring-rehearse-fr-fr",
+    "account": "fr",
+    "card": "skit-staring-rehearse-fr",
+    "slug": "skit-staring-rehearse-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle t'a entendu répéter ta phrase. Assume, ça marche mieux que n'importe quelle phrase.\n\nTu t'es déjà fait griller à quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui répète devant le miroir.\n\nSuis @wingman.app.fr pour apprendre quoi dire quand rien ne se passe comme prévu.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-08T19:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530939/reel-queue/skit-staring-rehearse-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530939/reel-queue/skit-staring-rehearse-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530944/reel-queue/yt/skit-staring-rehearse-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-06-skit-ask-out-train-fr-fr",
+    "account": "fr",
+    "card": "skit-ask-out-train-fr",
+    "slug": "skit-ask-out-train-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Son train arrive et t'as dix secondes. Demande vite, propose un plan, laisse-la partir.\n\nT'es à quel niveau quand ça presse ? Sois honnête 👇\n\nEnvoie ça au pote qui met toujours trop de temps.\n\nSuis @wingman.app.fr pour apprendre à l'inviter sans trop réfléchir.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-09T19:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530946/reel-queue/skit-ask-out-train-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530946/reel-queue/skit-ask-out-train-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530949/reel-queue/yt/skit-ask-out-train-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-06-skit-forgot-name-fr-fr",
+    "account": "fr",
+    "card": "skit-forgot-name-fr",
+    "slug": "skit-forgot-name-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "T'as oublié son prénom deux minutes après. Avoue-le, répète-le, invite-la.\n\nT'as déjà fait quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui oublie tous les prénoms.\n\nSuis @wingman.app.fr pour apprendre à transformer un moment gênant en rendez-vous.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-10T18:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530952/reel-queue/skit-forgot-name-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530952/reel-queue/skit-forgot-name-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530956/reel-queue/yt/skit-forgot-name-fr--coach.mp4",
+    "yt_look": "coach"
   }
 ]
