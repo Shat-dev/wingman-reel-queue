@@ -19958,5 +19958,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530984/reel-queue/yt/skit-staring-rehearse-es--25d.mp4",
     "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-06-skit-ask-out-train-ja-ja",
+    "account": "ja",
+    "card": "skit-ask-out-train-ja",
+    "slug": "skit-ask-out-train-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "彼女の電車が来た。残り10秒。すぐ誘って、予定を決めて、見送ろう。\n\n時間がない時、どのレベル？正直に👇\n\nいつも話が長い友達に送ろう。\n\n@wingman.app.jp をフォローして、考えすぎずにデートに誘う方法を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-08T17:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530990/reel-queue/skit-ask-out-train-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530990/reel-queue/skit-ask-out-train-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530995/reel-queue/yt/skit-ask-out-train-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-06-skit-staring-rehearse-ja-ja",
+    "account": "ja",
+    "card": "skit-staring-rehearse-ja",
+    "slug": "skit-staring-rehearse-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "練習してるのを聞かれた。認めちゃえば、どんなセリフよりうまくいく。\n\nどのレベルでバレたことある？正直に👇\n\n鏡の前で練習してる友達に送ろう。\n\n@wingman.app.jp をフォローして、予定どおりにいかない時の話し方を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-09T19:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530998/reel-queue/skit-staring-rehearse-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796530998/reel-queue/skit-staring-rehearse-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796531004/reel-queue/yt/skit-staring-rehearse-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-06-skit-forgot-name-ja-ja",
+    "account": "ja",
+    "card": "skit-forgot-name-ja",
+    "slug": "skit-forgot-name-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "2分前に聞いた名前を忘れた。正直に言って、名前を呼んで、デートに誘おう。\n\nどのレベルやったことある？正直に👇\n\n名前を全然覚えない友達に送ろう。\n\n@wingman.app.jp をフォローして、気まずい瞬間をデートに変える方法を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-10T18:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796531008/reel-queue/skit-forgot-name-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796531008/reel-queue/skit-forgot-name-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796531014/reel-queue/yt/skit-forgot-name-ja--boldpop.mp4",
+    "yt_look": "boldpop"
   }
 ]
