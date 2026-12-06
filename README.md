@@ -80,6 +80,7 @@ account burns through its queue in 4 to 5 days, so the daily batches have to kee
 - `published`: done. `ig_permalink` and `fb_video_id` are filled in.
 - `failed`: the Instagram container was refused, so nothing went out. `error` says why.
 - `fb_failed`: live on Instagram, the Facebook post failed. `error` says why.
+- `cancelled`: pulled by hand before it went out (`cancelled_note` says why). Never published, never retried.
 
 A failed run exits 1 and GitHub emails the repo owner.
 
