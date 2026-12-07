@@ -166,7 +166,8 @@
     "enabled": true,
     "start_after": "2026-11-24T13:34:58Z",
     "kinds": ["motion"],
-    "daily_cap": 12,
+    "daily_cap": 3,
+    "min_gap_hours": 4,
     "category_id": "26",
     "contains_synthetic_media": false,
     "accounts": {
