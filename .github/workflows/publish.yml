@@ -32,6 +32,7 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IG_BUSINESS_ID: ${{ secrets.IG_BUSINESS_ID }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          CLERA_META_TOKEN: ${{ secrets.CLERA_META_TOKEN }}   # Clera Poster system user (account "clera")
           QUEUE_COMMIT: "1"
         run: |
           git config user.name "reel-queue bot"

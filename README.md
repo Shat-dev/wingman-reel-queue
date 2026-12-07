@@ -36,6 +36,7 @@ is then the same file, with nothing mixed in.
 | `fr`    | @wingman.app.fr  | Wingman Français | `accounts.fr.slots`, Paris time       |
 | `es`    | @wingman.app.es  | Wingman Español | `accounts.es.slots`, Mexico City time  |
 | `ja`    | @wingman.app.jp  | Wingman 日本語 | `accounts.ja.slots`, Tokyo time        |
+| `clera` | @clera.health    | Clera.health    | none: items are queued by hand with their own `due_at` |
 
 An item's `account` decides where it posts. English IDs come from the secrets;
 every other account's IDs live in `config.json` `accounts`. All accounts use the
@@ -45,6 +46,14 @@ and shared to app.wingman as a partner, 2026-11-12; the French and Spanish Pages
 Instagram accounts are owned by app.wingman itself, added to the queue 2026-11-16; the
 Japanese Page and Instagram account likewise, added 2026-11-18. The Japanese key is the
 language, `ja`, although the handle ends in `.jp`).
+
+**Clera** (`account: "clera"`, since 2026-12-08) is a different business portfolio, so it has its own
+token: `config.json` `accounts.clera.token_env` names the env var (`CLERA_META_TOKEN`, a repo secret
+holding the "Clera Poster" system user token from `Clera Automation/.env`). Any account may set
+`token_env`; without it an account uses `META_TOKEN`. Clera also sets `share_to_feed: true` (its reels
+stay on the grid, as its own `post.py` always did) and `ig_audio_id: null` (keep the voice-over). If the
+secret is missing, a due Clera item is marked `failed` rather than blocking the queue. Clera has no
+YouTube entry, so `publish_youtube.py` skips its items.
 
 Queue German cards with `queue_reels.py daily/DAY [slug ...] --account de`, and German
 skits with `queue_motion.py <reel>-de ... --reel --account de`. French and Spanish work

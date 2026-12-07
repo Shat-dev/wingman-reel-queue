@@ -27,8 +27,11 @@ and set the status by hand.
 Accounts: an item's "account" picks where it goes. Missing or "en" is
 @app.wingman, with its IDs from the IG_BUSINESS_ID / FB_PAGE_ID secrets. Any
 other key (e.g. "de") is read from config.json "accounts", which holds that
-account's Instagram and Facebook Page IDs; all accounts share META_TOKEN (the
-wingman-poster system user). An account may set its own "ig_audio_id".
+account's Instagram and Facebook Page IDs; Wingman accounts share META_TOKEN (the
+wingman-poster system user). An account may set its own "ig_audio_id", its own
+"share_to_feed" (default false), and its own "token_env": the name of the env var holding
+a token from another business portfolio. Clera (@clera.health, account "clera") posts with
+CLERA_META_TOKEN, the "Clera Poster" system user, since 2026-12-08.
 
 One item per run, across all accounts. The workflow runs every 30 minutes and
 slots are hours apart, so a backlog drains one post per run rather than in a burst.
@@ -72,7 +75,11 @@ class GraphError(RuntimeError):
 
 
 def clean(text: str) -> str:
-    return text.replace(TOKEN, "<token>") if TOKEN else text
+    for name in ("META_TOKEN", *(a.get("token_env") for a in CONFIG.get("accounts", {}).values())):
+        tok = os.environ.get(name or "", "")
+        if tok:
+            text = text.replace(tok, "<token>")
+    return text
 
 
 def graph(method: str, path: str, token: str | None = None, **params):
@@ -108,16 +115,22 @@ def due(item: dict, now: datetime) -> bool:
 
 
 def account(item: dict) -> dict:
-    """Where this item posts: {"key", "label", "ig_id", "page_id", "ig_audio_id"}."""
+    """Where this item posts: {"key", "label", "ig_id", "page_id", "ig_audio_id", "token", "share_to_feed"}."""
     key = item.get("account") or "en"
     if key == "en":
         return {"key": "en", "label": "@app.wingman", "ig_id": IG_ID, "page_id": PAGE_ID,
-                "ig_audio_id": CONFIG["ig_audio_id"]}
+                "ig_audio_id": CONFIG["ig_audio_id"], "token": TOKEN, "share_to_feed": False}
     acct = CONFIG.get("accounts", {}).get(key)
     if not acct:
         raise GraphError(f"unknown account {key!r}: add it to config.json \"accounts\"")
+    token = TOKEN
+    if acct.get("token_env"):
+        token = os.environ.get(acct["token_env"], "")
+        if not token:
+            raise GraphError(f"account {key!r} needs env {acct['token_env']} (a GitHub secret), which is not set")
     return {"key": key, "label": acct.get("label", key), "ig_id": acct["ig_business_id"],
-            "page_id": acct.get("fb_page_id", ""), "ig_audio_id": acct.get("ig_audio_id", CONFIG["ig_audio_id"])}
+            "page_id": acct.get("fb_page_id", ""), "ig_audio_id": acct.get("ig_audio_id", CONFIG["ig_audio_id"]),
+            "token": token, "share_to_feed": bool(acct.get("share_to_feed", False))}
 
 
 def posts_to_instagram(item: dict) -> bool:
@@ -140,11 +153,11 @@ def publish_facebook_only(pick: dict, items: list[dict], acct: dict, dry_run: bo
         print(err)
         return 1
     if dry_run:
-        page_token(acct["page_id"])
+        page_token(acct["page_id"], acct["token"])
         print("dry run OK: the token can see the Page; nothing posted")
         return 0
     try:
-        pick["fb_video_id"] = post_facebook(pick, acct["page_id"])
+        pick["fb_video_id"] = post_facebook(pick, acct["page_id"], acct["token"])
     except (GraphError, requests.RequestException) as e:
         pick.update(status="failed", error=f"facebook: {e}")
         save(items, f"failed: {pick['id']}")
@@ -161,8 +174,9 @@ def create_container(item: dict, acct: dict) -> str:
         "media_type": "REELS",
         "video_url": item["ig_video_url"],
         "caption": item["caption"],
-        # Reels tab only: keep reels off the profile grid (Arthur, 2026-11-23).
-        "share_to_feed": "false",
+        # Reels tab only: keep reels off the profile grid (Arthur, 2026-11-23). Clera keeps its
+        # grid (its own post.py always shared to feed), via config.json "share_to_feed".
+        "share_to_feed": "true" if acct.get("share_to_feed") else "false",
     }
     # An item can opt out of the attached sound (ig_audio_id: null), e.g. a reel
     # with its own voice-over, which the sound would play over.
@@ -171,10 +185,10 @@ def create_container(item: dict, acct: dict) -> str:
         params["audio_configuration"] = json.dumps({"audio_id": audio})
     if item["mode"] == "trial":
         params["trial_params"] = json.dumps({"graduation_strategy": CONFIG["trial_graduation"]})
-    cid = graph("POST", f"{acct['ig_id']}/media", **params)["id"]
+    cid = graph("POST", f"{acct['ig_id']}/media", token=acct["token"], **params)["id"]
     print(f"  instagram container {cid}, waiting for processing...")
     for _ in range(100):
-        s = graph("GET", cid, fields="status_code,status")
+        s = graph("GET", cid, token=acct["token"], fields="status_code,status")
         if s.get("status_code") == "FINISHED":
             return cid
         if s.get("status_code") in ("ERROR", "EXPIRED"):
@@ -183,15 +197,15 @@ def create_container(item: dict, acct: dict) -> str:
     raise GraphError(f"container {cid} not ready after ~8 minutes")
 
 
-def page_token(page_id: str) -> str:
-    for p in graph("GET", "me/accounts").get("data", []):
+def page_token(page_id: str, token: str | None = None) -> str:
+    for p in graph("GET", "me/accounts", token=token).get("data", []):
         if p.get("id") == page_id:
             return p["access_token"]
     raise GraphError(f"token cannot see Facebook Page {page_id}")
 
 
-def post_facebook(item: dict, page_id: str) -> str:
-    tok = page_token(page_id)
+def post_facebook(item: dict, page_id: str, token: str | None = None) -> str:
+    tok = page_token(page_id, token)
     start = graph("POST", f"{page_id}/video_reels", token=tok, upload_phase="start")
     r = requests.post(start["upload_url"], timeout=300, headers={
         "Authorization": f"OAuth {tok}", "file_url": item["fb_video_url"]})
@@ -273,7 +287,7 @@ def main() -> int:
     pick["status"] = "publishing"
     save(items, f"publishing: {pick['id']}")
     try:
-        media_id = graph("POST", f"{acct['ig_id']}/media_publish", creation_id=cid)["id"]
+        media_id = graph("POST", f"{acct['ig_id']}/media_publish", token=acct["token"], creation_id=cid)["id"]
     except (GraphError, requests.RequestException) as e:
         # A failed call can still have published; leave it for a human.
         pick["error"] = f"instagram publish call failed, check the account: {e}"
@@ -281,7 +295,7 @@ def main() -> int:
         print(pick["error"])
         return 1
     try:
-        pick["ig_permalink"] = graph("GET", media_id, fields="permalink").get("permalink")
+        pick["ig_permalink"] = graph("GET", media_id, token=acct["token"], fields="permalink").get("permalink")
     except GraphError:
         pass
     pick.update(ig_media_id=media_id, published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
@@ -289,7 +303,7 @@ def main() -> int:
 
     if pick.get("fb_video_url") and acct["page_id"]:
         try:
-            pick["fb_video_id"] = post_facebook(pick, acct["page_id"])
+            pick["fb_video_id"] = post_facebook(pick, acct["page_id"], acct["token"])
             print(f"  facebook published: {pick['fb_video_id']}")
         except (GraphError, requests.RequestException) as e:
             pick.update(status="fb_failed", error=f"facebook: {e}")

@@ -148,6 +148,15 @@
         "21:00",
         "22:30"
       ]
+    },
+    "clera": {
+      "label": "@clera.health",
+      "ig_business_id": "17841443993245499",
+      "fb_page_id": "1248028765053075",
+      "timezone": "America/New_York",
+      "token_env": "CLERA_META_TOKEN",
+      "ig_audio_id": null,
+      "share_to_feed": true
     }
   },
   "repost_slots": [
