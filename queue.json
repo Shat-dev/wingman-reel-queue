@@ -21564,5 +21564,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654613/reel-queue/skit-dog-welpe-v2-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654613/reel-queue/skit-dog-welpe-v2-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-09-clera-diet-acne-v3-girl",
+    "account": "clera",
+    "card": "clera-diet-acne-v3-girl",
+    "slug": "clera-diet-acne-v3-girl",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Your skin keeps receipts 🍩🥤🧀 Sugary drinks spike your blood sugar, the insulin rush pushes oil glands into overdrive, and milk has been linked to more breakouts. Extra oil + dead skin = clogged pore = pimple. Know what's in it first: scan it with Clera (link in bio). #acne #acnetips #clearskin #skincare #diet",
+    "due_at": "2026-12-09T19:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796655809/reel-queue/clera-diet-acne-v3-girl.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796655809/reel-queue/clera-diet-acne-v3-girl.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-11-clera-diet-acne-v3-guy",
+    "account": "clera",
+    "card": "clera-diet-acne-v3-guy",
+    "slug": "clera-diet-acne-v3-guy",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Can what you eat make acne worse? Here's what happens under your skin 👇 Sugar → insulin rush → oil overdrive → clogged pore → pimple. Scan what you eat and put on your skin with Clera (link in bio). #acne #acnetips #clearskin #skincareformen #diet",
+    "due_at": "2026-12-11T19:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796655813/reel-queue/clera-diet-acne-v3-guy.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796655813/reel-queue/clera-diet-acne-v3-guy.mp4",
+    "ig_audio_id": null
   }
 ]
