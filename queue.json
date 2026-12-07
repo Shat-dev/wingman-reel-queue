@@ -21284,5 +21284,53 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796652707/reel-queue/skit-dog-schnueffel-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796652707/reel-queue/skit-dog-schnueffel-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-07-skit-cold-platform-de-de",
+    "account": "de",
+    "card": "skit-cold-platform-de",
+    "slug": "skit-cold-platform-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Es ist eiskalt am Bahnsteig und sie zittert. Sag Hallo, biete die Jacke an, mach 'nen Plan.\n\nAuf welchem Level bist du, wenn's draußen eiskalt ist? Sei ehrlich 👇\n\nSchick das dem Kumpel, der mit ihr übers Wetter jammern würde.\n\nFolge @wingman.app.de und lerne, was du sagst, wenn es eiskalt ist.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-11T20:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653831/reel-queue/skit-cold-platform-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653831/reel-queue/skit-cold-platform-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653836/reel-queue/yt/skit-cold-platform-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-07-skit-caught-cup-de-de",
+    "account": "de",
+    "card": "skit-caught-cup-de",
+    "slug": "skit-caught-cup-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie hat dich erwischt, wie du ihren Namen vom Becher liest. Steh dazu und sag Hallo.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der's auf die Karte schieben würde.\n\nFolge @wingman.app.de und lerne, aus Erwischtwerden ein Hallo zu machen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-12T17:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653838/reel-queue/skit-caught-cup-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653838/reel-queue/skit-caught-cup-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653843/reel-queue/yt/skit-caught-cup-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-07-skit-caught-laps-de-de",
+    "account": "de",
+    "card": "skit-caught-laps-de",
+    "slug": "skit-caught-laps-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Du bist dreimal an ihr vorbeigelaufen, um dich zu trauen. Sie hat's gemerkt. Und jetzt?\n\nWie viele Runden würdest du brauchen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der schon bei Runde vierzig ist.\n\nFolge @wingman.app.de und lerne, schon in Runde eins anzuhalten.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-13T18:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653846/reel-queue/skit-caught-laps-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653846/reel-queue/skit-caught-laps-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653851/reel-queue/yt/skit-caught-laps-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
