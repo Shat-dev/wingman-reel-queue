@@ -21380,5 +21380,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653882/reel-queue/yt/skit-caught-laps-fr--coach.mp4",
     "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-07-skit-cold-platform-es-es",
+    "account": "es",
+    "card": "skit-cold-platform-es",
+    "slug": "skit-cold-platform-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Hace un frío horrible en el andén y ella está temblando. Salúdala, ofrece tu abrigo, haz un plan.\n\n¿En qué nivel estás cuando hace frío? Sé honesto 👇\n\nMándaselo al amigo que se quejaría del clima con ella.\n\nSigue a @wingman.app.es para aprender qué decir cuando hace frío.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-10T18:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653889/reel-queue/skit-cold-platform-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653889/reel-queue/skit-cold-platform-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653894/reel-queue/yt/skit-cold-platform-es--25d.mp4",
+    "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-07-skit-caught-cup-es-es",
+    "account": "es",
+    "card": "skit-caught-cup-es",
+    "slug": "skit-caught-cup-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Te cachó leyendo su nombre en su vaso. Admítelo y salúdala.\n\n¿Qué nivel habrías sido tú? Sé honesto 👇\n\nMándaselo al amigo que le echaría la culpa al menú.\n\nSigue a @wingman.app.es para convertir un momento incómodo en un hola.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-11T18:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653897/reel-queue/skit-caught-cup-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653897/reel-queue/skit-caught-cup-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653901/reel-queue/yt/skit-caught-cup-es--25d.mp4",
+    "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-07-skit-caught-laps-es-es",
+    "account": "es",
+    "card": "skit-caught-laps-es",
+    "slug": "skit-caught-laps-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Pasaste tres veces frente a ella para animarte. Se dio cuenta. ¿Y ahora?\n\n¿Cuántas vueltas necesitarías tú? Sé honesto 👇\n\nMándaselo al amigo que ya va en la vuelta cuarenta.\n\nSigue a @wingman.app.es para aprender a pararte en la primera vuelta.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-12T18:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653905/reel-queue/skit-caught-laps-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653905/reel-queue/skit-caught-laps-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796653911/reel-queue/yt/skit-caught-laps-es--25d.mp4",
+    "yt_look": "25d"
   }
 ]
