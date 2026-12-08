@@ -14988,7 +14988,10 @@
     "ig_media_id": "18120183347022809",
     "published_at": "2026-12-08T00:33:17+00:00",
     "fb_video_id": "1655228042952019",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "b-s9gTO2Ir0",
+    "yt_url": "https://www.youtube.com/shorts/b-s9gTO2Ir0",
+    "yt_published_at": "2026-12-08T04:03:28+00:00"
   },
   {
     "id": "2026-12-01-sync-bodycount",
