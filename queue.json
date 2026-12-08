@@ -15013,7 +15013,10 @@
     "ig_media_id": "18134442013867096",
     "published_at": "2026-12-08T02:03:54+00:00",
     "fb_video_id": "1198497849507630",
-    "yt_status": "uploading"
+    "yt_status": "published",
+    "yt_video_id": "vSg57X8m2JE",
+    "yt_url": "https://www.youtube.com/shorts/vSg57X8m2JE",
+    "yt_published_at": "2026-12-08T08:32:33+00:00"
   },
   {
     "id": "2026-12-01-sync-prettier",
