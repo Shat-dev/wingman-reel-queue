@@ -22347,5 +22347,53 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722117/reel-queue/skit-silence.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722117/reel-queue/skit-silence.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-08-skit-busy-cafe-de-de",
+    "account": "de",
+    "card": "skit-busy-cafe-de",
+    "slug": "skit-busy-cafe-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihre Freundin sagt: Mädelstag. Gewinn zuerst die Freundin.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der jeden Tisch bewacht.\n\nFolge @wingman.app.de und lerne, an der besten Freundin vorbeizukommen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-15T19:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722123/reel-queue/skit-busy-cafe-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722123/reel-queue/skit-busy-cafe-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722129/reel-queue/yt/skit-busy-cafe-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-08-skit-caught-reflection-de-de",
+    "account": "de",
+    "card": "skit-caught-reflection-de",
+    "slug": "skit-caught-reflection-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie hat dich im Schaufenster beim Abchecken erwischt. Steh dazu und sag Hallo.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der's aufs Shirt schieben würde.\n\nFolge @wingman.app.de und lerne, aus Erwischtwerden ein Hallo zu machen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-16T18:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722132/reel-queue/skit-caught-reflection-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722132/reel-queue/skit-caught-reflection-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722137/reel-queue/yt/skit-caught-reflection-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-08-skit-silence-de-de",
+    "account": "de",
+    "card": "skit-silence-de",
+    "slug": "skit-silence-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie hat gelacht, dann wurde es still. Sprich's aus und mach weiter.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der bei Stille die Wetter-App aufmacht.\n\nFolge @wingman.app.de und lerne, die Stille nach dem Lachen zu überstehen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-17T18:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722140/reel-queue/skit-silence-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722140/reel-queue/skit-silence-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796722145/reel-queue/yt/skit-silence-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
