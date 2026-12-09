@@ -18848,12 +18848,12 @@
     "kind": "motion",
     "mode": "page",
     "caption": "Ein Lacher schlägt jede perfekte Frage.\n\nFolge @wingman.app.de und lerne, aus einem kleinen Moment ein echtes Gespräch zu machen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
-    "due_at": "2026-12-08T14:00+01:00",
-    "status": "failed",
+    "due_at": "2026-12-10T11:00+01:00",
+    "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390708/reel-queue/skit-basket-v4-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796390708/reel-queue/skit-basket-v4-de.mp4",
     "ig_audio_id": null,
-    "error": "instagram container: container 17913124077395568: Error: Media upload has failed with error code 2207077"
+    "requeued_note": "2026-12-09: re-queued after Instagram error 2207077 (media upload failed) on 2026-12-08; video URL checked, 200"
   },
   {
     "id": "2026-12-04-skit-train-v4-de-de",
