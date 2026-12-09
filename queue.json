@@ -11455,12 +11455,13 @@
     "mode": "page",
     "caption": "Tu en fais déjà combien ? Sois honnête 👇\n\nSuis @wingman.app.fr pour apprendre la partie de la drague qui se passe sans les mots.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
     "due_at": "2026-12-05T14:30+01:00",
-    "status": "held",
+    "status": "cancelled",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795503449/reel-queue/b2-flirt-2-mint-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795503449/reel-queue/b2-flirt-2-mint-fr.mp4",
     "ig_audio_id": null,
     "held_reason": "b2-flirt-2 retired on fr (5 in a row under median)",
-    "held_at": "2026-12-04T23:16:01+00:00"
+    "held_at": "2026-12-04T23:16:01+00:00",
+    "cancelled_note": "Arthur 2026-12-09: pulled, held since 2026-11-24 with no reason saved"
   },
   {
     "id": "2026-11-24-b2-flirt-2-magenta-fr-fr",
@@ -11471,12 +11472,13 @@
     "mode": "page",
     "caption": "Arrête de répéter des phrases dans ta tête. Fais plutôt un de ces trucs.\n\nSuis @wingman.app.fr pour apprendre la partie de la drague qui se passe sans les mots.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
     "due_at": "2026-12-06T17:00+01:00",
-    "status": "held",
+    "status": "cancelled",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795503452/reel-queue/b2-flirt-2-magenta-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1795503452/reel-queue/b2-flirt-2-magenta-fr.mp4",
     "ig_audio_id": null,
     "held_reason": "b2-flirt-2 retired on fr (5 in a row under median)",
-    "held_at": "2026-12-04T23:16:01+00:00"
+    "held_at": "2026-12-04T23:16:01+00:00",
+    "cancelled_note": "Arthur 2026-12-09: pulled, held since 2026-11-24 with no reason saved"
   },
   {
     "id": "2026-11-24-b2-flirt-2-mint-es-es",
