@@ -24450,5 +24450,21 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883210/reel-queue/yt/skit-dog-pfote-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-10-skit-compliment-jacket-fr-fr",
+    "account": "fr",
+    "card": "skit-compliment-jacket-fr",
+    "slug": "skit-compliment-jacket-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Complimente ce qu'elle a choisi, pas son physique.\n\nT'aurais été à quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui en fait toujours trop avec ses compliments.\n\nSuis @wingman.app.fr pour apprendre à faire un compliment qui marche.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-11T18:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883217/reel-queue/skit-compliment-jacket-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883217/reel-queue/skit-compliment-jacket-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883222/reel-queue/yt/skit-compliment-jacket-fr--coach.mp4",
+    "yt_look": "coach"
   }
 ]
