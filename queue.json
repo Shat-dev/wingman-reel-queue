@@ -24485,7 +24485,8 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883229/reel-queue/skit-exit-fr.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883234/reel-queue/yt/skit-exit-fr--coach.mp4",
-    "yt_look": "coach"
+    "yt_look": "coach",
+    "error": "instagram publish call failed, check the account: POST 17841435304877557/media_publish: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ACVYcLBFCI5xkw98ju2he0Z\"}}"
   },
   {
     "id": "2026-12-10-skit-her-mom-fr-fr",
