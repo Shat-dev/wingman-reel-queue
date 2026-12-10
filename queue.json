@@ -24338,5 +24338,21 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883138/reel-queue/skit-barista.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883138/reel-queue/skit-barista.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-10-skit-compliment-jacket-de-de",
+    "account": "de",
+    "card": "skit-compliment-jacket-de",
+    "slug": "skit-compliment-jacket-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Mach ihr ein Kompliment für das, was sie ausgesucht hat, nicht für ihr Aussehen.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, dessen Komplimente immer viel zu viel sind.\n\nFolge @wingman.app.de und lerne, Komplimente zu machen, die ankommen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-11T19:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883145/reel-queue/skit-compliment-jacket-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883145/reel-queue/skit-compliment-jacket-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796883160/reel-queue/yt/skit-compliment-jacket-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
