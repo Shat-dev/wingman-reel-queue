@@ -27408,5 +27408,37 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134927/reel-queue/skit-rain-awning.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134927/reel-queue/skit-rain-awning.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-13-skit-dog-max-de-de",
+    "account": "de",
+    "card": "skit-dog-max-de",
+    "slug": "skit-dog-max-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund heißt wie du. Mach was draus.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der heißt wie ein Hund.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-13T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134934/reel-queue/skit-dog-max-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134934/reel-queue/skit-dog-max-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134938/reel-queue/yt/skit-dog-max-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-13-skit-dog-beutel-de-de",
+    "account": "de",
+    "card": "skit-dog-beutel-de",
+    "slug": "skit-dog-beutel-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr sind die Beutel ausgegangen. Deine Chance.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer Beutel dabei hat.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-14T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134942/reel-queue/skit-dog-beutel-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134942/reel-queue/skit-dog-beutel-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134947/reel-queue/yt/skit-dog-beutel-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
