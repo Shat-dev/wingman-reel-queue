@@ -20044,7 +20044,9 @@
     "ig_permalink": "https://www.instagram.com/reel/DgvSc1Kz3Q0/",
     "ig_media_id": "18114088430248077",
     "published_at": "2026-12-09T19:05:41+00:00",
-    "fb_video_id": "2339091810157725"
+    "fb_video_id": "2339091810157725",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-05-skit-rejection-late-de-de",
@@ -20084,7 +20086,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dgx29_1BuYB/",
     "ig_media_id": "17976042339187810",
     "published_at": "2026-12-10T19:03:17+00:00",
-    "fb_video_id": "3736758716476159"
+    "fb_video_id": "3736758716476159",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-05-skit-with-friends-watch-de-de",
@@ -20612,7 +20616,9 @@
     "ig_permalink": "https://www.instagram.com/reel/DguzTJABFj1/",
     "ig_media_id": "18647910706024730",
     "published_at": "2026-12-09T14:33:22+00:00",
-    "fb_video_id": "1553083693328634"
+    "fb_video_id": "1553083693328634",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-06-skit-forgot-name-de-de",
@@ -21687,7 +21693,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dgp3bLhKVqy/",
     "ig_media_id": "18129134944931416",
     "published_at": "2026-12-07T16:33:17+00:00",
-    "fb_video_id": "1667536758249695"
+    "fb_video_id": "1667536758249695",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-sync-cold-v3-de-de",
@@ -22030,7 +22038,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg0RtFGvUIu/",
     "ig_media_id": "18002945670018957",
     "published_at": "2026-12-11T17:35:18+00:00",
-    "fb_video_id": "4818827001774270"
+    "fb_video_id": "4818827001774270",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-dog-schnueffel-de-de",
@@ -22048,7 +22058,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg22r_fhg66/",
     "ig_media_id": "18380582671246069",
     "published_at": "2026-12-12T17:37:02+00:00",
-    "fb_video_id": "2070666533615429"
+    "fb_video_id": "2070666533615429",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-cold-platform-de-de",
@@ -22318,7 +22330,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg4ua-IvZPg/",
     "ig_media_id": "18136790492501923",
     "published_at": "2026-12-13T11:03:00+00:00",
-    "fb_video_id": "4828543037431908"
+    "fb_video_id": "4828543037431908",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-dog-welpe-v1-de-de",
@@ -22336,7 +22350,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg5GewKhZNd/",
     "ig_media_id": "18127832029729726",
     "published_at": "2026-12-13T14:33:17+00:00",
-    "fb_video_id": "1542330304383473"
+    "fb_video_id": "1542330304383473",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-dog-ball-v1-de-de",
@@ -22350,7 +22366,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654603/reel-queue/skit-dog-ball-v1-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654603/reel-queue/skit-dog-ball-v1-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-dog-brezel-v2-de-de",
@@ -22364,7 +22382,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654606/reel-queue/skit-dog-brezel-v2-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654606/reel-queue/skit-dog-brezel-v2-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-dog-streik-v2-de-de",
@@ -22378,7 +22398,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654609/reel-queue/skit-dog-streik-v2-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654609/reel-queue/skit-dog-streik-v2-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-07-skit-dog-welpe-v2-de-de",
@@ -22392,7 +22414,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654613/reel-queue/skit-dog-welpe-v2-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796654613/reel-queue/skit-dog-welpe-v2-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-09-clera-diet-acne-v3-girl",
@@ -22734,7 +22758,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg5bONWukeE/",
     "ig_media_id": "17938825977145370",
     "published_at": "2026-12-13T17:34:42+00:00",
-    "fb_video_id": "1894874988367557"
+    "fb_video_id": "1894874988367557",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-08-skit-dog-gefunden-de-de",
@@ -22748,7 +22774,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796711181/reel-queue/skit-dog-gefunden-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796711181/reel-queue/skit-dog-gefunden-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-08-skit-pulled-away-fr--smooth-fr",
@@ -23626,7 +23654,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg2hrZDxJSc/",
     "ig_media_id": "17959004847343754",
     "published_at": "2026-12-12T14:33:14+00:00",
-    "fb_video_id": "1218110354496170"
+    "fb_video_id": "1218110354496170",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-09-skit-basket-de--faced-de",
@@ -24142,7 +24172,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796793082/reel-queue/skit-dog-stock-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796793087/reel-queue/yt/skit-dog-stock-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-09-skit-dog-gleich-de-de",
@@ -24158,7 +24190,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796793091/reel-queue/skit-dog-gleich-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796793095/reel-queue/yt/skit-dog-gleich-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-09-skit-group-photo-fr-fr",
@@ -25213,7 +25247,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg14dmCToDz/",
     "ig_media_id": "18349914787249713",
     "published_at": "2026-12-12T08:33:06+00:00",
-    "fb_video_id": "1418377363472638"
+    "fb_video_id": "1418377363472638",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-10-skit-dog-pfote-de-de",
@@ -25233,7 +25269,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg2C0tuSBUF/",
     "ig_media_id": "18141998624509796",
     "published_at": "2026-12-12T10:03:52+00:00",
-    "fb_video_id": "1164210542768226"
+    "fb_video_id": "1164210542768226",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-10-skit-compliment-jacket-fr-fr",
@@ -26433,7 +26471,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796970458/reel-queue/skit-dog-handschuh-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796970462/reel-queue/yt/skit-dog-handschuh-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-11-skit-dog-weihnachtsmarkt-de-de",
@@ -26449,7 +26489,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796970467/reel-queue/skit-dog-weihnachtsmarkt-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796970472/reel-queue/yt/skit-dog-weihnachtsmarkt-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-11-skit-staring-de--coach-de",
@@ -27314,7 +27356,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797051091/reel-queue/skit-dog-bank-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797051095/reel-queue/yt/skit-dog-bank-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-12-skit-dog-sitz-de-de",
@@ -27330,7 +27374,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797051100/reel-queue/skit-dog-sitz-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797051105/reel-queue/yt/skit-dog-sitz-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-12-skit-dog2-de--coach-de",
@@ -27635,7 +27681,9 @@
     "ig_permalink": "https://www.instagram.com/reel/Dg4dRKTtE9C/",
     "ig_media_id": "17870635530680471",
     "published_at": "2026-12-13T08:33:07+00:00",
-    "fb_video_id": "3577995919048399"
+    "fb_video_id": "3577995919048399",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-13-skit-dog-beutel-de-de",
@@ -27651,7 +27699,9 @@
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134942/reel-queue/skit-dog-beutel-de.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797134947/reel-queue/yt/skit-dog-beutel-de--smooth.mp4",
-    "yt_look": "smooth"
+    "yt_look": "smooth",
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-12-skit-eye-contact--painted-night",
