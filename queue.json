@@ -26993,12 +26993,16 @@
     "mode": "page",
     "caption": "Trois copines, et tu veux parler à une seule. Mets les deux autres dans le coup.\n\nT'aurais été à quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui choisirait comme dans un jeu télé.\n\nSuis @wingman.app.fr pour apprendre à l'aborder au quotidien.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
     "due_at": "2026-12-14T14:30+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797050899/reel-queue/skit-single-out-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797050899/reel-queue/skit-single-out-fr.mp4",
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797050905/reel-queue/yt/skit-single-out-fr--coach.mp4",
-    "yt_look": "coach"
+    "yt_look": "coach",
+    "ig_permalink": "https://www.instagram.com/reel/Dg7kYeFOy1z/",
+    "ig_media_id": "18096635027500913",
+    "published_at": "2026-12-14T13:33:18+00:00",
+    "fb_video_id": "1108675488892415"
   },
   {
     "id": "2026-12-12-skit-gate-delay-fr-fr",
@@ -29462,19 +29466,6 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797254855/reel-queue/toon-30days-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797254855/reel-queue/toon-30days-ja.mp4",
-    "ig_audio_id": null
-  },
-  {
-    "id": "2026-12-14-toon-1031",
-    "card": "toon-1031",
-    "slug": "toon-1031",
-    "kind": "motion",
-    "mode": "trial",
-    "caption": "10 approaches, 3 numbers, 1 date. Every week. That's the whole system.\n\nHow many approaches did you do this week? Be honest 👇\n\nSend this to the friend who waits for her to text first.\n\nFollow @app.wingman to turn approaching into a weekly habit.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, how to approach women, approach anxiety, social confidence for men, dating skills for men, how to be confident with women, dating advice for men, confidence in dating, cold approach]",
-    "due_at": "2026-12-14T10:00-05:00",
-    "status": "queued",
-    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797255155/reel-queue/toon-1031.mp4",
-    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797255155/reel-queue/toon-1031.mp4",
     "ig_audio_id": null
   }
 ]
