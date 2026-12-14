@@ -29421,5 +29421,19 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797254805/reel-queue/toon-30days-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797254805/reel-queue/toon-30days-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-14-toon-30days-fr-fr",
+    "account": "fr",
+    "card": "toon-30days-fr",
+    "slug": "toon-30days-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Les belles filles te rendent nerveux ? Une mission par jour pendant 30 jours, et la peur disparaît.\n\nT'en es à quel jour, là ? Sois honnête 👇\n\nEnvoie ça au pote qui dit toujours \"la prochaine fois\".\n\nSuis @wingman.app.fr pour une mission par jour qui te fait enfin aborder.\n\nWingman, c'est l'appli qui fait passer les mecs de \"j'y pense\" à \"j'y vais\".\n\nDeviens le mec qui n'hésite plus, et commence aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, peur d'aborder, séduction, conseils drague, parler aux femmes, charisme, conseils pour hommes, rencontres, confiance en drague]",
+    "due_at": "2026-12-14T17:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797254820/reel-queue/toon-30days-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797254820/reel-queue/toon-30days-fr.mp4",
+    "ig_audio_id": null
   }
 ]
