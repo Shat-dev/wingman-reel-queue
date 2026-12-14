@@ -28976,7 +28976,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797230378/reel-queue/skit-dog-tierarzt-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797230378/reel-queue/skit-dog-tierarzt-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-14-skit-dog-schnee-de-de",
@@ -28990,7 +28992,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797230384/reel-queue/skit-dog-schnee-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797230384/reel-queue/skit-dog-schnee-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-14-skit-waiting-fr-fr",
