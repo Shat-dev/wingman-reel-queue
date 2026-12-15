@@ -29929,5 +29929,19 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307454/reel-queue/skit-rejection--faced.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307454/reel-queue/skit-rejection--faced.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-15-toon-3signs-de-de",
+    "account": "de",
+    "card": "toon-3signs-de",
+    "slug": "toon-3signs-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie schaut zweimal, kommt näher und legt das Handy weg. Das ist dein Zeichen. Geh hin.\n\nWelches Zeichen hast du schon mal verpasst? Sei ehrlich 👇\n\nSchick das dem Kumpel, der alle drei sieht und trotzdem sitzen bleibt.\n\nFolge @wingman.app.de und hör auf zu warten.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Zeichen dass sie dich mag, Körpersprache Frauen, Flirtsignale, Flirten lernen, Dating Tipps für Männer, Ansprechangst, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-15T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307465/reel-queue/toon-3signs-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307465/reel-queue/toon-3signs-de.mp4",
+    "ig_audio_id": null
   }
 ]
