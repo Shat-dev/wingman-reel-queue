@@ -18836,13 +18836,17 @@
     "mode": "trial",
     "caption": "Cinco cosas pequeñas que convierten una plática en coqueteo.\n\nSigue a @wingman.app.es para aprender la parte del coqueteo que no necesita palabras.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
     "due_at": "2026-12-14T19:00-06:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796443148/reel-queue/b2-flirt-2-violet-v3-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1796443148/reel-queue/b2-flirt-2-violet-v3-es.mp4",
     "ig_audio_id": null,
     "moved_note": "repeat rules 2026-12-07: moved from 2026-12-09T18:00-06:00 (9 of b2-flirt-2 on es in 7 days (max 5))",
     "repeat_test": true,
-    "repeat_test_note": "2026-12-07: a recolour (b2 colour swap) posted as a trial off English; tests whether trials, not English, are what punishes recolours (tools/repeatrules.py)"
+    "repeat_test_note": "2026-12-07: a recolour (b2 colour swap) posted as a trial off English; tests whether trials, not English, are what punishes recolours (tools/repeatrules.py)",
+    "ig_permalink": "https://www.instagram.com/reel/Dg8zV87OSvO/",
+    "ig_media_id": "18361356778168125",
+    "published_at": "2026-12-15T01:02:57+00:00",
+    "fb_video_id": "1642722830470016"
   },
   {
     "id": "2026-12-04-b2-flirt-2-violet-v5-es-es",
