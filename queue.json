@@ -29957,5 +29957,19 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307476/reel-queue/toon-3signs-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307476/reel-queue/toon-3signs-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-14-toon-3signs-es-es",
+    "account": "es",
+    "card": "toon-3signs-es",
+    "slug": "toon-3signs-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Te mira dos veces, se acerca y suelta el celular. Esa es tu señal. Ve.\n\n¿Qué señal se te ha pasado alguna vez? Sé honesto 👇\n\nMándaselo al compa que ve las tres señales y aun así no se para.\n\nSigue a @wingman.app.es para dejar de esperar y acercarte.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo acercarse a una mujer, señales de que le gustas, lenguaje corporal femenino, señales de coqueteo, ligar en persona, consejos de citas para hombres, miedo a acercarse, carisma, citas]",
+    "due_at": "2026-12-15T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307488/reel-queue/toon-3signs-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797307488/reel-queue/toon-3signs-es.mp4",
+    "ig_audio_id": null
   }
 ]
