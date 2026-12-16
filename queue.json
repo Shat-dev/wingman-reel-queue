@@ -31147,5 +31147,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797402620/reel-queue/skit-no-strangers.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797402620/reel-queue/skit-no-strangers.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-skit-dog-langsam-de-de",
+    "account": "de",
+    "card": "skit-dog-langsam-de",
+    "slug": "skit-dog-langsam-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund hat Zeit. Du auch.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer zu schnell rangeht.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-20T22:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797402628/reel-queue/skit-dog-langsam-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797402628/reel-queue/skit-dog-langsam-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-skit-dog-angst-de-de",
+    "account": "de",
+    "card": "skit-dog-angst-de",
+    "slug": "skit-dog-angst-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund hat Angst vor dir. Sie nicht.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, vor dem sogar Hunde weglaufen.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-21T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797402634/reel-queue/skit-dog-angst-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797402634/reel-queue/skit-dog-angst-de.mp4",
+    "ig_audio_id": null
   }
 ]
