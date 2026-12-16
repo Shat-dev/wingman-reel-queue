@@ -31081,5 +31081,19 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797400195/reel-queue/skit-dog-bahnsteig-v1-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797400195/reel-queue/skit-dog-bahnsteig-v1-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-clera-argument-ep2-pizza",
+    "account": "clera",
+    "card": "clera-argument-ep2-pizza",
+    "slug": "clera-argument-ep2-pizza",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Is pizza ruining your skin? 🍕 Spoiler: it's not the grease. We scanned a three-cheese pizza vs a vegan margherita to settle it. The app is Clera (link in bio): it checks food and skincare for acne risk. #acne #acnetips #clearskin #skincare #pizza",
+    "due_at": "2026-12-16T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797401449/reel-queue/clera-argument-ep2-pizza.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797401449/reel-queue/clera-argument-ep2-pizza.mp4",
+    "ig_audio_id": null
   }
 ]
