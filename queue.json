@@ -31447,5 +31447,19 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797404483/reel-queue/yt/skit-no-strangers-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-17-clera-argument-ep3-sushi",
+    "account": "clera",
+    "card": "clera-argument-ep3-sushi",
+    "slug": "clera-argument-ep3-sushi",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Is sushi breaking you out? 🍣 It's not the fish. We scanned a spicy salmon roll: the salmon came back low acne risk, the white rice came back high. The app is Clera (link in bio): it checks food and skincare for acne risk. #acne #acnetips #clearskin #skincare #sushi",
+    "due_at": "2026-12-17T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797407490/reel-queue/clera-argument-ep3-sushi.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797407490/reel-queue/clera-argument-ep3-sushi.mp4",
+    "ig_audio_id": null
   }
 ]
