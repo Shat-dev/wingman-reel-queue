@@ -31546,5 +31546,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409646/reel-queue/toon-flirtways-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409646/reel-queue/toon-flirtways-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-barflirt-fr-fr",
+    "account": "fr",
+    "card": "toon-barflirt-fr",
+    "slug": "toon-barflirt-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Donne-lui un surnom, confie-lui ton verre, dis-le comme un secret. Pas une seule phrase de drague.\n\nTu testes laquelle en premier ? Sois honnête 👇\n\nEnvoie ça au pote qui commence encore avec une phrase de drague.\n\nSuis @wingman.app.fr pour draguer comme un jeu, pas comme un script.\n\nWingman, c'est l'appli qui fait passer les mecs de \"j'y pense\" à \"j'y vais\".\n\nDeviens le mec qui n'hésite plus, et commence aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[comment draguer, draguer dans un bar, conseils drague, aborder une femme, phrases de drague, confiance en soi, séduction, conversation au bar, charisme, rencontres]",
+    "due_at": "2026-12-16T10:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409658/reel-queue/toon-barflirt-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409658/reel-queue/toon-barflirt-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-number-fr-fr",
+    "account": "fr",
+    "card": "toon-number-fr",
+    "slug": "toon-number-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Demande pendant qu'elle rit encore, donne une raison, tends-lui ton tél. La plupart des numéros se perdent dans les trente dernières secondes.\n\nLaquelle t'as déjà ratée ? Sois honnête 👇\n\nEnvoie ça au pote qui attend le silence gênant pour demander.\n\nSuis @wingman.app.fr pour lui rendre le oui facile.\n\nWingman, c'est l'appli qui fait passer les mecs de \"j'y pense\" à \"j'y vais\".\n\nDeviens le mec qui n'hésite plus, et commence aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[demander son numéro, avoir son numéro, aborder une femme, confiance en soi, conseils drague, séduction, peur d'aborder, charisme, rencontres, conseils pour hommes]",
+    "due_at": "2026-12-16T11:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409663/reel-queue/toon-number-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409663/reel-queue/toon-number-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-flirtways-fr-fr",
+    "account": "fr",
+    "card": "toon-flirtways-fr",
+    "slug": "toon-flirtways-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Oublie son numéro, taquine au lieu d'être gentil, fais-en un jeu. Et si elle recule, pars.\n\nTu te plantes sur laquelle ? Sois honnête 👇\n\nEnvoie ça au pote qui croit qu'être gentil, c'est draguer.\n\nSuis @wingman.app.fr pour taquiner un peu et ne jamais courir après.\n\nWingman, c'est l'appli qui fait passer les mecs de \"j'y pense\" à \"j'y vais\".\n\nDeviens le mec qui n'hésite plus, et commence aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[comment draguer, comment les femmes veulent être draguées, conseils drague, aborder une femme, taquiner une fille, confiance en soi, séduction, gentil garçon, charisme, rencontres]",
+    "due_at": "2026-12-16T12:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409670/reel-queue/toon-flirtways-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409670/reel-queue/toon-flirtways-fr.mp4",
+    "ig_audio_id": null
   }
 ]
