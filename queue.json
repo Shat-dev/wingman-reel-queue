@@ -31504,5 +31504,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409622/reel-queue/toon-flirtways.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409622/reel-queue/toon-flirtways.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-barflirt-de-de",
+    "account": "de",
+    "card": "toon-barflirt-de",
+    "slug": "toon-barflirt-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Gib ihr einen Spitznamen, lass sie auf deinen Drink aufpassen, sag's wie ein Geheimnis. Kein einziger Anmachspruch.\n\nWas probierst du zuerst? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer noch mit einem Anmachspruch anfängt.\n\nFolge @wingman.app.de und flirte wie ein Spiel, nicht nach Drehbuch.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Flirten lernen, Flirten an der Bar, Flirttipps für Männer, Frauen ansprechen, Anmachsprüche, Selbstvertrauen beim Dating, Dating Tipps für Männer, Gespräch an der Bar, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-16T11:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409634/reel-queue/toon-barflirt-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409634/reel-queue/toon-barflirt-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-number-de-de",
+    "account": "de",
+    "card": "toon-number-de",
+    "slug": "toon-number-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Frag, solange sie noch lacht, gib ihr einen Grund, gib ihr dein Handy. Die meisten Nummern gehen in den letzten dreißig Sekunden verloren.\n\nWas hast du schon mal verbockt? Sei ehrlich 👇\n\nSchick das dem Kumpel, der erst nach der peinlichen Stille fragt.\n\nFolge @wingman.app.de und mach ihr das Ja leicht.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[nach der Nummer fragen, Nummer bekommen, Frauen ansprechen, Selbstvertrauen beim Dating, Flirten lernen, Flirttipps für Männer, Dating Tipps für Männer, Ansprechangst, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-16T12:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409640/reel-queue/toon-number-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409640/reel-queue/toon-number-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-flirtways-de-de",
+    "account": "de",
+    "card": "toon-flirtways-de",
+    "slug": "toon-flirtways-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Jag nicht ihrer Nummer hinterher, necken statt nett sein, mach ein Spiel draus. Und wenn sie auf Abstand geht, geh.\n\nWas machst du falsch? Sei ehrlich 👇\n\nSchick das dem Kumpel, der denkt, nett sein ist Flirten.\n\nFolge @wingman.app.de neck ein bisschen und lauf nie hinterher.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Flirten lernen, wie Frauen flirten wollen, Flirttipps für Männer, Frauen ansprechen, necken, Selbstvertrauen beim Dating, netter Typ, Dating Tipps für Männer, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-16T14:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409646/reel-queue/toon-flirtways-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409646/reel-queue/toon-flirtways-de.mp4",
+    "ig_audio_id": null
   }
 ]
