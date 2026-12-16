@@ -31588,5 +31588,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409670/reel-queue/toon-flirtways-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409670/reel-queue/toon-flirtways-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-barflirt-es-es",
+    "account": "es",
+    "card": "toon-barflirt-es",
+    "slug": "toon-barflirt-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ponle un apodo, déjala cuidando tu bebida, díselo como un secreto. Ni una sola frase de ligue.\n\n¿Cuál vas a probar primero? Sé honesto 👇\n\nMándaselo al compa que todavía empieza con una frase de ligue.\n\nSigue a @wingman.app.es para coquetear como un juego, no con guion.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nPalabras clave:\n[cómo ligar, cómo coquetear en un bar, consejos para ligar, cómo hablarle a una mujer, frases para ligar, confianza para ligar, cómo acercarse a una mujer, plática en el bar, carisma, citas]",
+    "due_at": "2026-12-16T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409685/reel-queue/toon-barflirt-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409685/reel-queue/toon-barflirt-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-number-es-es",
+    "account": "es",
+    "card": "toon-number-es",
+    "slug": "toon-number-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Pídelo mientras se ríe, dale una razón, pásale tu cel. Casi todos los números se pierden en los últimos treinta segundos.\n\n¿Cuál ya te ha pasado? Sé honesto 👇\n\nMándaselo al compa que espera el silencio incómodo para pedirlo.\n\nSigue a @wingman.app.es para que decir que sí sea fácil.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nPalabras clave:\n[cómo pedirle su número, cómo conseguir su número, cómo acercarse a una mujer, confianza para ligar, consejos para ligar, consejos de citas para hombres, miedo a acercarse, carisma, citas, ligar en persona]",
+    "due_at": "2026-12-16T09:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409691/reel-queue/toon-number-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409691/reel-queue/toon-number-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-flirtways-es-es",
+    "account": "es",
+    "card": "toon-flirtways-es",
+    "slug": "toon-flirtways-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Deja de perseguir su número, échale carrilla en vez de ser amable, hazlo un juego. Y si se aleja, vete.\n\n¿Cuál haces mal? Sé honesto 👇\n\nMándaselo al compa que cree que ser amable es coquetear.\n\nSigue a @wingman.app.es para echar carrilla tantito y nunca perseguir.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nPalabras clave:\n[cómo coquetear, cómo quieren las mujeres que coquetees, consejos para ligar, cómo hablarle a una mujer, echar carrilla, confianza para ligar, cómo acercarse a una mujer, el chico bueno, carisma, citas]",
+    "due_at": "2026-12-16T12:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409697/reel-queue/toon-flirtways-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797409697/reel-queue/toon-flirtways-es.mp4",
+    "ig_audio_id": null
   }
 ]
