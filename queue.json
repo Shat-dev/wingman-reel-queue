@@ -32844,5 +32844,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489724/reel-queue/yt/skit-gym-daily-es--25d.mp4",
     "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-17-skit-her-ex-ja-ja",
+    "account": "ja",
+    "card": "skit-her-ex-ja",
+    "slug": "skit-her-ex-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "元カレの話が出ても、張り合わない。軽く返そう。\n\nあなたはどのレベル？正直に👇\n\n元カノのパーカーをまだ持ってる友達に送ろう。\n\n@wingman.app.jp をフォローして、日常での話しかけ方を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-20T18:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489730/reel-queue/skit-her-ex-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489730/reel-queue/skit-her-ex-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489737/reel-queue/yt/skit-her-ex-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-17-skit-phone-dead-ja-ja",
+    "account": "ja",
+    "card": "skit-phone-dead-ja",
+    "slug": "skit-phone-dead-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "連絡先OKもらえたのに、スマホの充電が切れた。\n\nあなたはどのレベル？正直に👇\n\nいつも充電1％の友達に送ろう。\n\n@wingman.app.jp をフォローして、日常での話しかけ方を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-20T19:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489739/reel-queue/skit-phone-dead-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489739/reel-queue/skit-phone-dead-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489745/reel-queue/yt/skit-phone-dead-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-17-skit-gym-daily-ja-ja",
+    "account": "ja",
+    "card": "skit-gym-daily-ja",
+    "slug": "skit-gym-daily-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "ジムで毎日見かけるあの子。普通に話しかけよう。\n\nあなたはどのレベル？正直に👇\n\nあの子のジムのスケジュールを全部知ってる友達に送ろう。\n\n@wingman.app.jp をフォローして、日常での話しかけ方を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-20T21:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489748/reel-queue/skit-gym-daily-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489748/reel-queue/skit-gym-daily-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489756/reel-queue/yt/skit-gym-daily-ja--boldpop.mp4",
+    "yt_look": "boldpop"
   }
 ]
