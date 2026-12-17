@@ -32700,5 +32700,53 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489628/reel-queue/skit-gym-daily.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489628/reel-queue/skit-gym-daily.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-17-skit-her-ex-de-de",
+    "account": "de",
+    "card": "skit-her-ex-de",
+    "slug": "skit-her-ex-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie fängt von ihrem Ex an. Steig nicht in den Wettkampf ein. Bleib locker.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der noch den Hoodie von seiner Ex hat.\n\nFolge @wingman.app.de und lerne, sie im Alltag anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-24T12:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489635/reel-queue/skit-her-ex-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489635/reel-queue/skit-her-ex-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489640/reel-queue/yt/skit-her-ex-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-17-skit-phone-dead-de-de",
+    "account": "de",
+    "card": "skit-phone-dead-de",
+    "slug": "skit-phone-dead-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie sagt Ja zu deiner Nummer. Dann ist dein Handy tot.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, dessen Akku immer auf einem Prozent ist.\n\nFolge @wingman.app.de und lerne, sie im Alltag anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-24T14:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489643/reel-queue/skit-phone-dead-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489643/reel-queue/skit-phone-dead-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489648/reel-queue/yt/skit-phone-dead-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-17-skit-gym-daily-de-de",
+    "account": "de",
+    "card": "skit-gym-daily-de",
+    "slug": "skit-gym-daily-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Du siehst sie jeden Tag im Gym. Sag einfach was Normales.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der ihren ganzen Trainingsplan kennt.\n\nFolge @wingman.app.de und lerne, sie im Alltag anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-24T15:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489651/reel-queue/skit-gym-daily-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489651/reel-queue/skit-gym-daily-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489656/reel-queue/yt/skit-gym-daily-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
