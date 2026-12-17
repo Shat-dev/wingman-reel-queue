@@ -32453,5 +32453,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483978/reel-queue/skit-staring-overheard-v4-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483978/reel-queue/skit-staring-overheard-v4-ja.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-17-skit-dog-mantel-de-de",
+    "account": "de",
+    "card": "skit-dog-mantel-de",
+    "slug": "skit-dog-mantel-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund ist besser angezogen als du. Sprich sie trotzdem an.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der mit jedem Hund in Babysprache redet.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-23T22:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797484639/reel-queue/skit-dog-mantel-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797484639/reel-queue/skit-dog-mantel-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-17-skit-dog-buddelt-de-de",
+    "account": "de",
+    "card": "skit-dog-buddelt-de",
+    "slug": "skit-dog-buddelt-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund buddelt ein Loch. Du musst nicht reinfallen.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer zu tief gräbt.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-24T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797484645/reel-queue/skit-dog-buddelt-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797484645/reel-queue/skit-dog-buddelt-de.mp4",
+    "ig_audio_id": null
   }
 ]
