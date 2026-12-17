@@ -32059,5 +32059,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483119/reel-queue/toon-askout-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483119/reel-queue/toon-askout-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-flirt2-es-es",
+    "account": "es",
+    "card": "toon-flirt2-es",
+    "slug": "toon-flirt2-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Acércate un paso, siéntate si está sentada, tócale el brazo cuando se ría. Y si se hace para atrás, devuélvele su espacio.\n\n¿Cuál te saltas? Sé honesto 👇\n\nMándaselo al compa que coquetea desde el otro lado del bar.\n\nSigue a @wingman.app.es para hablar menos y acercarte más.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nPalabras clave:\n[cómo coquetear, cómo quieren las mujeres que coquetees, coquetear sin palabras, lenguaje corporal hombres, consejos para ligar, cómo hablarle a una mujer, confianza para ligar, cómo acercarse a una mujer, carisma, citas]",
+    "due_at": "2026-12-17T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483131/reel-queue/toon-flirt2-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483131/reel-queue/toon-flirt2-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-16-toon-askout-es-es",
+    "account": "es",
+    "card": "toon-askout-es",
+    "slug": "toon-askout-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Que la primera cita sea corta, elige tú el lugar, dile que es una cita. Un café el jueves le gana a una cena entera con un desconocido.\n\n¿Cuál siempre haces mal? Sé honesto 👇\n\nMándaselo al compa que todavía escribe \"a ver cuándo nos vemos\".\n\nSigue a @wingman.app.es para invitarla a salir como se debe.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nPalabras clave:\n[cómo invitar a salir a una chica, cómo pedir una cita, ideas para primera cita, cita para un café, cómo acercarse a una mujer, confianza para ligar, consejos para ligar, consejos de citas para hombres, carisma, citas]",
+    "due_at": "2026-12-17T09:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483138/reel-queue/toon-askout-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483138/reel-queue/toon-askout-es.mp4",
+    "ig_audio_id": null
   }
 ]
