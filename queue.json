@@ -32003,5 +32003,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483083/reel-queue/toon-askout.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483083/reel-queue/toon-askout.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-17-toon-flirt2-de-de",
+    "account": "de",
+    "card": "toon-flirt2-de",
+    "slug": "toon-flirt2-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Geh einen Schritt näher ran, setz dich dazu, wenn sie sitzt, berühr ihren Arm, wenn sie lacht. Und wenn sie zurückweicht, gib ihr wieder Platz.\n\nWas lässt du aus? Sei ehrlich 👇\n\nSchick das dem Kumpel, der vom anderen Ende des Raums flirtet.\n\nFolge @wingman.app.de und rede weniger, geh näher ran.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Flirten lernen, wie Frauen flirten wollen, Flirten ohne Worte, Körpersprache Männer, Flirttipps für Männer, Frauen ansprechen, Selbstvertrauen beim Dating, Dating Tipps für Männer, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-17T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483094/reel-queue/toon-flirt2-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483094/reel-queue/toon-flirt2-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-17-toon-askout-de-de",
+    "account": "de",
+    "card": "toon-askout-de",
+    "slug": "toon-askout-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Halt das erste Date kurz, such den Ort selbst aus, nenn es ein Date. Ein Kaffee am Donnerstag schlägt ein ganzes Dinner mit einem Fremden.\n\nWas machst du immer falsch? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer noch \"wir sollten mal was machen\" schreibt.\n\nFolge @wingman.app.de und frag sie, als würdest du es ernst meinen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[nach einem Date fragen, Frau nach Date fragen, erstes Date Ideen, Kaffee Date, Selbstvertrauen beim Dating, Frauen ansprechen, Dating Tipps für Männer, Flirten lernen, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-17T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483099/reel-queue/toon-askout-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797483099/reel-queue/toon-askout-de.mp4",
+    "ig_audio_id": null
   }
 ]
