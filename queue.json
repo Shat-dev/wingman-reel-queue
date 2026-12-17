@@ -32748,5 +32748,53 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489656/reel-queue/yt/skit-gym-daily-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-17-skit-her-ex-fr-fr",
+    "account": "fr",
+    "card": "skit-her-ex-fr",
+    "slug": "skit-her-ex-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle te parle de son ex. Te compare pas à lui. Reste léger.\n\nT'aurais été à quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui a encore le sweat de son ex.\n\nSuis @wingman.app.fr pour apprendre à l'aborder au quotidien.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-20T20:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489663/reel-queue/skit-her-ex-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489663/reel-queue/skit-her-ex-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489669/reel-queue/yt/skit-her-ex-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-17-skit-phone-dead-fr-fr",
+    "account": "fr",
+    "card": "skit-phone-dead-fr",
+    "slug": "skit-phone-dead-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle est d'accord pour te donner son numéro. Et là, ton tel meurt.\n\nT'aurais été à quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui est toujours à un pourcent.\n\nSuis @wingman.app.fr pour apprendre à l'aborder au quotidien.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-20T21:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489672/reel-queue/skit-phone-dead-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489672/reel-queue/skit-phone-dead-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489678/reel-queue/yt/skit-phone-dead-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-17-skit-gym-daily-fr-fr",
+    "account": "fr",
+    "card": "skit-gym-daily-fr",
+    "slug": "skit-gym-daily-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Tu la croises à la salle tous les jours. Dis-lui juste un truc normal.\n\nT'aurais été à quel niveau ? Sois honnête 👇\n\nEnvoie ça au pote qui connaît tout son programme par cœur.\n\nSuis @wingman.app.fr pour apprendre à l'aborder au quotidien.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-21T08:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489682/reel-queue/skit-gym-daily-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489682/reel-queue/skit-gym-daily-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797489689/reel-queue/yt/skit-gym-daily-fr--coach.mp4",
+    "yt_look": "coach"
   }
 ]
