@@ -32949,5 +32949,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500934/reel-queue/yt/skit-staring-fast-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-17-skit-dog2-fast-fr-fr",
+    "account": "fr",
+    "card": "skit-dog2-fast-fr",
+    "slug": "skit-dog2-fast-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Son chien, c'est ton entrée. Dis ce que tu vois, fais-la rire, puis propose de vous revoir.\n\nT'es à quel niveau au parc à chiens ? Sois honnête 👇\n\nEnvoie ça au pote qui parle au chien au lieu de lui parler à elle.\n\nSuis @wingman.app.fr pour apprendre à aborder une fille qui promène son chien.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-21T10:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500940/reel-queue/skit-dog2-fast-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500940/reel-queue/skit-dog2-fast-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500945/reel-queue/yt/skit-dog2-fast-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-17-skit-staring-fast-fr-fr",
+    "account": "fr",
+    "card": "skit-staring-fast-fr",
+    "slug": "skit-staring-fast-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Se faire griller, c'est pas le problème. Faire comme si de rien n'était, si.\n\nT'étais à quel niveau la dernière fois qu'elle t'a grillé? Sois honnête 👇\n\nEnvoie ça au pote qui la fixe puis fait semblant de regarder le mur.\n\nSuis @wingman.app.fr pour apprendre à transformer un regard grillé en conversation.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-21T12:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500947/reel-queue/skit-staring-fast-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500947/reel-queue/skit-staring-fast-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797500951/reel-queue/yt/skit-staring-fast-fr--coach.mp4",
+    "yt_look": "coach"
   }
 ]
