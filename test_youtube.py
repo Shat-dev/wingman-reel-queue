@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import json
+import tempfile
 import os
 import unittest
 from datetime import datetime, timedelta, timezone
@@ -213,8 +214,20 @@ class Upload(unittest.TestCase):
         env = mock.patch.dict(os.environ, {"T_EN": "x"})
         env.start()
         self.addCleanup(env.stop)
+        # The real save(), against a temp queue.json, so the by-id merge is exercised too.
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.queue = Path(tmp.name) / "queue.json"
+        p = mock.patch.object(py, "QUEUE", self.queue)
+        p.start()
+        self.addCleanup(p.stop)
         self.saved = []
-        p = mock.patch.object(py, "save", lambda items, msg: self.saved.append(msg))
+        real_save = py.save
+
+        def recording_save(item, msg, *a, **kw):
+            real_save(item, msg, *a, **kw)
+            self.saved.append(msg)
+        p = mock.patch.object(py, "save", recording_save)
         p.start()
         self.addCleanup(p.stop)
         for name in ("access_token", "check_channel"):
@@ -225,10 +238,17 @@ class Upload(unittest.TestCase):
         p.start()
         self.addCleanup(p.stop)
 
+    def run_one(self, item):
+        self.queue.write_text(json.dumps([item]))
+        return py.run_upload(item, False)
+
+    def on_disk(self, item_id):
+        return next(i for i in json.loads(self.queue.read_text()) if i["id"] == item_id)
+
     def test_success(self):
         item = published("a", "en", 10)
         with mock.patch.object(py, "upload", return_value={"id": "VID"}):
-            self.assertEqual(py.run_upload(item, [item], False), 0)
+            self.assertEqual(self.run_one(item), 0)
         self.assertEqual(item["yt_status"], "published")
         self.assertEqual(item["yt_url"], "https://www.youtube.com/shorts/VID")
         self.assertEqual(self.saved, ["youtube uploading: a", "youtube published: a"])
@@ -237,25 +257,48 @@ class Upload(unittest.TestCase):
         item = published("a", "en", 10)
         err = py.YouTubeError("full", "uploadLimitExceeded")
         with mock.patch.object(py, "upload", side_effect=err):
-            self.assertEqual(py.run_upload(item, [item], False), 0)
+            self.assertEqual(self.run_one(item), 0)
         self.assertNotIn("yt_status", item)
 
     def test_rejected_video_fails(self):
         item = published("a", "en", 10)
         with mock.patch.object(py, "upload", side_effect=py.YouTubeError("bad", "invalidTitle")):
-            self.assertEqual(py.run_upload(item, [item], False), 1)
+            self.assertEqual(self.run_one(item), 1)
         self.assertEqual(item["yt_status"], "failed")
 
     def test_connection_drop_stays_uploading(self):
         item = published("a", "en", 10)
         with mock.patch.object(py, "upload", side_effect=py.requests.ConnectionError("reset")):
-            self.assertEqual(py.run_upload(item, [item], False), 1)
+            self.assertEqual(self.run_one(item), 1)
         self.assertEqual(item["yt_status"], "uploading")
+
+    def test_items_pushed_mid_upload_survive(self):
+        """2026-12-18: a save wrote the list loaded at the start and deleted items queued meanwhile."""
+        item = published("a", "en", 10)
+        other = published("b", "de", 5)
+
+        def upload_while_someone_queues(*a, **kw):
+            items = json.loads(self.queue.read_text())
+            items.append(other)
+            self.queue.write_text(json.dumps(items))
+            return {"id": "VID"}
+        with mock.patch.object(py, "upload", side_effect=upload_while_someone_queues):
+            self.assertEqual(self.run_one(item), 0)
+        self.assertEqual(self.on_disk("a")["yt_status"], "published")
+        self.assertEqual(self.on_disk("b"), other)
+
+    def test_skit_taken_by_another_run_is_not_uploaded(self):
+        item = published("a", "en", 10)
+        self.queue.write_text(json.dumps([dict(item, yt_status="uploading")]))
+        upload = mock.Mock()
+        with mock.patch.object(py, "upload", upload), self.assertRaises(RuntimeError):
+            py.run_upload(item, False)
+        upload.assert_not_called()
 
     def test_sign_in_failure_touches_nothing(self):
         item = published("a", "en", 10)
         with mock.patch.object(py, "access_token", side_effect=py.YouTubeError("invalid_grant")):
-            self.assertEqual(py.run_upload(item, [item], False), 1)
+            self.assertEqual(self.run_one(item), 1)
         self.assertNotIn("yt_status", item)
         self.assertEqual(self.saved, [])
 

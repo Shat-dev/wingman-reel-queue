@@ -95,18 +95,40 @@ def load() -> list[dict]:
     return json.loads(QUEUE.read_text())
 
 
-def save(items: list[dict], message: str) -> None:
-    QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n")
-    if not COMMIT:
-        return
-    subprocess.run(["git", "-C", str(ROOT), "add", "queue.json"], check=True)
-    subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", message], check=True)
-    for attempt in range(4):
+def save(item: dict, message: str, expect: str | None = None, **fields) -> None:
+    """Set `fields` on `item`, here and in queue.json, then commit and push.
+
+    Never writes a list held in memory: other sessions push new items while a run is busy (a container takes
+    minutes), and on 2026-12-18 writing the list loaded at the start deleted items pushed meanwhile. So each save
+    re-reads queue.json and changes only this item, by id. If the push is refused, it moves to the remote tip and
+    applies the change again on top, rather than rebasing a whole-file write.
+
+    `expect`: the status the item must still have in the fresh file, else nothing is written and this raises.
+    The "publishing" save passes "queued", so an item another run already took is never published twice.
+    """
+    item.update(fields)
+    for attempt in range(5):
+        items = load()
+        fresh = next((i for i in items if i.get("id") == item["id"]), None)
+        if fresh is None:
+            raise RuntimeError(f"{item['id']} is no longer in queue.json; not writing {message!r}")
+        if expect is not None and fresh.get("status") != expect:
+            raise RuntimeError(f"{item['id']} is {fresh.get('status')!r} in queue.json, not {expect!r}; "
+                               f"not writing {message!r}")
+        fresh.update(fields)
+        QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n")
+        if not COMMIT:
+            return
+        subprocess.run(["git", "-C", str(ROOT), "add", "queue.json"], check=True)
+        subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", message], check=True)
         if subprocess.run(["git", "-C", str(ROOT), "push", "-q"]).returncode == 0:
             return
-        # queue_reels.py may have pushed new items meanwhile; they touch other lines.
-        subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase"], check=True)
+        # Someone pushed meanwhile (queue_reels.py, another session). Drop our unpushed commit, take theirs, and
+        # apply this item's change again on the next pass. --keep only touches files that differ, and refuses
+        # rather than overwrite local edits.
         time.sleep(2 * (attempt + 1))
+        subprocess.run(["git", "-C", str(ROOT), "fetch", "-q"], check=True)
+        subprocess.run(["git", "-C", str(ROOT), "reset", "-q", "--keep", "@{u}"], check=True)
     raise RuntimeError("could not push queue.json")
 
 
@@ -142,14 +164,13 @@ def posts_to_instagram(item: dict) -> bool:
     return (item.get("account") or "en") in CONFIG.get("card_instagram_accounts", [])
 
 
-def publish_facebook_only(pick: dict, items: list[dict], acct: dict, dry_run: bool) -> int:
+def publish_facebook_only(pick: dict, acct: dict, dry_run: bool) -> int:
     """A card that skips Instagram. Facebook posts can be deleted, so no "publishing" guard is needed."""
     print(f"{pick['id']}  {acct['label']} Facebook Page only  due {pick['due_at']}")
     if not (pick.get("fb_video_url") and acct["page_id"]):
         err = "facebook-only item has no fb_video_url or the account has no fb_page_id"
         if not dry_run:
-            pick.update(status="failed", error=err)
-            save(items, f"failed: {pick['id']}")
+            save(pick, f"failed: {pick['id']}", status="failed", error=err)
         print(err)
         return 1
     if dry_run:
@@ -157,15 +178,14 @@ def publish_facebook_only(pick: dict, items: list[dict], acct: dict, dry_run: bo
         print("dry run OK: the token can see the Page; nothing posted")
         return 0
     try:
-        pick["fb_video_id"] = post_facebook(pick, acct["page_id"], acct["token"])
+        fb_video_id = post_facebook(pick, acct["page_id"], acct["token"])
     except (GraphError, requests.RequestException) as e:
-        pick.update(status="failed", error=f"facebook: {e}")
-        save(items, f"failed: {pick['id']}")
+        save(pick, f"failed: {pick['id']}", status="failed", error=f"facebook: {e}")
         print(pick["error"])
         return 1
-    pick.update(status="published", published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
-    print(f"  facebook published: {pick['fb_video_id']}")
-    save(items, f"published (facebook only): {pick['id']}")
+    print(f"  facebook published: {fb_video_id}")
+    save(pick, f"published (facebook only): {pick['id']}", fb_video_id=fb_video_id, status="published",
+         published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     return 0
 
 
@@ -253,12 +273,11 @@ def main() -> int:
     except GraphError as e:
         # Mark it failed so one bad item does not block the rest of the queue.
         if not args.dry_run:
-            pick.update(status="failed", error=str(e))
-            save(items, f"failed: {pick['id']}")
+            save(pick, f"failed: {pick['id']}", status="failed", error=str(e))
         print(e)
         return 1
     if not posts_to_instagram(pick):
-        return publish_facebook_only(pick, items, acct, args.dry_run)
+        return publish_facebook_only(pick, acct, args.dry_run)
 
     missing = [k for k, v in (("IG_BUSINESS_ID", acct["ig_id"]), ("FB_PAGE_ID", acct["page_id"])) if not v]
     if missing and acct["key"] == "en":
@@ -275,8 +294,7 @@ def main() -> int:
         if args.dry_run:
             print(f"dry run failed: {e}")
             return 1
-        pick.update(status="failed", error=f"instagram container: {e}")
-        save(items, f"failed: {pick['id']}")
+        save(pick, f"failed: {pick['id']}", status="failed", error=f"instagram container: {e}")
         print(pick["error"])
         return 1
 
@@ -284,35 +302,34 @@ def main() -> int:
         print(f"dry run OK: container {cid} is ready and was NOT published (expires in 24h)")
         return 0
 
-    pick["status"] = "publishing"
-    save(items, f"publishing: {pick['id']}")
+    # Committed and pushed before media_publish, which cannot be undone. Raises (so nothing is published) if the
+    # push fails or the item is no longer "queued" on the remote.
+    save(pick, f"publishing: {pick['id']}", expect="queued", status="publishing")
     try:
         media_id = graph("POST", f"{acct['ig_id']}/media_publish", token=acct["token"], creation_id=cid)["id"]
     except (GraphError, requests.RequestException) as e:
         # A failed call can still have published; leave it for a human.
-        pick["error"] = f"instagram publish call failed, check the account: {e}"
-        save(items, f"check: {pick['id']}")
+        save(pick, f"check: {pick['id']}", error=f"instagram publish call failed, check the account: {e}")
         print(pick["error"])
         return 1
+    done = {}
     try:
-        pick["ig_permalink"] = graph("GET", media_id, token=acct["token"], fields="permalink").get("permalink")
+        done["ig_permalink"] = graph("GET", media_id, token=acct["token"], fields="permalink").get("permalink")
     except GraphError:
         pass
-    pick.update(ig_media_id=media_id, published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
-    print(f"  instagram published: {media_id} {pick.get('ig_permalink', '')}")
+    done.update(ig_media_id=media_id, published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    print(f"  instagram published: {media_id} {done.get('ig_permalink', '')}")
 
     if pick.get("fb_video_url") and acct["page_id"]:
         try:
-            pick["fb_video_id"] = post_facebook(pick, acct["page_id"], acct["token"])
-            print(f"  facebook published: {pick['fb_video_id']}")
+            done["fb_video_id"] = post_facebook(pick, acct["page_id"], acct["token"])
+            print(f"  facebook published: {done['fb_video_id']}")
         except (GraphError, requests.RequestException) as e:
-            pick.update(status="fb_failed", error=f"facebook: {e}")
-            save(items, f"fb failed: {pick['id']}")
+            save(pick, f"fb failed: {pick['id']}", **done, status="fb_failed", error=f"facebook: {e}")
             print(pick["error"])
             return 1
 
-    pick["status"] = "published"
-    save(items, f"published: {pick['id']}")
+    save(pick, f"published: {pick['id']}", **done, status="published")
     return 0
 
 

@@ -83,17 +83,40 @@ def load() -> list[dict]:
     return json.loads(QUEUE.read_text())
 
 
-def save(items: list[dict], message: str) -> None:
-    QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n")
-    if not COMMIT:
-        return
-    subprocess.run(["git", "-C", str(ROOT), "add", "queue.json"], check=True)
-    subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", message], check=True)
-    for attempt in range(4):
+def save(item: dict, message: str, unset: tuple[str, ...] = (), expect_yt: str | None = "any", **fields) -> None:
+    """Set `fields` (and drop `unset`) on `item`, here and in queue.json, then commit and push.
+
+    Re-reads queue.json and changes only this item, by id, never the list loaded at the start: the upload takes
+    minutes, and items other sessions push meanwhile must survive (see publish_due.save, 2026-12-18). If the push
+    is refused it moves to the remote tip and applies the change again.
+
+    `expect_yt`: the yt_status the item must still have in the fresh file (None: no yt_status), else this raises
+    and writes nothing. The "uploading" save passes None, so a skit another run took is never uploaded twice.
+    """
+    item.update(fields)
+    for k in unset:
+        item.pop(k, None)
+    for attempt in range(5):
+        items = load()
+        fresh = next((i for i in items if i.get("id") == item["id"]), None)
+        if fresh is None:
+            raise RuntimeError(f"{item['id']} is no longer in queue.json; not writing {message!r}")
+        if expect_yt != "any" and fresh.get("yt_status") != expect_yt:
+            raise RuntimeError(f"{item['id']} has yt_status {fresh.get('yt_status')!r} in queue.json, "
+                               f"not {expect_yt!r}; not writing {message!r}")
+        fresh.update(fields)
+        for k in unset:
+            fresh.pop(k, None)
+        QUEUE.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n")
+        if not COMMIT:
+            return
+        subprocess.run(["git", "-C", str(ROOT), "add", "queue.json"], check=True)
+        subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", message], check=True)
         if subprocess.run(["git", "-C", str(ROOT), "push", "-q"]).returncode == 0:
             return
-        subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase"], check=True)
         time.sleep(2 * (attempt + 1))
+        subprocess.run(["git", "-C", str(ROOT), "fetch", "-q"], check=True)
+        subprocess.run(["git", "-C", str(ROOT), "reset", "-q", "--keep", "@{u}"], check=True)
     raise RuntimeError("could not push queue.json")
 
 
@@ -328,7 +351,7 @@ def video_url(item: dict) -> str:
     return item.get("yt_video_url") or item.get("fb_video_url") or item["ig_video_url"]
 
 
-def run_upload(item: dict, items: list[dict], dry_run: bool) -> int:
+def run_upload(item: dict, dry_run: bool) -> int:
     key = account_key(item)
     acct = yt_account(key, need_token=not dry_run)
     body = video_body(item, acct, "public")
@@ -345,8 +368,7 @@ def run_upload(item: dict, items: list[dict], dry_run: bool) -> int:
         print(f"YouTube sign-in failed, nothing uploaded: {e}")
         return 1
 
-    item["yt_status"] = "uploading"
-    save(items, f"youtube uploading: {item['id']}")
+    save(item, f"youtube uploading: {item['id']}", expect_yt=None, yt_status="uploading")
     try:
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "reel.mp4"
@@ -355,26 +377,21 @@ def run_upload(item: dict, items: list[dict], dry_run: bool) -> int:
             video = upload(token, body, path)
     except YouTubeError as e:
         if e.reason in WAIT_REASONS:
-            item.pop("yt_status", None)
-            save(items, f"youtube waiting ({e.reason}): {item['id']}")
+            save(item, f"youtube waiting ({e.reason}): {item['id']}", unset=("yt_status",))
             print(f"YouTube says not now ({e.reason}); the skit stays waiting for a later run.")
             return 0
-        item.update(yt_status="failed", yt_error=str(e)[:500])
-        save(items, f"youtube failed: {item['id']}")
+        save(item, f"youtube failed: {item['id']}", yt_status="failed", yt_error=str(e)[:500])
         print(item["yt_error"])
         return 1
     except requests.RequestException as e:
         # The upload may or may not have landed; leave "uploading" for a human, like Instagram's "publishing".
-        item["yt_error"] = f"connection failed mid-upload, check the channel: {e}"[:500]
-        save(items, f"youtube check: {item['id']}")
+        save(item, f"youtube check: {item['id']}", yt_error=f"connection failed mid-upload, check the channel: {e}"[:500])
         print(item["yt_error"])
         return 1
 
-    item.update(yt_status="published", yt_video_id=video["id"],
-                yt_url=f"https://www.youtube.com/shorts/{video['id']}",
-                yt_published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
-    item.pop("yt_error", None)
-    save(items, f"youtube published: {item['id']}")
+    save(item, f"youtube published: {item['id']}", unset=("yt_error",), yt_status="published",
+         yt_video_id=video["id"], yt_url=f"https://www.youtube.com/shorts/{video['id']}",
+         yt_published_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     print(f"  youtube published: {item['yt_url']}")
     return 0
 
@@ -462,7 +479,7 @@ def main() -> int:
     if not item:
         print("youtube: nothing waiting")
         return 0
-    return run_upload(item, items, args.dry_run)
+    return run_upload(item, args.dry_run)
 
 
 if __name__ == "__main__":
