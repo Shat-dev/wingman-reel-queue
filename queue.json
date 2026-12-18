@@ -34085,5 +34085,19 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797606219/reel-queue/yt/skit-maybe-ja--boldpop.mp4",
     "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-21-clera-scan-swap-snacks",
+    "account": "clera",
+    "card": "clera-scan-swap-snacks",
+    "slug": "clera-scan-swap-snacks",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "\"Healthy\" snacks that break you out (only some of them) 🥣🥜 We scanned protein bars, granola and trail mix. Every one that got flagged had a fast glucose sweetener on the label: dextrose, dextrin, corn syrup or tapioca syrup. The ones that passed didn't. Study cited on screen. Scan yours with Clera (link in bio). #acne #acnetips #clearskin #skincare #diet",
+    "due_at": "2026-12-21T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797609003/reel-queue/clera-scan-swap-snacks.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797609003/reel-queue/clera-scan-swap-snacks.mp4",
+    "ig_audio_id": null
   }
 ]
