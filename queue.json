@@ -33741,10 +33741,14 @@
     "mode": "trial",
     "caption": "Make a silly bet, bring her joke back later, laugh when she teases you. Then go back to your friends, and come find her again.\n\nWhich one would you actually try? Be honest 👇\n\nSend this to the friend who still opens with a pickup line.\n\nFollow @app.wingman to flirt at the bar without a single line.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[how to flirt at a bar, flirting without pickup lines, how to flirt with a girl, how to talk to women at a bar, playful flirting, dating confidence, how to talk to women, dating advice for men, how to approach women, social confidence]",
     "due_at": "2026-12-18T09:30-05:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797575314/reel-queue/toon-barflirt3.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797575314/reel-queue/toon-barflirt3.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhF-lMZsGTf/",
+    "ig_media_id": "18193920757412368",
+    "published_at": "2026-12-18T14:34:33+00:00",
+    "fb_video_id": "1039106471957772"
   },
   {
     "id": "2026-12-18-toon-nottrying-de-de",
@@ -33885,37 +33889,5 @@
     "ig_media_id": "18083078039405451",
     "published_at": "2026-12-18T08:03:05+00:00",
     "fb_video_id": "1398937638868529"
-  },
-  {
-    "id": "2026-12-18-skit-dog-geburtstag-de-de",
-    "account": "de",
-    "card": "skit-dog-geburtstag-de",
-    "slug": "skit-dog-geburtstag-de",
-    "kind": "motion",
-    "mode": "page",
-    "caption": "Ihr Hund hat Geburtstag. Feier nicht lauter als er.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der in der Öffentlichkeit zu laut singt.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
-    "due_at": "2026-12-25T09:30+01:00",
-    "status": "queued",
-    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797604429/reel-queue/skit-dog-geburtstag-de.mp4",
-    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797604429/reel-queue/skit-dog-geburtstag-de.mp4",
-    "ig_audio_id": null,
-    "yt_status": "held",
-    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
-  },
-  {
-    "id": "2026-12-18-skit-dog-franzoesisch-de-de",
-    "account": "de",
-    "card": "skit-dog-franzoesisch-de",
-    "slug": "skit-dog-franzoesisch-de",
-    "kind": "motion",
-    "mode": "page",
-    "caption": "Ihr Hund versteht nur Französisch. Du brauchst nur ein Wort.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der nach einem Urlaub in Paris „fließend“ Französisch spricht.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
-    "due_at": "2026-12-25T11:00+01:00",
-    "status": "queued",
-    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797604432/reel-queue/skit-dog-franzoesisch-de.mp4",
-    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797604432/reel-queue/skit-dog-franzoesisch-de.mp4",
-    "ig_audio_id": null,
-    "yt_status": "held",
-    "yt_held": "German dog lane off German YouTube (Arthur, 2026-12-14; PLAYBOOK H15). Delete yt_status and yt_held to upload."
   }
 ]
