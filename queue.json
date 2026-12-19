@@ -34602,5 +34602,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655662/reel-queue/toon-questions.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655662/reel-queue/toon-questions.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-toon-overlooked-de-de",
+    "account": "de",
+    "card": "toon-overlooked-de",
+    "slug": "toon-overlooked-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Dein Handy bleibt in der Tasche, du sagst \"keine Ahnung, erklär's mir\", und du machst die Kleinigkeit, die du versprochen hast. Die meisten Männer lassen alle drei aus.\n\nWas davon machst du schon? Sei ehrlich 👇\n\nSchick das dem Kumpel, der mitten in ihrer Geschichte aufs Handy guckt.\n\nFolge @wingman.app.de und lerne die kleinen Dinge, die ihr auffallen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[was Frauen attraktiv finden, attraktiver werden, Selbstvertrauen beim Dating, Frauen ansprechen, erstes Date Tipps, Dating Tipps für Männer, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-19T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655676/reel-queue/toon-overlooked-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655676/reel-queue/toon-overlooked-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-toon-questions-de-de",
+    "account": "de",
+    "card": "toon-questions-de",
+    "slug": "toon-questions-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Gib ihr zwei Optionen, frag, wie es sich angefühlt hat, frag, was sie denkt. Und lass \"Was machst du so?\". Das hat sie heute schon zehnmal beantwortet.\n\nWelche Frage würdest du zuerst stellen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer mit \"Was machst du so?\" anfängt.\n\nFolge @wingman.app.de und lerne, was du fragen kannst, damit sie weiterredet.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Fragen an eine Frau, Gesprächsthemen, Gespräch am Laufen halten, Frauen ansprechen, Selbstvertrauen beim Dating, erstes Date Fragen, Dating Tipps für Männer, Kennenlernen]",
+    "due_at": "2026-12-19T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655684/reel-queue/toon-questions-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655684/reel-queue/toon-questions-de.mp4",
+    "ig_audio_id": null
   }
 ]
