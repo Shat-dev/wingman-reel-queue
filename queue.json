@@ -34658,5 +34658,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655705/reel-queue/toon-questions-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655705/reel-queue/toon-questions-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-18-toon-overlooked-es-es",
+    "account": "es",
+    "card": "toon-overlooked-es",
+    "slug": "toon-overlooked-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Tu celular se queda en el bolsillo, dices \"ni idea, enséñame\" y cumples lo poquito que dijiste. Casi todos se saltan las tres.\n\n¿Cuál ya haces? Sé honesto 👇\n\nMándaselo al compa que ve su celular a mitad de la historia.\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-19T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655717/reel-queue/toon-overlooked-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655717/reel-queue/toon-overlooked-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-18-toon-questions-es-es",
+    "account": "es",
+    "card": "toon-questions-es",
+    "slug": "toon-questions-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Dale dos opciones, pregúntale cómo se sintió, pregúntale qué opina. Y olvídate de \"¿a qué te dedicas?\". Ya lo contestó toda la noche.\n\n¿Cuál preguntarías primero? Sé honesto 👇\n\nMándaselo al compa que siempre empieza con \"¿a qué te dedicas?\".\n\nSigue a @wingman.app.es para saber qué preguntarle para que quiera seguir platicando.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[preguntas para hacerle a una chica, temas de conversación, cómo mantener una conversación, cómo hablarle a una chica, confianza para ligar, primera cita, consejos de citas para hombres, carisma]",
+    "due_at": "2026-12-19T09:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655722/reel-queue/toon-questions-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655722/reel-queue/toon-questions-es.mp4",
+    "ig_audio_id": null
   }
 ]
