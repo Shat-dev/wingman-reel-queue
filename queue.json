@@ -34851,5 +34851,33 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797675311/reel-queue/repost/bar-act-want--light-5s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797675312/reel-queue/repost/bar-act-want--light-5s.fb.mp4"
+  },
+  {
+    "id": "2026-12-19-skit-dog-leckerli-de-de",
+    "account": "de",
+    "card": "skit-dog-leckerli-de",
+    "slug": "skit-dog-leckerli-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund will deine Leckerlis. Du willst ein Date. Beides geht.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der immer Leckerlis in der Tasche hat.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-26T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797689414/reel-queue/skit-dog-leckerli-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797689414/reel-queue/skit-dog-leckerli-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-skit-dog-gassi-de-de",
+    "account": "de",
+    "card": "skit-dog-gassi-de",
+    "slug": "skit-dog-gassi-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Drei Hunde, null Knoten. Sag ihr, was dir auffällt.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der Hunde lieber mag als Menschen.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-26T11:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797689428/reel-queue/skit-dog-gassi-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797689428/reel-queue/skit-dog-gassi-de.mp4",
+    "ig_audio_id": null
   }
 ]
