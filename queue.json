@@ -34630,5 +34630,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655684/reel-queue/toon-questions-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655684/reel-queue/toon-questions-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-toon-overlooked-fr-fr",
+    "account": "fr",
+    "card": "toon-overlooked-fr",
+    "slug": "toon-overlooked-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ton téléphone reste dans ta poche, tu dis \"aucune idée, explique-moi\", et tu fais le petit truc promis. La plupart des mecs zappent les trois.\n\nTu fais déjà lequel ? Sois honnête 👇\n\nEnvoie ça au pote qui regarde son téléphone en plein milieu de son histoire.\n\nSuis @wingman.app.fr pour apprendre les petits trucs qu'elle remarque.\n\nWingman, c'est l'appli qui fait passer les mecs de \"j'y pense\" à \"j'y vais\".\n\nDeviens le mec qui n'hésite plus, et commence aujourd'hui.\n\nLien en bio.\n\nKeywords:\n[ce que les femmes trouvent attirant, être plus attirant, séduction, confiance en soi, premier rendez-vous, conseils drague, charisme, rencontrer des filles]",
+    "due_at": "2026-12-19T08:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655697/reel-queue/toon-overlooked-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655697/reel-queue/toon-overlooked-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-toon-questions-fr-fr",
+    "account": "fr",
+    "card": "toon-questions-fr",
+    "slug": "toon-questions-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Donne-lui deux options, demande ce qu'elle a ressenti, demande son avis. Et oublie \"tu fais quoi dans la vie\". On lui a demandé toute la soirée.\n\nTu poserais laquelle en premier ? Sois honnête 👇\n\nEnvoie ça au pote qui commence toujours par \"tu fais quoi dans la vie\".\n\nSuis @wingman.app.fr pour savoir quoi demander pour qu'elle ait envie de continuer.\n\nWingman, c'est l'appli qui fait passer les mecs de \"j'y pense\" à \"j'y vais\".\n\nDeviens le mec qui n'hésite plus, et commence aujourd'hui.\n\nLien en bio.\n\nKeywords:\n[questions à poser à une fille, sujets de conversation, relancer une conversation, aborder une fille, séduction, confiance en soi, premier rendez-vous, charisme]",
+    "due_at": "2026-12-19T10:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655705/reel-queue/toon-questions-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797655705/reel-queue/toon-questions-fr.mp4",
+    "ig_audio_id": null
   }
 ]
