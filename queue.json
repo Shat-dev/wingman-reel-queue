@@ -35677,5 +35677,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737117/reel-queue/toon-feelsafe2.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737117/reel-queue/toon-feelsafe2.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-20-toon-overlooked4-de-de",
+    "account": "de",
+    "card": "toon-overlooked4-de",
+    "slug": "toon-overlooked4-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Du weißt deine Bestellung, bevor der Barkeeper da ist, du lachst, wenn du verlierst, und du lässt den Spiegel links liegen. Die meisten Männer verpassen alle drei.\n\nWas davon machst du schon? Sei ehrlich 👇\n\nSchick das dem Kumpel, der in jeden Spiegel in der Bar guckt.\n\nFolge @wingman.app.de und lerne die kleinen Dinge, die ihr auffallen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[was Frauen attraktiv finden, attraktiver werden, Selbstvertrauen beim Dating, Frauen ansprechen, erstes Date Tipps, Dating Tipps für Männer, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-20T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737128/reel-queue/toon-overlooked4-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737128/reel-queue/toon-overlooked4-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-20-toon-feelsafe2-de-de",
+    "account": "de",
+    "card": "toon-feelsafe2-de",
+    "slug": "toon-feelsafe2-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie sagt nein, und du sagst \"okay\". Sie erwähnt ihren Freund, und du quatschst zu Ende. Du lächelst den Barkeeper genauso an wie sie. Bei so einem Mann fühlt sie sich sicher.\n\nWelcher bist du? Sei ehrlich 👇\n\nSchick das dem Kumpel, der sie noch dreimal zum Tanzen fragt.\n\nFolge @wingman.app.de und lerne die kleinen Dinge, die ihr auffallen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[was Frauen attraktiv finden, attraktiver werden, Selbstvertrauen beim Dating, Frauen ansprechen, erstes Date Tipps, Dating Tipps für Männer, Ausstrahlung, Kennenlernen]",
+    "due_at": "2026-12-20T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737135/reel-queue/toon-feelsafe2-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737135/reel-queue/toon-feelsafe2-de.mp4",
+    "ig_audio_id": null
   }
 ]
