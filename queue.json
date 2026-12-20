@@ -35733,5 +35733,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737151/reel-queue/toon-feelsafe2-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737151/reel-queue/toon-feelsafe2-fr.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-toon-overlooked4-es-es",
+    "account": "es",
+    "card": "toon-overlooked4-es",
+    "slug": "toon-overlooked4-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sabes qué vas a pedir antes de que llegue el bartender, te ríes cuando pierdes y te olvidas del espejo. Casi todos fallan en las tres.\n\n¿Cuál ya haces? Sé honesto 👇\n\nMándaselo al compa que se mira en todos los espejos del bar.\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-19T22:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737161/reel-queue/toon-overlooked4-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737161/reel-queue/toon-overlooked4-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-19-toon-feelsafe2-es-es",
+    "account": "es",
+    "card": "toon-feelsafe2-es",
+    "slug": "toon-feelsafe2-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ella dice que no y tú dices \"va, está bien\". Menciona a su novio y terminas la plática. Le sonríes al bartender igual que a ella. Con ese hombre se siente segura.\n\n¿Cuál eres tú? Sé honesto 👇\n\nMándaselo al compa que le pide bailar tres veces más.\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-20T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737167/reel-queue/toon-feelsafe2-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737167/reel-queue/toon-feelsafe2-es.mp4",
+    "ig_audio_id": null
   }
 ]
