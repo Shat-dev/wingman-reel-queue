@@ -35761,5 +35761,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737167/reel-queue/toon-feelsafe2-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737167/reel-queue/toon-feelsafe2-es.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-20-toon-overlooked4-ja-ja",
+    "account": "ja",
+    "card": "toon-overlooked4-ja",
+    "slug": "toon-overlooked4-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "バーテンが来る前に注文を決める、負けても笑う、鏡を見ない。ほとんどの男はこの3つを見落としてる。\n\nもうできてるのはどれ？正直にどうぞ👇\n\nバーの鏡を全部チェックする友達に送ってあげて。\n\n@wingman.app.jp をフォローして、彼女が気づく小さなことを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, モテる男の特徴, 女性が惹かれる, 話しかけ方, デート, 自信, モテる方法, 出会い, 恋愛アドバイス]",
+    "due_at": "2026-12-20T14:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737176/reel-queue/toon-overlooked4-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737176/reel-queue/toon-overlooked4-ja.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-20-toon-feelsafe2-ja-ja",
+    "account": "ja",
+    "card": "toon-feelsafe2-ja",
+    "slug": "toon-feelsafe2-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "「踊らない」と言われたら「了解」。彼氏の話が出ても最後まで話す。バーテンにも彼女と同じ笑顔。彼女が安心できるのは、そういう男。\n\nあなたはどっち？正直にどうぞ👇\n\n3回も「踊ろうよ」って言う友達に送ってあげて。\n\n@wingman.app.jp をフォローして、彼女が気づく小さなことを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, モテる男の特徴, 女性が惹かれる, 話しかけ方, デート, 自信, モテる方法, 出会い, 恋愛アドバイス]",
+    "due_at": "2026-12-20T15:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737184/reel-queue/toon-feelsafe2-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797737184/reel-queue/toon-feelsafe2-ja.mp4",
+    "ig_audio_id": null
   }
 ]
