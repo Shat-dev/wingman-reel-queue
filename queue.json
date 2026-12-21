@@ -36628,5 +36628,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797821785/reel-queue/skit-one-word-es--smooth.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797821785/reel-queue/skit-one-word-es--smooth.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-21-skit-like-a-date-ja--nuit-ja",
+    "account": "ja",
+    "card": "skit-like-a-date-ja--nuit",
+    "slug": "skit-like-a-date-ja--nuit",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "「それってデート？」と聞かれた。ごまかさないで。\n\nあなたはどのレベル？正直に👇\n\nいつも「友達として」って言う友達に送ろう。\n\n@wingman.app.jp をフォローして、ごまかさずにデートに誘う方法を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-24T07:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797821801/reel-queue/skit-like-a-date-ja--nuit.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797821801/reel-queue/skit-like-a-date-ja--nuit.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-21-skit-compliment-jacket-ja--25d-ja",
+    "account": "ja",
+    "card": "skit-compliment-jacket-ja--25d",
+    "slug": "skit-compliment-jacket-ja--25d",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "褒めるなら、見た目より彼女が選んだものを。\n\nあなたはどのレベル？正直に👇\n\n褒め言葉がいつも重すぎる友達に送ろう。\n\n@wingman.app.jp をフォローして、ちゃんと届く褒め方を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-24T12:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797821819/reel-queue/skit-compliment-jacket-ja--25d.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797821819/reel-queue/skit-compliment-jacket-ja--25d.mp4",
+    "ig_audio_id": null
   }
 ]
