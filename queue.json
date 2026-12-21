@@ -36744,5 +36744,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797822190/reel-queue/sync-group-black-v12-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797822190/reel-queue/sync-group-black-v12-ja.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-20-toon-sayyes-es-es",
+    "account": "es",
+    "card": "toon-sayyes-es",
+    "slug": "toon-sayyes-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ella dice que sí cuando ya se la está pasando bien, cuando tienen algo en común y cuando sabe que estarías bien con un no.\n\n¿Cuál de las tres te cuesta más? Sé honesto 👇\n\nMándaselo al compa que pregunta \"¿quieres repetirlo?\" con miedo.\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-20T22:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797822217/reel-queue/toon-sayyes-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797822217/reel-queue/toon-sayyes-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-20-toon-feelsafe3-es-es",
+    "account": "es",
+    "card": "toon-feelsafe3-es",
+    "slug": "toon-feelsafe3-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Deja que ella te toque primero. Habla bien de tus ex. No le preguntes su calle. Así se relaja contigo.\n\n¿Cuál de las tres te faltaba? Sé honesto 👇\n\nMándaselo al compa que dice que todas sus ex estaban locas.\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-21T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797822222/reel-queue/toon-feelsafe3-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797822222/reel-queue/toon-feelsafe3-es.mp4",
+    "ig_audio_id": null
   }
 ]
