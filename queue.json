@@ -36851,5 +36851,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797824144/reel-queue/skit-party.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797824144/reel-queue/skit-party.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-21-skit-dog-sitter-de-de",
+    "account": "de",
+    "card": "skit-dog-sitter-de",
+    "slug": "skit-dog-sitter-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Der Hund ist nicht mal ihrer. Egal. Mach was draus.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der lieber mit dem Hund redet als mit ihr.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-28T12:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797824151/reel-queue/skit-dog-sitter-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797824151/reel-queue/skit-dog-sitter-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-21-skit-dog-sonntag-de-de",
+    "account": "de",
+    "card": "skit-dog-sonntag-de",
+    "slug": "skit-dog-sonntag-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sonntagmorgen, Jogginghose, Hund. Der beste Moment zum Ansprechen.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der sonntags um sieben schon joggt.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-28T14:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797824154/reel-queue/skit-dog-sonntag-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797824154/reel-queue/skit-dog-sonntag-de.mp4",
+    "ig_audio_id": null
   }
 ]
