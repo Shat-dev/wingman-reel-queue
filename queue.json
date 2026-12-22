@@ -38283,5 +38283,47 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797934516/reel-queue/repost/bars--navy-6s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797934517/reel-queue/repost/bars--navy-6s.fb.mp4"
+  },
+  {
+    "id": "2026-12-22-skit-dog-trichter-de-de",
+    "account": "de",
+    "card": "skit-dog-trichter-de",
+    "slug": "skit-dog-trichter-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund trägt einen Trichter. Du rufst rein. Schlechte Idee.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der auch in den Trichter rufen würde.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-29T17:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797935420/reel-queue/skit-dog-trichter-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797935420/reel-queue/skit-dog-trichter-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-22-skit-dog-winzig-de-de",
+    "account": "de",
+    "card": "skit-dog-winzig-de",
+    "slug": "skit-dog-winzig-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Drei Kilo Hund. Und er hat trotzdem Angst.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der vor jedem Chihuahua die Straßenseite wechselt.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-29T18:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797935424/reel-queue/skit-dog-winzig-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797935424/reel-queue/skit-dog-winzig-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-22-skit-dog-friseur-de-de",
+    "account": "de",
+    "card": "skit-dog-friseur-de",
+    "slug": "skit-dog-friseur-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Frisch vom Friseur, mit Schleife. Und er riecht dran.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der beim Flirten immer zu viele Fragen stellt.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-29T20:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797935427/reel-queue/skit-dog-friseur-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797935427/reel-queue/skit-dog-friseur-de.mp4",
+    "ig_audio_id": null
   }
 ]
