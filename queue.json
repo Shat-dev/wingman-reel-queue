@@ -38357,5 +38357,47 @@
     "ig_audio_id": null,
     "yt_status": "held",
     "yt_held": "Dog skits off YouTube (PLAYBOOK L11). Delete yt_status and yt_held to upload."
+  },
+  {
+    "id": "2026-12-23-clera-acne-swaps",
+    "account": "clera",
+    "card": "clera-acne-swaps",
+    "slug": "clera-acne-swaps",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "4 food swaps if you have acne, according to science 🥣🍵🫐🥛 Frosted cereal for oats, soda for green tea, milk chocolate for blueberries, and skim milk for almond milk. High-spike diets, sugary drinks and milk have all been linked to acne. Studies cited on screen. Not sure what to swap? Scan it with Clera (link in bio). #acne #acnetips #clearskin #skincare #diet",
+    "due_at": "2026-12-23T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797943277/reel-queue/clera-acne-swaps.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797943277/reel-queue/clera-acne-swaps.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-24-clera-acne-foods-2",
+    "account": "clera",
+    "card": "clera-acne-foods-2",
+    "slug": "clera-acne-foods-2",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "4 more foods that can calm acne, according to science 🍵🍄🌰🥬 Antioxidants from green tea, vitamin D from mushrooms left in the sun, selenium from Brazil nuts (one is enough), and vitamin A from spinach. The green tea and vitamin D trials used supplements. Studies cited on screen. Not sure what's in your food? Scan it with Clera (link in bio). #acne #acnetips #clearskin #skincare #diet",
+    "due_at": "2026-12-24T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797943276/reel-queue/clera-acne-foods-2.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797943276/reel-queue/clera-acne-foods-2.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-26-clera-acne-eat-in-a-day",
+    "account": "clera",
+    "card": "clera-acne-eat-in-a-day",
+    "slug": "clera-acne-eat-in-a-day",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "What to eat in a day if you have acne, according to science 🥣🍲🎃🐟 Oats with almond milk for breakfast, lentils for lunch, pumpkin seeds as a snack, and salmon for dinner. The omega-3 trial used capsules. Studies cited on screen. Want to check your own meals? Scan them with Clera (link in bio). #acne #acnetips #clearskin #skincare #diet",
+    "due_at": "2026-12-26T07:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797943276/reel-queue/clera-acne-eat-in-a-day.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797943276/reel-queue/clera-acne-eat-in-a-day.mp4",
+    "ig_audio_id": null
   }
 ]
