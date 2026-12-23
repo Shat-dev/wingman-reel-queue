@@ -38915,7 +38915,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989804/reel-queue/skit-dog-rasse-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989804/reel-queue/skit-dog-rasse-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "Dog skits off YouTube (PLAYBOOK L11). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-23-skit-dog-doener-de-de",
@@ -38929,7 +38931,9 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989808/reel-queue/skit-dog-doener-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989808/reel-queue/skit-dog-doener-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "Dog skits off YouTube (PLAYBOOK L11). Delete yt_status and yt_held to upload."
   },
   {
     "id": "2026-12-23-skit-dog-neujahr-de-de",
@@ -38943,6 +38947,8 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989811/reel-queue/skit-dog-neujahr-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989811/reel-queue/skit-dog-neujahr-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "yt_status": "held",
+    "yt_held": "Dog skits off YouTube (PLAYBOOK L11). Delete yt_status and yt_held to upload."
   }
 ]
