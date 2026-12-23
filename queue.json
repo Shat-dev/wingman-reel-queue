@@ -38950,5 +38950,33 @@
     "ig_audio_id": null,
     "yt_status": "held",
     "yt_held": "Dog skits off YouTube (PLAYBOOK L11). Delete yt_status and yt_held to upload."
+  },
+  {
+    "id": "2026-12-22-toon-feelsafe-es-es",
+    "account": "es",
+    "card": "toon-feelsafe-es",
+    "slug": "toon-feelsafe-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "No subas la voz. Déjala pedir sus tragos. Propón un café de día. Y la noche termina cuando ella quiere.\n\n¿Cuál de las tres te faltaba? Sé honesto 👇\n\nMándaselo al compa que siempre dice \"ándale, es temprano\".\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-22T20:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989836/reel-queue/toon-feelsafe-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989836/reel-queue/toon-feelsafe-es.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-22-toon-makeamove-es-es",
+    "account": "es",
+    "card": "toon-makeamove-es",
+    "slug": "toon-makeamove-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Espera un silencio. Si ella se acerca, acércate. Llega a la mitad y detente. Ella decide.\n\n¿Tú te congelas o te avientas de más? Sé honesto 👇\n\nMándaselo al compa que se congela justo en ese momento.\n\nSigue a @wingman.app.es para aprender los detalles que ella sí nota.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[qué les atrae a las mujeres, cómo ser más atractivo, confianza para ligar, primera cita consejos, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-22T22:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989842/reel-queue/toon-makeamove-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1797989842/reel-queue/toon-makeamove-es.mp4",
+    "ig_audio_id": null
   }
 ]
