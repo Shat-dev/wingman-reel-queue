@@ -40331,5 +40331,47 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132692/reel-queue/skit-compliment.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132692/reel-queue/skit-compliment.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-24-skit-dog-tauben-de-de",
+    "account": "de",
+    "card": "skit-dog-tauben-de",
+    "slug": "skit-dog-tauben-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Null zu zwölf für die Tauben. Sag einfach, was du siehst.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der selbst mitjagen würde.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-30T07:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132700/reel-queue/skit-dog-tauben-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132700/reel-queue/skit-dog-tauben-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-24-skit-dog-eichhoernchen-de-de",
+    "account": "de",
+    "card": "skit-dog-eichhoernchen-de",
+    "slug": "skit-dog-eichhoernchen-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Das Eichhörnchen lacht ihn aus. Und du hast deinen ersten Satz.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der den Baum anbellen würde.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-30T11:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132703/reel-queue/skit-dog-eichhoernchen-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132703/reel-queue/skit-dog-eichhoernchen-de.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-24-skit-dog-schuh-de-de",
+    "account": "de",
+    "card": "skit-dog-schuh-de",
+    "slug": "skit-dog-schuh-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihr Hund hat dein Bein markiert. Besser wird der Einstieg nicht.\n\nWelches Level wärst du gewesen? Sei ehrlich 👇\n\nSchick das dem Kumpel, der gleich den Anwalt rufen würde.\n\nFolge @wingman.app.de und lerne, eine Frau mit Hund anzusprechen.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2026-12-30T14:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132706/reel-queue/skit-dog-schuh-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798132706/reel-queue/skit-dog-schuh-de.mp4",
+    "ig_audio_id": null
   }
 ]
