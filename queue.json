@@ -40787,5 +40787,20 @@
     "ig_media_id": "18111770645336302",
     "published_at": "2026-12-24T21:34:03+00:00",
     "fb_video_id": "1535816848458195"
+  },
+  {
+    "id": "repost-2026-12-24-remember-after--light-5s",
+    "account": "en",
+    "card": "remember-after--light-5s",
+    "slug": "remember-after",
+    "kind": "repost",
+    "style": "light",
+    "seconds": 5,
+    "mode": "trial",
+    "caption": "Not your job. Not the line you were proud of. This is what's still there the next morning.\n\nFollow @app.wingman to learn what sticks after a conversation, and what doesn't.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2026-12-31T16:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798150510/reel-queue/repost/remember-after--light-5s.ig.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798150512/reel-queue/repost/remember-after--light-5s.fb.mp4"
   }
 ]
