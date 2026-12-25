@@ -41650,5 +41650,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798181628/reel-queue/yt/skit-tease-ja--boldpop.mp4",
     "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-25-sync-firstdate-de-de",
+    "account": "de",
+    "card": "sync-firstdate-de",
+    "slug": "sync-firstdate-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie fragt nach deinen Hobbys. Erfinde keinen schwarzen Gurt. Frag nach ihren.\n\nWelches Level warst du bei deinem letzten ersten Date? Sei ehrlich 👇\n\nSchick das dem Kumpel, der bei seinen Hobbys flunkert.\n\nFolge @wingman.app.de und lerne, wie ein erstes Date locker bleibt.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2027-01-01T09:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185205/reel-queue/sync-firstdate-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185205/reel-queue/sync-firstdate-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185210/reel-queue/yt/sync-firstdate-de--smooth.mp4",
+    "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-25-sync-fine-de-de",
+    "account": "de",
+    "card": "sync-fine-de",
+    "slug": "sync-fine-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Sie sagt „alles gut“. Glaub ihr nicht aufs Wort. Frag, was sie braucht.\n\nWelches Level warst du, als sie das letzte Mal „alles gut“ gesagt hat? Sei ehrlich 👇\n\nSchick das dem Kumpel, der „ach so, okay“ sagt und weiterfährt.\n\nFolge @wingman.app.de und lerne, was du sagst, wenn sie still wird.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2027-01-01T11:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185213/reel-queue/sync-fine-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185213/reel-queue/sync-fine-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185217/reel-queue/yt/sync-fine-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
