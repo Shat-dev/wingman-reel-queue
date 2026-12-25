@@ -41288,5 +41288,31 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798179743/reel-queue/skit-tease.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798179743/reel-queue/skit-tease.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-25-sync-firstdate",
+    "card": "sync-firstdate",
+    "slug": "sync-firstdate",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "She asks about your hobbies. Don't fake a black belt. Ask about hers.\n\nWhich level were you on your last first date? Be honest 👇\n\nSend this to the friend who lies about his hobbies.\n\nFollow @app.wingman to learn how to keep a first date easy.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2027-01-01T09:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798180193/reel-queue/sync-firstdate.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798180193/reel-queue/sync-firstdate.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-25-sync-fine",
+    "card": "sync-fine",
+    "slug": "sync-fine",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "She says she's fine. Don't take her word for it. Ask what she needs.\n\nWhich level were you the last time she said \"I'm fine\"? Be honest 👇\n\nSend this to the friend who says \"oh, okay\" and keeps driving.\n\nFollow @app.wingman to learn what to say when she goes quiet.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2027-01-01T10:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798180197/reel-queue/sync-fine.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798180197/reel-queue/sync-fine.mp4",
+    "ig_audio_id": null
   }
 ]
