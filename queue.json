@@ -41682,5 +41682,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185217/reel-queue/yt/sync-fine-de--smooth.mp4",
     "yt_look": "smooth"
+  },
+  {
+    "id": "2026-12-25-sync-firstdate-fr-fr",
+    "account": "fr",
+    "card": "sync-firstdate-fr",
+    "slug": "sync-firstdate-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle te demande tes passions. T'invente pas une ceinture noire. Demande-lui les siennes.\n\nT'étais à quel niveau à ton dernier premier rencard ? Sois honnête 👇\n\nEnvoie ça au pote qui ment sur ses passions.\n\nSuis @wingman.app.fr pour apprendre à garder un premier rencard simple.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-30T21:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185224/reel-queue/sync-firstdate-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185224/reel-queue/sync-firstdate-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185229/reel-queue/yt/sync-firstdate-fr--coach.mp4",
+    "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-25-sync-fine-fr-fr",
+    "account": "fr",
+    "card": "sync-fine-fr",
+    "slug": "sync-fine-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle dit « tout va bien ». La crois pas sur parole. Demande-lui ce dont elle a besoin.\n\nT'étais à quel niveau la dernière fois qu'elle a dit « tout va bien » ? Sois honnête 👇\n\nEnvoie ça au pote qui répond « ah, d'accord » et continue de conduire.\n\nSuis @wingman.app.fr pour apprendre quoi dire quand elle se tait.\n\nWingman, c'est l'appli qui fait passer les hommes de \"j'y pense\" à \"j'y vais\".\n\nDeviens l'homme qui n'hésite pas et passe à l'action dès aujourd'hui.\n\nLien en bio.\n\nMots-clés :\n[confiance en soi, aborder une femme, séduction, conseils drague, parler aux femmes, confiance en drague, conversation avec une femme, conseils pour hommes, rencontres, charisme]",
+    "due_at": "2026-12-31T08:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185232/reel-queue/sync-fine-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185232/reel-queue/sync-fine-fr.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185236/reel-queue/yt/sync-fine-fr--coach.mp4",
+    "yt_look": "coach"
   }
 ]
