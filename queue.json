@@ -41778,5 +41778,18 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185278/reel-queue/yt/sync-fine-ja--boldpop.mp4",
     "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-25-sync-parents",
+    "card": "sync-parents",
+    "slug": "sync-parents",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "Her mom asks if you like the food. Don't lie about it. Ask her to teach you how to make it.\n\nWhich level were you the first time you met her parents? Be honest 👇\n\nSend this to the friend who is about to meet her parents.\n\nFollow @app.wingman to learn what to say at her parents' table.\n\nWingman is the app that gets men from thinking about it to actually walking over.\n\nBecome the man that doesn't hesitate and takes action today\n\nLink in bio.\n\nKeywords:\n[dating confidence, how to talk to women, better conversations with women, dating skills for men, modern dating advice, how to approach women, social confidence for men, dating communication skills, relationship communication, how to be better at dating, confidence in dating, dating advice for men]",
+    "due_at": "2027-01-01T12:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185649/reel-queue/sync-parents.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185649/reel-queue/sync-parents.mp4",
+    "ig_audio_id": null
   }
 ]
