@@ -41795,5 +41795,21 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185649/reel-queue/sync-parents.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185649/reel-queue/sync-parents.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-25-sync-parents-de-de",
+    "account": "de",
+    "card": "sync-parents-de",
+    "slug": "sync-parents-de",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Ihre Mutter fragt, ob's dir schmeckt. Lüg nicht. Frag sie, wie man es kocht.\n\nWelches Level warst du, als du ihre Eltern zum ersten Mal getroffen hast? Sei ehrlich 👇\n\nSchick das dem Kumpel, der bald ihre Eltern kennenlernt.\n\nFolge @wingman.app.de und lerne, was du am Tisch ihrer Eltern sagst.\n\nWingman ist die App, die Männer vom Drüber-Nachdenken dazu bringt, wirklich hinzugehen.\n\nWerde der Mann, der nicht zögert, und fang heute an.\n\nLink in der Bio.\n\nKeywords:\n[Selbstvertrauen beim Dating, Frauen ansprechen, Gespräche mit Frauen, Flirten lernen, Dating Tipps für Männer, selbstbewusst flirten, Ausstrahlung, Körpersprache beim Flirten, Dating Coach, Kennenlernen]",
+    "due_at": "2027-01-01T14:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187311/reel-queue/sync-parents-de.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187311/reel-queue/sync-parents-de.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187316/reel-queue/yt/sync-parents-de--smooth.mp4",
+    "yt_look": "smooth"
   }
 ]
