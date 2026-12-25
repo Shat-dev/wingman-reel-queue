@@ -41157,5 +41157,19 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798179329/reel-queue/sync-pagenine-v5-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798179329/reel-queue/sync-pagenine-v5-ja.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-25-toon-flirt3-es-es",
+    "account": "es",
+    "card": "toon-flirt3-es",
+    "slug": "toon-flirt3-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Una frase que no sea de amigo. Y luego sigues como si nada.\n\n¿Tú la dices, o te quedas en amable? Sé honesto 👇\n\nMándaselo al compa que se queda esperando a ver si funcionó.\n\nSigue a @wingman.app.es para aprender a coquetear sin que se vuelva raro.\n\nWingman es la app que lleva a los hombres de pensarlo a de verdad acercarse.\n\nConviértete en el hombre que no duda, y empieza hoy.\n\nLink en la bio.\n\nKeywords:\n[cómo coquetear, cómo ligar, cómo hablarle a una mujer, confianza para ligar, consejos de citas para hombres, carisma, conocer mujeres]",
+    "due_at": "2026-12-25T08:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798179363/reel-queue/toon-flirt3-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798179363/reel-queue/toon-flirt3-es.mp4",
+    "ig_audio_id": null
   }
 ]
