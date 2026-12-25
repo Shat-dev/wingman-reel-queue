@@ -41714,5 +41714,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185236/reel-queue/yt/sync-fine-fr--coach.mp4",
     "yt_look": "coach"
+  },
+  {
+    "id": "2026-12-25-sync-firstdate-es-es",
+    "account": "es",
+    "card": "sync-firstdate-es",
+    "slug": "sync-firstdate-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Te pregunta por tus hobbies. No te inventes una cinta negra. Pregúntale por los suyos.\n\n¿En qué nivel estuviste en tu última primera cita? Sé honesto 👇\n\nMándale esto al amigo que miente sobre sus hobbies.\n\nSigue a @wingman.app.es para aprender a llevar una primera cita con calma.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-30T19:00-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185247/reel-queue/sync-firstdate-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185247/reel-queue/sync-firstdate-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185252/reel-queue/yt/sync-firstdate-es--25d.mp4",
+    "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-25-sync-fine-es-es",
+    "account": "es",
+    "card": "sync-fine-es",
+    "slug": "sync-fine-es",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Dice \"estoy bien\". No le creas a la primera. Pregúntale qué necesita.\n\n¿En qué nivel estuviste la última vez que dijo \"estoy bien\"? Sé honesto 👇\n\nMándale esto al amigo que dice \"ah, ok\" y sigue manejando.\n\nSigue a @wingman.app.es para aprender qué decir cuando ella se queda callada.\n\nWingman es la app que lleva a los hombres de pensarlo a acercarse de verdad.\n\nConviértete en el hombre que no duda y actúa hoy.\n\nLink en la bio.\n\nPalabras clave:\n[confianza para ligar, cómo hablarle a una mujer, cómo acercarse a una mujer, consejos de citas para hombres, seguridad en ti mismo, ligar en persona, conversación con mujeres, carisma, citas, habilidades sociales]",
+    "due_at": "2026-12-30T20:30-06:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185255/reel-queue/sync-fine-es.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185255/reel-queue/sync-fine-es.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185258/reel-queue/yt/sync-fine-es--25d.mp4",
+    "yt_look": "25d"
   }
 ]
