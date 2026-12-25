@@ -41843,5 +41843,21 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187339/reel-queue/yt/sync-parents-es--25d.mp4",
     "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-25-sync-parents-ja-ja",
+    "account": "ja",
+    "card": "sync-parents-ja",
+    "slug": "sync-parents-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "彼女のお母さんに「お口に合う？」と聞かれたら、嘘はつかないで。作り方を聞いてみよう。\n\n初めて彼女の両親に会ったとき、あなたはどのレベルだった？正直にどうぞ👇\n\nもうすぐ彼女の両親に会う友達に送ってあげて。\n\n@wingman.app.jp をフォローして、彼女の実家での一言を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-31T12:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187346/reel-queue/sync-parents-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187346/reel-queue/sync-parents-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798187351/reel-queue/yt/sync-parents-ja--boldpop.mp4",
+    "yt_look": "boldpop"
   }
 ]
