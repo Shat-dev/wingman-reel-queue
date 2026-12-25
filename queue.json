@@ -41746,5 +41746,37 @@
     "ig_audio_id": null,
     "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185258/reel-queue/yt/sync-fine-es--25d.mp4",
     "yt_look": "25d"
+  },
+  {
+    "id": "2026-12-25-sync-firstdate-ja-ja",
+    "account": "ja",
+    "card": "sync-firstdate-ja",
+    "slug": "sync-firstdate-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "趣味を聞かれたら、黒帯のウソはいらない。彼女の趣味を聞こう。\n\nこの前の初デート、あなたはどのレベルだった？正直にどうぞ👇\n\n趣味を盛っちゃう友達に送ってあげて。\n\n@wingman.app.jp をフォローして、初デートを自然に楽しむコツを身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-30T21:00+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185265/reel-queue/sync-firstdate-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185265/reel-queue/sync-firstdate-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185270/reel-queue/yt/sync-firstdate-ja--boldpop.mp4",
+    "yt_look": "boldpop"
+  },
+  {
+    "id": "2026-12-25-sync-fine-ja-ja",
+    "account": "ja",
+    "card": "sync-fine-ja",
+    "slug": "sync-fine-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "「大丈夫」と言われても、そのまま信じないで。何をしてほしいか聞こう。\n\nこの前「大丈夫」と言われたとき、あなたはどのレベルだった？正直にどうぞ👇\n\n「あ、そっか」で運転を続けちゃう友達に送ってあげて。\n\n@wingman.app.jp をフォローして、彼女が黙ったときの一言を身につけよう。\n\nWingmanは、「話しかけたいな」を「話しかけた」に変えるアプリ。\n\n迷わず動ける男に、今日からなろう。\n\nリンクはプロフィールから。\n\nキーワード:\n[恋愛, 会話術, 話しかけ方, 女性との会話, 自信, モテる方法, 出会い, コミュニケーション, 恋愛アドバイス, 男磨き]",
+    "due_at": "2026-12-31T07:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185274/reel-queue/sync-fine-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185274/reel-queue/sync-fine-ja.mp4",
+    "ig_audio_id": null,
+    "yt_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798185278/reel-queue/yt/sync-fine-ja--boldpop.mp4",
+    "yt_look": "boldpop"
   }
 ]
