@@ -43046,5 +43046,18 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798452920/reel-queue/repost/overlooked--light-6s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798452921/reel-queue/repost/overlooked--light-6s.fb.mp4"
+  },
+  {
+    "id": "2026-12-28-skit-new-laundry",
+    "card": "skit-new-laundry",
+    "slug": "skit-new-laundry",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "She said skip the tacos. Which level are you? 👇",
+    "due_at": "2026-12-29T11:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473385/reel-queue/skit-new-laundry.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473385/reel-queue/skit-new-laundry.mp4",
+    "ig_audio_id": null
   }
 ]
