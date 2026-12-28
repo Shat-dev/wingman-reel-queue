@@ -43108,5 +43108,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474612/reel-queue/skit-new-grocery-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474612/reel-queue/skit-new-grocery-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-28-skit-new-laundry-fr-fr",
+    "account": "fr",
+    "card": "skit-new-laundry-fr",
+    "slug": "skit-new-laundry-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Il proposait des tacos. Elle avait une meilleure idée. T'es à quel niveau ? 👇",
+    "due_at": "2026-12-30T18:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474623/reel-queue/skit-new-laundry-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474623/reel-queue/skit-new-laundry-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-28-skit-new-grocery-fr-fr",
+    "account": "fr",
+    "card": "skit-new-grocery-fr",
+    "slug": "skit-new-grocery-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Il a vu un signe dans une patate, et ça a marché. T'es à quel niveau ? 👇",
+    "due_at": "2026-12-31T12:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474631/reel-queue/skit-new-grocery-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474631/reel-queue/skit-new-grocery-fr.mp4",
+    "ig_audio_id": null
   }
 ]
