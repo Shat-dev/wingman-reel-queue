@@ -43059,5 +43059,18 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473385/reel-queue/skit-new-laundry.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473385/reel-queue/skit-new-laundry.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2026-12-28-skit-new-grocery",
+    "card": "skit-new-grocery",
+    "slug": "skit-new-grocery",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "He took a potato as a sign, and it worked. Which level are you? 👇",
+    "due_at": "2026-12-29T17:30-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473392/reel-queue/skit-new-grocery.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473392/reel-queue/skit-new-grocery.mp4",
+    "ig_audio_id": null
   }
 ]
