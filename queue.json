@@ -43372,10 +43372,14 @@
     "mode": "trial",
     "caption": "He took a potato as a sign, and it worked. Which level are you? 👇",
     "due_at": "2026-12-29T17:30-05:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473392/reel-queue/skit-new-grocery.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473392/reel-queue/skit-new-grocery.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhjKTF7h6pZ/",
+    "ig_media_id": "18085914224724413",
+    "published_at": "2026-12-29T22:34:59+00:00",
+    "fb_video_id": "1230552709643107"
   },
   {
     "id": "2026-12-28-skit-new-laundry-de-de",
