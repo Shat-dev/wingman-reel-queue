@@ -43281,10 +43281,14 @@
     "mode": "page",
     "caption": "She said skip the tacos. Which level are you? 👇",
     "due_at": "2026-12-29T11:00-05:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473385/reel-queue/skit-new-laundry.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798473385/reel-queue/skit-new-laundry.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhidrzxBfHR/",
+    "ig_media_id": "18664771339028047",
+    "published_at": "2026-12-29T16:04:52+00:00",
+    "fb_video_id": "2639447519852576"
   },
   {
     "id": "2026-12-28-skit-new-grocery",
