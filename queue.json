@@ -43530,10 +43530,14 @@
     "mode": "page",
     "caption": "タコスに誘ったら、もっといい返事が来た。あなたはどのレベル？👇",
     "due_at": "2026-12-30T15:30+09:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474651/reel-queue/skit-new-laundry-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474651/reel-queue/skit-new-laundry-ja.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhkBLhkBtum/",
+    "ig_media_id": "17937054297167037",
+    "published_at": "2026-12-30T06:35:15+00:00",
+    "fb_video_id": "1916214903298928"
   },
   {
     "id": "2026-12-29-skit-new-grocery-ja-ja",
