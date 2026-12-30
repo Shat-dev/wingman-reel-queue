@@ -43574,10 +43574,14 @@
     "mode": "page",
     "caption": "Il proposait des tacos. Elle avait une meilleure idée. T'es à quel niveau ? 👇",
     "due_at": "2026-12-30T18:00+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474623/reel-queue/skit-new-laundry-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474623/reel-queue/skit-new-laundry-fr.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhlJSmDhW7v/",
+    "ig_media_id": "18155434270572990",
+    "published_at": "2026-12-30T17:04:39+00:00",
+    "fb_video_id": "30096007763340539"
   },
   {
     "id": "2026-12-28-skit-new-grocery-fr-fr",
