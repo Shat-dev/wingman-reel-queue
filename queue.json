@@ -43620,10 +43620,14 @@
     "mode": "page",
     "caption": "Él ofreció tacos. Ella tenía un mejor plan. ¿Qué nivel eres tú? 👇",
     "due_at": "2026-12-30T12:00-06:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474638/reel-queue/skit-new-laundry-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474638/reel-queue/skit-new-laundry-es.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhlQB36tEpQ/",
+    "ig_media_id": "18003457290029089",
+    "published_at": "2026-12-30T18:03:16+00:00",
+    "fb_video_id": "2326285224883496"
   },
   {
     "id": "2026-12-28-skit-new-grocery-es-es",
