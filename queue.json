@@ -43724,10 +43724,14 @@
     "mode": "page",
     "caption": "Il a vu un signe dans une patate, et ça a marché. T'es à quel niveau ? 👇",
     "due_at": "2026-12-31T12:30+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474631/reel-queue/skit-new-grocery-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474631/reel-queue/skit-new-grocery-fr.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhnIKtShvy7/",
+    "ig_media_id": "17972851356237730",
+    "published_at": "2026-12-31T11:33:17+00:00",
+    "fb_video_id": "1185670374055706"
   },
   {
     "id": "2026-12-28-skit-new-laundry-es-es",
