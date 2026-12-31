@@ -43704,10 +43704,14 @@
     "mode": "page",
     "caption": "Eine Kartoffel als Zeichen, und es hat geklappt. Welches Level bist du? 👇",
     "due_at": "2026-12-31T15:30+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474612/reel-queue/skit-new-grocery-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474612/reel-queue/skit-new-grocery-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/Dhnc0qNBbjF/",
+    "ig_media_id": "18144087838644533",
+    "published_at": "2026-12-31T14:33:49+00:00",
+    "fb_video_id": "1744607740608725"
   },
   {
     "id": "2026-12-28-skit-new-laundry-fr-fr",
