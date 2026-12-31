@@ -43802,10 +43802,14 @@
     "mode": "page",
     "caption": "Vio una señal en una papa, y funcionó. ¿Qué nivel eres tú? 👇",
     "due_at": "2026-12-31T12:00-06:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474643/reel-queue/skit-new-grocery-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474643/reel-queue/skit-new-grocery-es.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/Dhn02tohMvJ/",
+    "ig_media_id": "18119269751220713",
+    "published_at": "2026-12-31T18:04:07+00:00",
+    "fb_video_id": "1005805312357179"
   },
   {
     "id": "2026-12-29-skit-new-laundry-ja-ja",
