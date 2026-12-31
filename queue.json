@@ -43784,10 +43784,14 @@
     "mode": "page",
     "caption": "じゃがいもに運命を感じたら、うまくいった。あなたはどのレベル？👇",
     "due_at": "2026-12-31T19:30+09:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474656/reel-queue/skit-new-grocery-ja.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798474656/reel-queue/skit-new-grocery-ja.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhnBVOlNlki/",
+    "ig_media_id": "18159314485527353",
+    "published_at": "2026-12-31T10:33:31+00:00",
+    "fb_video_id": "1194104503076728"
   },
   {
     "id": "repost-2026-12-28-baddie--black-7s",
