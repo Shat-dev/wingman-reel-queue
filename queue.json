@@ -44221,10 +44221,14 @@
     "mode": "trial",
     "caption": "He finally told her about the ducks. Which level are you? 👇",
     "due_at": "2026-12-31T11:00-05:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798703443/reel-queue/skit-new-thinking.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798703443/reel-queue/skit-new-thinking.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhnnEahi9sS/",
+    "ig_media_id": "17966488836291888",
+    "published_at": "2026-12-31T16:03:07+00:00",
+    "fb_video_id": "1670564931536906"
   },
   {
     "id": "2026-12-31-skit-new-thinking-car",
