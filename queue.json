@@ -44154,5 +44154,18 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798668926/reel-queue/repost/with-friends--navy-5s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798668927/reel-queue/repost/with-friends--navy-5s.fb.mp4"
+  },
+  {
+    "id": "2026-12-31-skit-new-thinking",
+    "card": "skit-new-thinking",
+    "slug": "skit-new-thinking",
+    "kind": "motion",
+    "mode": "trial",
+    "caption": "He finally told her about the ducks. Which level are you? 👇",
+    "due_at": "2026-12-31T11:00-05:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798703443/reel-queue/skit-new-thinking.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798703443/reel-queue/skit-new-thinking.mp4",
+    "ig_audio_id": null
   }
 ]
