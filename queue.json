@@ -44572,10 +44572,14 @@
     "mode": "page",
     "caption": "Il lui a enfin parlé des canards. T'es à quel niveau ? 👇",
     "due_at": "2027-01-01T12:30+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791719/reel-queue/skit-new-thinking-fr.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791719/reel-queue/skit-new-thinking-fr.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/Dhps9Xwx-c1/",
+    "ig_media_id": "18156287302561598",
+    "published_at": "2027-01-01T11:33:16+00:00",
+    "fb_video_id": "1750551376683313"
   },
   {
     "id": "2027-01-01-skit-new-thinking-car-fr-fr",
