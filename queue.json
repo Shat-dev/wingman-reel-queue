@@ -44522,5 +44522,33 @@
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778154/reel-queue/skit-new-thinking-car-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778154/reel-queue/skit-new-thinking-car-de.mp4",
     "ig_audio_id": null
+  },
+  {
+    "id": "2027-01-01-skit-new-thinking-fr-fr",
+    "account": "fr",
+    "card": "skit-new-thinking-fr",
+    "slug": "skit-new-thinking-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Il lui a enfin parlé des canards. T'es à quel niveau ? 👇",
+    "due_at": "2027-01-01T12:30+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778161/reel-queue/skit-new-thinking-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778161/reel-queue/skit-new-thinking-fr.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2027-01-01-skit-new-thinking-car-fr-fr",
+    "account": "fr",
+    "card": "skit-new-thinking-car-fr",
+    "slug": "skit-new-thinking-car-fr",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "Elle demande à quoi il pense. « À rien », c'est la mauvaise réponse. T'es à quel niveau ? 👇",
+    "due_at": "2027-01-01T18:00+01:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778165/reel-queue/skit-new-thinking-car-fr.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778165/reel-queue/skit-new-thinking-car-fr.mp4",
+    "ig_audio_id": null
   }
 ]
