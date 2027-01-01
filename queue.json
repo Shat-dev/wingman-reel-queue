@@ -44604,10 +44604,14 @@
     "mode": "page",
     "caption": "Sie fragt, woran er denkt. „Nichts“ ist die falsche Antwort. Welches Level bist du? 👇",
     "due_at": "2027-01-01T20:00+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791714/reel-queue/skit-new-thinking-car-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791714/reel-queue/skit-new-thinking-car-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhqgdWitIjM/",
+    "ig_media_id": "17888301165535486",
+    "published_at": "2027-01-01T19:03:00+00:00",
+    "fb_video_id": "2079515399333592"
   },
   {
     "id": "2027-01-01-skit-new-thinking-fr-fr",
