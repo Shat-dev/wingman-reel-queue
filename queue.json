@@ -44646,10 +44646,14 @@
     "mode": "page",
     "caption": "Por fin le contó lo de los patos. ¿Qué nivel eres tú? 👇",
     "due_at": "2027-01-01T12:00-06:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791726/reel-queue/skit-new-thinking-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791726/reel-queue/skit-new-thinking-es.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhqZnNLxdUD/",
+    "ig_media_id": "18126253268076783",
+    "published_at": "2027-01-01T18:03:24+00:00",
+    "fb_video_id": "1529671479228253"
   },
   {
     "id": "2026-12-31-skit-new-thinking-car-es-es",
