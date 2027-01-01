@@ -44466,5 +44466,33 @@
     "status": "queued",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798755333/reel-queue/repost/first-date-flirt--navy-5s.ig.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798755334/reel-queue/repost/first-date-flirt--navy-5s.fb.mp4"
+  },
+  {
+    "id": "2027-01-01-skit-new-thinking-ja-ja",
+    "account": "ja",
+    "card": "skit-new-thinking-ja",
+    "slug": "skit-new-thinking-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "やっとアヒルの話をしたら、うまくいった。あなたはどのレベル？👇",
+    "due_at": "2027-01-01T15:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778121/reel-queue/skit-new-thinking-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778121/reel-queue/skit-new-thinking-ja.mp4",
+    "ig_audio_id": null
+  },
+  {
+    "id": "2027-01-01-skit-new-thinking-car-ja-ja",
+    "account": "ja",
+    "card": "skit-new-thinking-car-ja",
+    "slug": "skit-new-thinking-car-ja",
+    "kind": "motion",
+    "mode": "page",
+    "caption": "「何考えてるの？」に「別に」は不正解。あなたはどのレベル？👇",
+    "due_at": "2027-01-01T19:30+09:00",
+    "status": "queued",
+    "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778130/reel-queue/skit-new-thinking-car-ja.mp4",
+    "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798778130/reel-queue/skit-new-thinking-car-ja.mp4",
+    "ig_audio_id": null
   }
 ]
