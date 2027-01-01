@@ -44560,10 +44560,14 @@
     "mode": "page",
     "caption": "Er hat ihr endlich von den Enten erzählt. Welches Level bist du? 👇",
     "due_at": "2027-01-01T15:30+01:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791711/reel-queue/skit-new-thinking-de.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791711/reel-queue/skit-new-thinking-de.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhqBpmBsqOE/",
+    "ig_media_id": "18140402281837674",
+    "published_at": "2027-01-01T14:34:05+00:00",
+    "fb_video_id": "2215464272425799"
   },
   {
     "id": "2027-01-01-skit-new-thinking-car-de-de",
