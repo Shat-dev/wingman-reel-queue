@@ -44684,10 +44684,14 @@
     "mode": "page",
     "caption": "Ella pregunta en qué piensa. \"En nada\" es la respuesta equivocada. ¿Qué nivel eres tú? 👇",
     "due_at": "2027-01-01T18:00-06:00",
-    "status": "publishing",
+    "status": "published",
     "ig_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791732/reel-queue/skit-new-thinking-car-es.mp4",
     "fb_video_url": "https://res.cloudinary.com/dp6bnvnc3/video/upload/v1798791732/reel-queue/skit-new-thinking-car-es.mp4",
-    "ig_audio_id": null
+    "ig_audio_id": null,
+    "ig_permalink": "https://www.instagram.com/reel/DhrC0mNJCLE/",
+    "ig_media_id": "18105492005536436",
+    "published_at": "2027-01-02T00:03:33+00:00",
+    "fb_video_id": "2024220691888954"
   },
   {
     "id": "repost-2027-01-01-flirt-shy--light-6s",
